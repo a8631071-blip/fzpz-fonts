@@ -557,7 +557,7 @@
       <a class="brand" href="#top">
         <div class="chop">FP</div>
         <div>
-          <div class="brand-name">Fanzao Pangzi</div>
+          <div class="brand-name" data-i18n="brand_name">Fanzao Pangzi</div>
           <div class="brand-sub" data-i18n="brand_sub">Independent Type Foundry · Taiwan</div>
         </div>
       </a>
@@ -651,10 +651,10 @@
 
       <div class="dist-card">
         <div class="kv">
-          <div class="kv-row"><span class="kv-k" data-i18n="kv_foundry">Foundry</span><span class="kv-v">Fanzao Pangzi (FZPZ)</span></div>
-          <div class="kv-row"><span class="kv-k" data-i18n="kv_designer">Principal Designer</span><span class="kv-v">Wenhao Chang</span></div>
-          <div class="kv-row"><span class="kv-k" data-i18n="kv_loc">Location</span><span class="kv-v">Taiwan</span></div>
-          <div class="kv-row"><span class="kv-k" data-i18n="kv_model">Distribution</span><span class="kv-v">Non-Exclusive</span></div>
+          <div class="kv-row"><span class="kv-k" data-i18n="kv_foundry">Foundry</span><span class="kv-v" data-i18n="kv_foundry_val">Fanzao Pangzi (FZPZ)</span></div>
+          <div class="kv-row"><span class="kv-k" data-i18n="kv_designer">Principal Designer</span><span class="kv-v" data-i18n="kv_designer_val">Wenhao Chang</span></div>
+          <div class="kv-row"><span class="kv-k" data-i18n="kv_loc">Location</span><span class="kv-v" data-i18n="kv_loc_val">Taiwan</span></div>
+          <div class="kv-row"><span class="kv-k" data-i18n="kv_model">Distribution</span><span class="kv-v" data-i18n="kv_model_val">Non-Exclusive</span></div>
           <div class="kv-row"><span class="kv-k" data-i18n="kv_email">Direct Inquiry</span><span class="kv-v"><a href="mailto:wenhaoelep@gmail.com" style="color:var(--accent);">wenhaoelep@gmail.com</a></span></div>
         </div>
         <div style="display:grid; gap:10px;">
@@ -667,8 +667,8 @@
 
   <footer>
     <div class="wrap foot-inner">
-      <div>© 2026 Fanzao Pangzi Type Foundry (FZPZ) · Designed by Wenhao Chang, Taiwan.</div>
-      <div>All typeface specimens rendered from production TrueType builds.</div>
+      <div data-i18n="foot_left">© 2026 Fanzao Pangzi Type Foundry (FZPZ) · Designed by Wenhao Chang, Taiwan.</div>
+      <div data-i18n="foot_right">All typeface specimens rendered from production TrueType builds.</div>
     </div>
   </footer>
 
@@ -691,7 +691,7 @@
         <div class="modal-specs">
           <div><strong data-i18n="sp_styles">Styles:</strong> <span id="m-styles"></span></div>
           <div><strong data-i18n="sp_glyphs">Coverage:</strong> <span id="m-glyphs"></span></div>
-          <div><strong data-i18n="sp_tech">Technical:</strong> UPM 1000 · TrueType (.TTF) · 100 Kerning Pairs · PANOSE</div>
+          <div><strong data-i18n="sp_tech">Technical:</strong> <span data-i18n="sp_tech_val">UPM 1000 · TrueType (.TTF) · 100 Kerning Pairs · PANOSE</span></div>
         </div>
         <div class="modal-links" id="m-links"></div>
       </div>
@@ -701,6 +701,8 @@
   <script>
     const I18N = {
       en: {
+        page_title: "Fanzao Pangzi Type Foundry — Commercial Typeface Catalogue",
+        brand_name: "Fanzao Pangzi",
         brand_sub: "Independent Type Foundry · Taiwan",
         nav_cat: "Catalogue",
         nav_dist: "Distribution & Licensing",
@@ -728,85 +730,116 @@
         qa2: "Technical Engineering: 1000 UPM TrueType outlines, zero clipping (usWinAscent/usWinDescent), LSB=0 alignment, PANOSE metadata, and 100 calibrated kerning pairs.",
         qa3: "Active Marketplace Footprint: Distributed on MyFonts (Monotype Foundry Program), YouWorkForThem, BOOTH, Creative Fabrica, and Gumroad.",
         qa4: "Security Notice: Raw .TTF binaries are intentionally not hosted publicly on this specimen site; please email for official review files.",
-        kv_foundry: "Foundry", kv_designer: "Principal Designer", kv_loc: "Location", kv_model: "Distribution", kv_email: "Direct Inquiry",
+        kv_foundry: "Foundry", kv_foundry_val: "Fanzao Pangzi (FZPZ)",
+        kv_designer: "Principal Designer", kv_designer_val: "Wenhao Chang",
+        kv_loc: "Location", kv_loc_val: "Taiwan",
+        kv_model: "Distribution", kv_model_val: "Non-Exclusive",
+        kv_email: "Direct Inquiry",
         btn_email: "Request Review Files / Licensing",
         btn_booth_all: "Visit Official BOOTH Storefront (All 35)",
+        foot_left: "© 2026 Fanzao Pangzi Type Foundry (FZPZ) · Designed by Wenhao Chang, Taiwan.",
+        foot_right: "All typeface specimens rendered from production TrueType builds.",
         tab_hero: "Studio Mockup", tab_spec: "Type Specimen",
         sp_styles: "Styles:", sp_glyphs: "Coverage:", sp_tech: "Technical:",
+        sp_tech_val: "UPM 1000 · TrueType (.TTF) · 100 Kerning Pairs · PANOSE",
         buy_booth: "Purchase on BOOTH (JPY)", buy_ywft: "View on YouWorkForThem", req_trial: "Inquire Enterprise / Review File",
-        search_ph: "Search typeface name..."
+        search_ph: "Search typeface name...",
+        badges: { flagship: "FLAGSHIP", display: "DISPLAY", handwriting: "HANDWRITING", editorial: "EDITORIAL", latin: "PURE LATIN" },
+        script_tag: { cjk: "CJK BILINGUAL", latin: "PURE LATIN 312" }
       },
       zh: {
-        brand_sub: "台灣獨立商業字型廠 · FZPZ",
+        page_title: "煩躁胖子字型廠｜35 款原創商用字型完整型錄",
+        brand_name: "煩躁胖子字型廠",
+        brand_sub: "台灣原創商用字型 · 張文豪（FZPZ）",
         nav_cat: "完整字型型錄",
-        nav_dist: "商業授權與代理",
-        nav_pdf: "下載 PDF 型錄",
-        kicker: "2026 商業字型完整型錄 · 共 35 款正式發行",
-        hero_h1: "專為商業出版與品牌設計打造的繁日雙語與歐美拉丁字型。",
-        hero_desc: "Fanzao Pangzi（FZPZ）為台灣設計師 Wenhao Chang 創立之獨立商業字型廠。全線 35 款商業字型涵蓋建築寬窄招牌黑體、70 年代復古胖襯線、漢碑隸書、10 強手寫家族與歐美純拉丁專版，全數通過嚴格字庫健檢與語區標點對位。",
+        nav_dist: "商用授權與合作",
+        nav_pdf: "英文 PDF 型錄",
+        kicker: "2026 原創商用字型完整型錄 · 全線 35 款",
+        hero_h1: "專為台灣與日本商業設計打造的 35 款原創商用字型。",
+        hero_desc: "煩躁胖子字型廠（FZPZ）由台灣設計師張文豪獨立創立。全線 35 款商用字型涵蓋寬窄招牌黑體、70 年代復古胖襯線、漢碑隸書、10 強手寫家族與歐美純拉丁專版，繁中版 14,091 字採用台灣居中標點，日文版 7,033 字依 JIS 規範採左下標點，兩者獨立精修不混充。",
         cta_browse: "瀏覽全部 35 款字型",
         cta_pdf: "下載英文型錄 PDF（7 頁）",
-        cta_inquiry: "商業授權／代理洽詢",
-        m1: "全線商業字型（32 款繁日雙語 ＋ 3 款純拉丁）",
-        m2: "台灣繁體中文 14,091 字與日文 JIS 7,033 字原生分流",
-        m3: "UPM 1000 · 基線歸零對齊 · 內建 100 組字距調整",
+        cta_inquiry: "商用授權／企業合作",
+        m1: "全線正式發行（32 款繁日雙語 ＋ 3 款純拉丁）",
+        m2: "台灣繁中 14,091 字與日文 JIS 7,033 字獨立分流",
+        m3: "1000 UPM · 基線歸零對齊 · 內建 100 組字距調整",
         m4_val: "全平台商用",
-        m4: "同步登錄 BOOTH、MyFonts、YouWorkForThem、Gumroad",
-        cat_title: "全系列商業字型型錄",
-        cat_sub: "點擊任意字型卡片，即可放大檢視實景海報、實機字樣、字數規格與官方購買連結。",
-        f_all: "全部 (35)", f_flag: "旗艦精選 (6)", f_cjk: "繁日雙語 (32)", f_lat: "歐美純拉丁 (3)",
+        m4: "同步上架 BOOTH、MyFonts、YouWorkForThem、Gumroad",
+        cat_title: "全系列商用字型型錄",
+        cat_sub: "點擊任一張字型卡片，即可放大檢視實景海報、實機字樣表、字數規格與官方購買連結。",
+        f_all: "全部 (35)", f_flag: "旗艦主打 (6)", f_cjk: "繁日雙語 (32)", f_lat: "歐美純拉丁 (3)",
         f_disp: "展示與復古 (17)", f_hw: "手寫家族 (10)", f_ed: "編輯與多字重 (4)",
         inspect: "檢視字樣與購買 →",
         dist_kicker: "商業授權與企業合作",
-        dist_h2: "個人商用、企業授權與海外平台分銷",
-        dist_p: "所有字型皆提供個人與商業專案授權（海報、包裝、YouTube 影片、遊戲、App、品牌識別），並開放國內外平台非獨家代理與企業專案授權洽詢。",
-        qa1: "語區原生分流：台灣繁中版（14,091 字、居中標點）與日文 JIS 第一＋第二水準（7,033 字、左下標點）獨立建置。",
-        qa2: "工業級工程底線：1000 UPM、零裁切、LSB=0、PANOSE 標頭與 100 組拉丁字距調整（Kerning）。",
-        qa3: "全球 5 大平台正式上架：BOOTH、MyFonts、YouWorkForThem、Creative Fabrica、Gumroad。",
-        qa4: "防盜保護：本展示頁不提供 .ttf 原檔下載；如需商業試用或企業審核檔請直接來信。",
-        kv_foundry: "字型廠", kv_designer: "主創設計師", kv_loc: "所在地", kv_model: "合作模式", kv_email: "聯絡信箱",
-        btn_email: "商業授權／索取審核檔",
+        dist_h2: "個人商用、品牌授權與海內外代理洽詢",
+        dist_p: "煩躁胖子全系列字型均提供個人與商業專案使用授權（涵蓋海報印刷、商品包裝、YouTube 影片、遊戲、App 與企業識別），同時開放海內外字型平台非獨家代理及企業專案授權。",
+        qa1: "真正語區分流：台灣繁中版（14,091 字、居中標點）與日文 JIS 第一＋第二水準（7,033 字、左下標點）獨立建置。",
+        qa2: "嚴格工程驗收：全線 1000 UPM、上下零裁切、LSB=0、PANOSE 標頭齊全，並內建 100 組拉丁字距調整（Kerning）。",
+        qa3: "全球 5 大平台同步發售：BOOTH、MyFonts、YouWorkForThem、Creative Fabrica、Gumroad。",
+        qa4: "防盜聲明：本展示頁僅提供實機算圖預覽，不公開放置 .ttf 原檔；企業或代理審核請直接來信索取測試檔。",
+        kv_foundry: "字型廠", kv_foundry_val: "煩躁胖子字型廠（FZPZ）",
+        kv_designer: "主創設計師", kv_designer_val: "張文豪",
+        kv_loc: "所在地", kv_loc_val: "台灣",
+        kv_model: "授權模式", kv_model_val: "個人商用／企業非獨家授權",
+        kv_email: "聯絡信箱",
+        btn_email: "來信洽詢企業授權／審核檔",
         btn_booth_all: "前往 BOOTH 官方總店（全部 35 款）",
-        tab_hero: "商業實景主圖", tab_spec: "實機字樣預覽",
+        foot_left: "© 2026 煩躁胖子字型廠（FZPZ）· 台灣設計師 張文豪",
+        foot_right: "全站所有字樣皆由正式商用 TTF 實機算圖呈現。",
+        tab_hero: "商業實景主圖", tab_spec: "實機字樣表",
         sp_styles: "收錄字樣：", sp_glyphs: "字數涵蓋：", sp_tech: "技術規格：",
-        buy_booth: "前往 BOOTH 購買（日圓結帳）", buy_ywft: "前往 YouWorkForThem 查看", req_trial: "洽詢企業授權／審核檔",
-        search_ph: "搜尋字型名稱（中／英）..."
+        sp_tech_val: "TrueType (.TTF) · 1000 UPM · 內建 100 組字距調整 · 完整 PANOSE 標頭",
+        buy_booth: "前往 BOOTH 購買（日圓結帳）", buy_ywft: "前往 YouWorkForThem 查看", req_trial: "洽詢企業授權／索取測試檔",
+        search_ph: "搜尋字型名稱（中／英）...",
+        badges: { flagship: "旗艦主打", display: "展示字體", handwriting: "手寫家族", editorial: "編輯排版", latin: "歐美純拉丁" },
+        script_tag: { cjk: "繁日雙語全字庫", latin: "歐美純拉丁 312 字" }
       },
       ja: {
+        page_title: "煩躁胖子フォント｜商用フォント35書体カタログ（張文豪）",
+        brand_name: "煩躁胖子フォント",
         brand_sub: "台湾の独立系商用フォントファウンドリ · FZPZ",
         nav_cat: "書体カタログ",
-        nav_dist: "ライセンス・代理販売",
+        nav_dist: "商用ライセンス・代理販売",
         nav_pdf: "PDFカタログ",
         kicker: "2026 商用フォント総合カタログ · 全35書体",
-        hero_h1: "商用デザインとブランド制作のための和文JIS・繁体字・欧文フォント。",
-        hero_desc: "Fanzao Pangzi（FZPZ）は台湾のタイプデザイナー Wenhao Chang による独立系フォントファウンドリです。JIS第一・第二水準（7,033字）および繁体字中国語（14,091字）に対応した32書体と、欧文特化3書体の計35書体を展開しています。",
+        hero_h1: "商用デザインとブランド制作のための日本語JIS・繁体字・欧文フォント。",
+        hero_desc: "煩躁胖子フォント（FZPZ）は、台湾のタイプデザイナー張文豪（Wenhao Chang）が主宰する独立系商用フォントファウンドリです。JIS第一・第二水準（7,033字・日本語左下約物）と台湾繁体字（14,091字・中央約物）を別設計で収録した32書体、および欧文専用3書体の計35書体を展開しています。",
         cta_browse: "全35書体を見る",
-        cta_pdf: "カタログPDFをダウンロード",
+        cta_pdf: "英語カタログPDF（全7ページ）",
         cta_inquiry: "商用ライセンス・お問い合わせ",
-        m1: "商用リリース全35書体（和繁バイリンガル32＋欧文3）",
-        m2: "日本語JIS 7,033字（左下約物）・繁体字 14,091字",
-        m3: "UPM 1000 · ベースライン最適化 · カーニング100組内蔵",
+        m1: "商用リリース全35書体（日本語JIS＆繁体字32＋欧文専用3）",
+        m2: "日本語JIS第一・第二水準 7,033字・台湾繁体字 14,091字",
+        m3: "1000 UPM · ベースライン最適化 · カーニング100組内蔵",
         m4_val: "商用利用可",
-        m4: "BOOTH・MyFonts・YouWorkForThem・Gumroadで配信中",
+        m4: "BOOTH・MyFonts・YouWorkForThem・Gumroadで公式販売中",
         cat_title: "商用フォント一覧",
-        cat_sub: "各カードをクリックすると高解像度モックアップ・書体見本・購入リンクをご確認いただけます。",
-        f_all: "すべて (35)", f_flag: "注目書体 (6)", f_cjk: "和文・繁体字 (32)", f_lat: "欧文専用 (3)",
-        f_disp: "ディスプレイ・レトロ (17)", f_hw: "手書き家族 (10)", f_ed: "本文・ファミリー (4)",
-        inspect: "見本を見る →",
+        cat_sub: "各カードをクリックすると、使用イメージ・書体見本・収録文字数・購入リンクをご確認いただけます。",
+        f_all: "すべて (35)", f_flag: "代表書体 (6)", f_cjk: "日本語・繁体字 (32)", f_lat: "欧文専用 (3)",
+        f_disp: "ディスプレイ・レトロ (17)", f_hw: "手書きシリーズ (10)", f_ed: "本文・ファミリー (4)",
+        inspect: "書体見本を見る →",
         dist_kicker: "法人ライセンス・ディストリビューション",
-        dist_h2: "非独占代理販売および法人向けライセンス",
-        dist_p: "印刷・パッケージ・動画・同人誌・ゲーム・アプリなど幅広い商用利用に対応。国内外のプラットフォーム様・法人様向けの評価用ファイル提供も承っております。",
-        qa1: "日本語JIS第一・第二水準（7,033字、日本語左下約物）と台湾繁体字版（14,091字）を完全に分離設計。",
-        qa2: "TrueType (.TTF)、1000 UPM、クリッピングゼロ、PANOSE・カーニング100ペア標準搭載。",
-        qa3: "BOOTH、MyFonts、YouWorkForThem、Creative Fabrica、Gumroad にて公式販売中。",
-        qa4: "不正コピー防止のため、本ページではTTF実ファイルの公開は行っておりません。",
-        kv_foundry: "ファウンドリ", kv_designer: "デザイナー", kv_loc: "拠点", kv_model: "契約形態", kv_email: "お問い合わせ",
+        dist_h2: "商用利用・法人ライセンスおよび代理販売のご案内",
+        dist_p: "印刷物・商品パッケージ・動画配信・同人誌・ゲーム・アプリなど幅広い商用案件にご利用いただけます。国内外の販売プラットフォーム様・法人様向けの評価用TTF提供や非独占代理販売も承っております。",
+        qa1: "言語別ネイティブ設計：日本語版（JIS第一・第二水準 7,033字、左下約物）と台湾繁体字版（14,091字、中央約物）を完全分離して制作。",
+        qa2: "厳格な品質基準：TrueType (.TTF)、1000 UPM、文字切れゼロ、LSB=0、PANOSE・欧文カーニング100組を標準搭載。",
+        qa3: "主要5プラットフォームで展開：BOOTH、MyFonts、YouWorkForThem、Creative Fabrica、Gumroad。",
+        qa4: "不正コピー防止のため、本ページではTTF実ファイルの配布は行っておりません。評価版のご請求はメールにてご連絡ください。",
+        kv_foundry: "ファウンドリ", kv_foundry_val: "煩躁胖子フォント（FZPZ）",
+        kv_designer: "デザイナー", kv_designer_val: "張文豪（Wenhao Chang）",
+        kv_loc: "拠点", kv_loc_val: "台湾",
+        kv_model: "契約形態", kv_model_val: "商用利用可・非独占ライセンス",
+        kv_email: "お問い合わせ",
         btn_email: "法人ライセンス・評価版のお問い合わせ",
         btn_booth_all: "BOOTH公式ショップを見る（全35書体）",
-        tab_hero: "実景モックアップ", tab_spec: "書体見本",
+        foot_left: "© 2026 煩躁胖子フォント（FZPZ）· デザイナー 張文豪（台湾）",
+        foot_right: "掲載見本はすべて製品版TrueTypeフォントから実機レンダリングしています。",
+        tab_hero: "使用イメージ", tab_spec: "書体見本",
         sp_styles: "収録スタイル：", sp_glyphs: "収録文字数：", sp_tech: "技術仕様：",
-        buy_booth: "BOOTHで購入する", buy_ywft: "YouWorkForThemで見る", req_trial: "法人ライセンスを問い合わせる",
-        search_ph: "書体名で検索..."
+        sp_tech_val: "TrueType (.TTF) · 1000 UPM · カーニング100組内蔵 · PANOSE対応",
+        buy_booth: "BOOTHで購入する（日本円）", buy_ywft: "YouWorkForThemで見る", req_trial: "法人ライセンス・評価版を問い合わせる",
+        search_ph: "書体名で検索...",
+        badges: { flagship: "代表書体", display: "ディスプレイ", handwriting: "手書き", editorial: "本文・家族", latin: "欧文専用" },
+        script_tag: { cjk: "日本語JIS・繁体字両対応", latin: "欧文専用 312グリフ" }
       }
     };
 
@@ -822,9 +855,52 @@
       return "en";
     }
 
+    function fmtGlyphs(it) {
+      if (currentLang === "zh") {
+        if (it.script === "latin") return "歐美純拉丁 312 字";
+        return it.glyphs.includes("14,090") ? "繁中 14,090 字・日文 7,033 字" : "繁中 14,091 字・日文 7,033 字";
+      }
+      if (currentLang === "ja") {
+        if (it.script === "latin") return "欧文専用 312グリフ";
+        return it.glyphs.includes("14,090") ? "日本語JIS 7,033字・繁体字 14,090字" : "日本語JIS 7,033字・繁体字 14,091字";
+      }
+      return it.glyphs;
+    }
+
+    function fmtStylesShort(it) {
+      const s = it.styles;
+      if (currentLang === "zh") {
+        if (s.startsWith("6")) return "6 字樣（3 字重雙語）";
+        if (s.startsWith("2")) return "2 字樣（繁日雙語）";
+        return "1 字樣（純拉丁）";
+      }
+      if (currentLang === "ja") {
+        if (s.startsWith("6")) return "6スタイル（3ウエイト）";
+        if (s.startsWith("2")) return "2スタイル（和文・繁体字）";
+        return "1スタイル（欧文専用）";
+      }
+      return s.split('(')[0].trim();
+    }
+
+    function fmtStylesFull(it) {
+      const s = it.styles;
+      if (currentLang === "zh") {
+        if (s.startsWith("6")) return "6 字樣（繁中／日文 × Regular、Bold、Heavy 三字重）";
+        if (s.startsWith("2")) return "2 字樣（繁中台灣版 ＋ 日文 JIS 版）";
+        return "1 字樣（歐美純拉丁商業版，不含漢字假名）";
+      }
+      if (currentLang === "ja") {
+        if (s.startsWith("6")) return "6スタイル（日本語JIS・繁体字 × Regular / Bold / Heavy）";
+        if (s.startsWith("2")) return "2スタイル（日本語JIS版 ＋ 台湾繁体字版）";
+        return "1スタイル（欧文専用・西欧アクセント対応）";
+      }
+      return s;
+    }
+
     function applyI18n() {
       const dict = I18N[currentLang];
-      document.documentElement.lang = currentLang === "zh" ? "zh-Hant" : currentLang;
+      document.title = dict.page_title;
+      document.documentElement.lang = currentLang === "zh" ? "zh-Hant-TW" : currentLang;
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const k = el.getAttribute("data-i18n");
         if (dict[k]) el.textContent = dict[k];
@@ -863,20 +939,21 @@
       grid.innerHTML = "";
       filtered.forEach(it => {
         const loc = getLocalized(it);
+        const badgeText = it.flagship ? dict.badges.flagship : (dict.badges[it.cat] || it.cat.toUpperCase());
         const card = document.createElement("article");
         card.className = "card";
         card.innerHTML = `
           <div class="thumb-wrap">
-            <img src="${it.hero}" alt="${it.en}" loading="lazy" />
-            <span class="badge ${it.flagship ? 'flagship' : ''}">${it.flagship ? 'FLAGSHIP' : it.cat.toUpperCase()}</span>
+            <img src="${it.hero}" alt="${loc.title}" loading="lazy" />
+            <span class="badge ${it.flagship ? 'flagship' : ''}">${badgeText}</span>
           </div>
           <div class="card-body">
-            <div class="card-meta">${String(it.id).padStart(2, '0')} · ${it.glyphs}</div>
+            <div class="card-meta">${String(it.id).padStart(2, '0')} · ${fmtGlyphs(it)}</div>
             <h3 class="card-title">${loc.title}</h3>
             <div class="card-sub">${loc.alt}</div>
             <p class="card-desc">${loc.desc}</p>
             <div class="card-foot">
-              <span>${it.styles.split('(')[0].trim()}</span>
+              <span>${fmtStylesShort(it)}</span>
               <span>${dict.inspect}</span>
             </div>
           </div>
@@ -893,12 +970,12 @@
       document.getElementById("m-img").src = it.hero;
       document.getElementById("tab-hero").classList.add("active");
       document.getElementById("tab-spec").classList.remove("active");
-      document.getElementById("m-badge").textContent = `${String(it.id).padStart(2, '0')} · ${it.script === 'cjk' ? 'CJK BILINGUAL' : 'PURE LATIN 312'}`;
+      document.getElementById("m-badge").textContent = `${String(it.id).padStart(2, '0')} · ${dict.script_tag[it.script]}`;
       document.getElementById("m-title").textContent = loc.title;
       document.getElementById("m-alt").textContent = loc.alt;
       document.getElementById("m-desc").textContent = loc.desc;
-      document.getElementById("m-styles").textContent = it.styles;
-      document.getElementById("m-glyphs").textContent = it.glyphs;
+      document.getElementById("m-styles").textContent = fmtStylesFull(it);
+      document.getElementById("m-glyphs").textContent = fmtGlyphs(it);
 
       const linksEl = document.getElementById("m-links");
       linksEl.innerHTML = "";
