@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
   <meta charset="UTF-8" />
+  <meta name="google" content="notranslate" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fanzao Pangzi Type Foundry — Commercial Typeface Catalogue</title>
   <meta name="description" content="Independent type foundry based in Taiwan. 35 commercial typefaces spanning Traditional Chinese (14,091 glyphs), Japanese JIS Level 1+2 (7,033 glyphs), and Western European Latin." />
@@ -852,6 +853,9 @@
     function detectInitialLang() {
       const p = new URLSearchParams(window.location.search).get("lang");
       if (p && I18N[p]) return p;
+      const nav = (navigator.language || "").toLowerCase();
+      if (nav.startsWith("zh")) return "zh";
+      if (nav.startsWith("ja")) return "ja";
       return "en";
     }
 
