@@ -833,14 +833,17 @@
     "glyphs": "464 Unicode code points · Extended Latin",
     "glyphs_zh": "464 個 Unicode 碼位 · 擴充拉丁字元",
     "glyphs_ja": "Unicode 464コードポイント · 拡張ラテン文字",
-    "desc_en": "A display sans with a broad footprint and a gently flared base for editorial covers, signage and posters. Purchase links are being prepared.",
-    "desc_zh": "字身寬展，輪廓往下微微外張。適合書封、展覽海報與招牌標題。販售連結準備中。",
-    "desc_ja": "裾がゆるやかに広がる幅広の欧文ディスプレイ書体。書籍の表紙、展覧会ポスター、サインに。 販売リンクは準備中です。",
+    "desc_en": "A display sans with a broad footprint and a gently flared base for editorial covers, signage and posters.",
+    "desc_zh": "字身寬展，輪廓往下微微外張。適合書封、展覽海報與招牌標題。",
+    "desc_ja": "裾がゆるやかに広がる幅広の欧文ディスプレイ書体。書籍の表紙、展覧会ポスター、サインに。",
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
     "hero": "assets/img/fzpz-reading-widebase_hero.webp",
-    "spec": "assets/img/fzpz-reading-widebase_spec.webp"
+    "spec": "assets/img/fzpz-reading-widebase_spec.webp",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-reading-widebase",
+    "payhip": "https://payhip.com/b/RyfWb",
+    "booth": "https://fanzaopangzi.booth.pm/items/9255551"
   },
   {
     "id": 46,
@@ -857,14 +860,17 @@
     "glyphs": "464 Unicode code points · Extended Latin",
     "glyphs_zh": "464 個 Unicode 碼位 · 擴充拉丁字元",
     "glyphs_ja": "Unicode 464コードポイント · 拡張ラテン文字",
-    "desc_en": "Off-center forms give this display face a hand-lettered rhythm for shop signs, labels and editorial headlines. Purchase links are being prepared.",
-    "desc_zh": "以偏心比例和不對稱的筆畫帶出手寫招牌的節奏，適合包裝、店招和短標題。販售連結準備中。",
-    "desc_ja": "字形の重心をずらし、手描き看板のようなリズムを持たせた欧文書体。パッケージ、店舗サイン、見出しに。 販売リンクは準備中です。",
+    "desc_en": "Off-center forms give this display face a hand-lettered rhythm for shop signs, labels and editorial headlines.",
+    "desc_zh": "以偏心比例和不對稱的筆畫帶出手寫招牌的節奏，適合包裝、店招和短標題。",
+    "desc_ja": "字形の重心をずらし、手描き看板のようなリズムを持たせた欧文書体。パッケージ、店舗サイン、見出しに。",
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
     "hero": "assets/img/fzpz-reading-tiltform_hero.webp",
-    "spec": "assets/img/fzpz-reading-tiltform_spec.webp"
+    "spec": "assets/img/fzpz-reading-tiltform_spec.webp",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-reading-tiltform",
+    "payhip": "https://payhip.com/b/wTWib",
+    "booth": "https://fanzaopangzi.booth.pm/items/9255582"
   },
   {
     "id": 47,
@@ -881,14 +887,17 @@
     "glyphs": "464 Unicode code points · Extended Latin",
     "glyphs_zh": "464 個 Unicode 碼位 · 擴充拉丁字元",
     "glyphs_ja": "Unicode 464コードポイント · 拡張ラテン文字",
-    "desc_en": "Wide, squared curves and weighty horizontal strokes give headlines a measured, technical rhythm. Purchase links are being prepared.",
-    "desc_zh": "以寬字幅、近方形字腔和偏重的橫筆建立節奏，適合音訊產品、科技品牌和遊戲標題。販售連結準備中。",
-    "desc_ja": "幅広の字形と角丸のカウンターに、太めの横画を組み合わせた欧文書体。音響機器、テックブランド、ゲームのタイトルに。 販売リンクは準備中です。",
+    "desc_en": "Wide, squared curves and weighty horizontal strokes give headlines a measured, technical rhythm.",
+    "desc_zh": "以寬字幅、近方形字腔和偏重的橫筆建立節奏，適合音訊產品、科技品牌和遊戲標題。",
+    "desc_ja": "幅広の字形と角丸のカウンターに、太めの横画を組み合わせた欧文書体。音響機器、テックブランド、ゲームのタイトルに。",
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
     "hero": "assets/img/fzpz-wedge-crosswide_hero.webp",
-    "spec": "assets/img/fzpz-wedge-crosswide_spec.webp"
+    "spec": "assets/img/fzpz-wedge-crosswide_spec.webp",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-crosswide",
+    "payhip": "https://payhip.com/b/mta0i",
+    "booth": "https://fanzaopangzi.booth.pm/items/9255581"
   },
   {
     "id": 48,
@@ -905,14 +914,17 @@
     "glyphs": "464 Unicode code points · Extended Latin",
     "glyphs_zh": "464 個 Unicode 碼位 · 擴充拉丁字元",
     "glyphs_ja": "Unicode 464コードポイント · 拡張ラテン文字",
-    "desc_en": "Forward-leaning forms with a diagonal offset for race graphics, motion titles and short headlines. Purchase links are being prepared.",
-    "desc_zh": "字面向前傾，筆畫沿斜線錯位，適合賽事識別、遊戲片頭與大字短標題。販售連結準備中。",
-    "desc_ja": "前傾の字形に、斜めにずれたストロークを重ねた欧文書体。レースのグラフィックや短いタイトルに。 販売リンクは準備中です。",
+    "desc_en": "Forward-leaning forms with a diagonal offset for race graphics, motion titles and short headlines.",
+    "desc_zh": "字面向前傾，筆畫沿斜線錯位，適合賽事識別、遊戲片頭與大字短標題。",
+    "desc_ja": "前傾の字形に、斜めにずれたストロークを重ねた欧文書体。レースのグラフィックや短いタイトルに。",
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
     "hero": "assets/img/fzpz-wedge-shift_hero.webp",
-    "spec": "assets/img/fzpz-wedge-shift_spec.webp"
+    "spec": "assets/img/fzpz-wedge-shift_spec.webp",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-shift",
+    "payhip": "https://payhip.com/b/fIOBx",
+    "booth": "https://fanzaopangzi.booth.pm/items/9255584"
   },
   {
     "id": 49,
@@ -929,13 +941,16 @@
     "glyphs": "464 Unicode code points · Extended Latin",
     "glyphs_zh": "464 個 Unicode 碼位 · 擴充拉丁字元",
     "glyphs_ja": "Unicode 464コードポイント · 拡張ラテン文字",
-    "desc_en": "Stepped contours echo early arcade lettering for game covers, title screens and retro graphics. Purchase links are being prepared.",
-    "desc_zh": "沿方格切出階梯輪廓，保留街機字樣的顆粒感，適合遊戲封面、啟動畫面和復古海報。販售連結準備中。",
-    "desc_ja": "格子に沿った階段状の輪郭が、アーケードの文字を思わせる欧文書体。ゲームのパッケージやタイトル画面に。 販売リンクは準備中です。",
+    "desc_en": "Stepped contours echo early arcade lettering for game covers, title screens and retro graphics.",
+    "desc_zh": "沿方格切出階梯輪廓，保留街機字樣的顆粒感，適合遊戲封面、啟動畫面和復古海報。",
+    "desc_ja": "格子に沿った階段状の輪郭が、アーケードの文字を思わせる欧文書体。ゲームのパッケージやタイトル画面に。",
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
     "hero": "assets/img/fzpz-wedge-gridstep_hero.webp",
-    "spec": "assets/img/fzpz-wedge-gridstep_spec.webp"
+    "spec": "assets/img/fzpz-wedge-gridstep_spec.webp",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-gridstep",
+    "payhip": "https://payhip.com/b/0qvUQ",
+    "booth": "https://fanzaopangzi.booth.pm/items/9255583"
   }
 ]

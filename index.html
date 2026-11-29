@@ -757,7 +757,7 @@
         tab_hero: "Studio Mockup", tab_spec: "Type Specimen",
         sp_styles: "Styles:", sp_glyphs: "Coverage:", sp_tech: "Technical:",
         sp_tech_val: "UPM 1000 · TrueType (.TTF) · 100 Kerning Pairs · PANOSE",
-        buy_booth: "Purchase on BOOTH (JPY)", buy_gumroad: "Purchase on Gumroad (USD)", buy_ywft: "View on YouWorkForThem", req_trial: "Inquire Enterprise / Review File",
+        buy_booth: "Purchase on BOOTH (JPY)", buy_gumroad: "Purchase on Gumroad (USD)", buy_payhip: "Purchase on Payhip (USD)", buy_ywft: "View on YouWorkForThem", req_trial: "Inquire Enterprise / Review File",
         search_ph: "Search typeface name...",
         badges: { flagship: "FLAGSHIP", display: "DISPLAY", handwriting: "HANDWRITING", editorial: "EDITORIAL", latin: "PURE LATIN" },
         script_tag: { cjk: "CJK BILINGUAL", tc: "TRADITIONAL CHINESE", latin: "PURE LATIN" }
@@ -804,7 +804,7 @@
         tab_hero: "商業實景主圖", tab_spec: "實機字樣表",
         sp_styles: "收錄字樣：", sp_glyphs: "字數涵蓋：", sp_tech: "技術規格：",
         sp_tech_val: "TrueType (.TTF) · 1000 UPM · 內建 100 組字距調整 · 完整 PANOSE 標頭",
-        buy_booth: "前往 BOOTH 購買（日圓結帳）", buy_gumroad: "前往 Gumroad 購買（美元結帳）", buy_ywft: "前往 YouWorkForThem 查看", req_trial: "洽詢企業授權／索取測試檔",
+        buy_booth: "前往 BOOTH 購買（日圓結帳）", buy_gumroad: "前往 Gumroad 購買（美元結帳）", buy_payhip: "前往 Payhip 購買（美元結帳）", buy_ywft: "前往 YouWorkForThem 查看", req_trial: "洽詢企業授權／索取測試檔",
         search_ph: "搜尋字型名稱（中／英）...",
         badges: { flagship: "旗艦主打", display: "展示字體", handwriting: "手寫家族", editorial: "編輯排版", latin: "歐美純拉丁" },
         script_tag: { cjk: "繁日雙語全字庫", tc: "繁體中文", latin: "歐美純拉丁" }
@@ -851,7 +851,7 @@
         tab_hero: "使用イメージ", tab_spec: "書体見本",
         sp_styles: "収録スタイル：", sp_glyphs: "収録文字数：", sp_tech: "技術仕様：",
         sp_tech_val: "TrueType (.TTF) · 1000 UPM · カーニング100組内蔵 · PANOSE対応",
-        buy_booth: "BOOTHで購入する（日本円）", buy_gumroad: "Gumroadで購入する（米ドル決済）", buy_ywft: "YouWorkForThemで見る", req_trial: "法人ライセンス・評価版を問い合わせる",
+        buy_booth: "BOOTHで購入する（日本円）", buy_gumroad: "Gumroadで購入する（米ドル決済）", buy_payhip: "Payhipで購入する（米ドル決済）", buy_ywft: "YouWorkForThemで見る", req_trial: "法人ライセンス・評価版を問い合わせる",
         search_ph: "書体名で検索...",
         badges: { flagship: "代表書体", display: "ディスプレイ", handwriting: "手書き", editorial: "本文・家族", latin: "欧文専用" },
         script_tag: { cjk: "日本語JIS・繁体字両対応", tc: "繁体字", latin: "欧文専用" }
@@ -1012,6 +1012,9 @@
       }
       if (it.gumroad) {
         linksEl.innerHTML += `<a class="btn btn-outline" href="${it.gumroad}" target="_blank" rel="noopener">${dict.buy_gumroad}</a>`;
+      }
+      if (it.payhip) {
+        linksEl.innerHTML += `<a class="btn btn-outline" href="${it.payhip}" target="_blank" rel="noopener">${dict.buy_payhip}</a>`;
       }
       if (it.ywft) {
         linksEl.innerHTML += `<a class="btn btn-outline" href="${it.ywft}" target="_blank" rel="noopener">${dict.buy_ywft}</a>`;
