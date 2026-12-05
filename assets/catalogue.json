@@ -33,7 +33,8 @@
     "booth": "https://fanzaopangzi.booth.pm/items/9233406",
     "id": 2,
     "hero": "assets/img/hyperwide-cjk_hero.webp",
-    "spec": "assets/img/hyperwide-cjk_spec.webp"
+    "spec": "assets/img/hyperwide-cjk_spec.webp",
+    "ywft": "https://www.youworkforthem.com/font/T37189/hyperwide-cjk"
   },
   {
     "slug": "coopersoft-cjk",
@@ -467,7 +468,8 @@
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 26,
     "hero": "assets/img/popextrude3d_hero.webp",
-    "spec": "assets/img/popextrude3d_spec.webp"
+    "spec": "assets/img/popextrude3d_spec.webp",
+    "ywft": "https://www.youworkforthem.com/font/T37108/popextrude3d"
   },
   {
     "slug": "eaveretro",
@@ -485,7 +487,8 @@
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 27,
     "hero": "assets/img/eaveretro_hero.webp",
-    "spec": "assets/img/eaveretro_spec.webp"
+    "spec": "assets/img/eaveretro_spec.webp",
+    "ywft": "https://www.youworkforthem.com/font/T37155/eaveretro"
   },
   {
     "slug": "meltdrip",
@@ -1525,7 +1528,8 @@
     "payhip": "https://payhip.com/b/mJ2Fh",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-cyberstencil-oval-042"
   },
   {
     "id": 71,
@@ -1551,7 +1555,8 @@
     "hero": "assets/img/fzpz-widebase-oval_hero.webp",
     "spec": "assets/img/fzpz-widebase-oval_spec.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292685",
-    "payhip": "https://payhip.com/b/yY7u9"
+    "payhip": "https://payhip.com/b/yY7u9",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-widebase-oval"
   },
   {
     "id": 72,
@@ -1577,7 +1582,8 @@
     "hero": "assets/img/fzpz-liquidtwist_hero.webp",
     "spec": "assets/img/fzpz-liquidtwist_spec.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292688",
-    "payhip": "https://payhip.com/b/S0Jsw"
+    "payhip": "https://payhip.com/b/S0Jsw",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist"
   },
   {
     "id": 73,
@@ -1603,7 +1609,8 @@
     "hero": "assets/img/fzpz-tilt-oval_hero.webp",
     "spec": "assets/img/fzpz-tilt-oval_spec.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292705",
-    "payhip": "https://payhip.com/b/Nmw4E"
+    "payhip": "https://payhip.com/b/Nmw4E",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-tilt-oval"
   },
   {
     "id": 74,
@@ -1629,7 +1636,8 @@
     "hero": "assets/img/fzpz-upright-oval_hero.webp",
     "spec": "assets/img/fzpz-upright-oval_spec.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292707",
-    "payhip": "https://payhip.com/b/wgrWm"
+    "payhip": "https://payhip.com/b/wgrWm",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-upright-oval"
   },
   {
     "id": 75,
@@ -1655,7 +1663,8 @@
     "hero": "assets/img/fzpz-showa-oval-latin-duo_hero.webp",
     "spec": "assets/img/fzpz-showa-oval-latin-duo_spec.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292710",
-    "payhip": "https://payhip.com/b/mobkA"
+    "payhip": "https://payhip.com/b/mobkA",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-showa-oval-latin-duo"
   },
   {
     "id": 76,
@@ -1681,7 +1690,8 @@
     "hero": "assets/img/fzpz-irontuscan-oval_hero.webp",
     "spec": "assets/img/fzpz-irontuscan-oval_spec.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292716",
-    "payhip": "https://payhip.com/b/AMYwh"
+    "payhip": "https://payhip.com/b/AMYwh",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-irontuscan-oval"
   },
   {
     "id": 77,
@@ -1707,6 +1717,82 @@
     "hero": "assets/img/fzpz-liquidtwist-oval_hero.webp",
     "spec": "assets/img/fzpz-liquidtwist-oval_spec.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292720",
-    "payhip": "https://payhip.com/b/9Ynhr"
+    "payhip": "https://payhip.com/b/9Ynhr",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist-oval"
+  },
+  {
+    "id": 78,
+    "slug": "fzpz-quirkhan-complete",
+    "flagship": false,
+    "cat": "handwriting",
+    "script": "tc",
+    "en": "FZPZ QuirkHan Complete",
+    "zh": "拙趣體 完整版",
+    "ja": "QuirkHan 完全版",
+    "styles": "1 Style (Regular)",
+    "styles_zh": "1 個字樣（Regular）",
+    "styles_ja": "1スタイル（Regular）",
+    "glyphs": "18,000 Han characters · 18,564 Unicode code points",
+    "glyphs_zh": "18,000 個漢字・18,564 個 Unicode 碼位",
+    "glyphs_ja": "漢字18,000字・Unicode 18,564コードポイント",
+    "desc_en": "A Traditional Chinese handwriting face with slightly irregular strokes for short headlines and everyday lettering. The expanded character set includes less common characters used in personal and place names.",
+    "desc_zh": "帶有手寫起伏的繁體中文字型，適合手帳短句、店名與日常標題。完整字庫補入用於姓名與地名的罕用字。",
+    "desc_ja": "手書きの揺れを残した繁体字書体。手帳の短文、店名、見出しに向け、人名や地名に使われる珍しい漢字も収録しています。",
+    "tech_en": "TrueType (.TTF) · 1000 UPM",
+    "tech_zh": "TrueType (.TTF) · 1000 UPM",
+    "tech_ja": "TrueType (.TTF) · 1000 UPM",
+    "hero": "assets/img/fzpz-quirkhan-complete_hero.webp",
+    "spec": "assets/img/fzpz-quirkhan-complete_spec.webp"
+  },
+  {
+    "id": 79,
+    "slug": "fzpz-brush-sign-tc",
+    "flagship": false,
+    "cat": "display",
+    "script": "tc",
+    "en": "FZPZ Brush Sign TC",
+    "zh": "粗筆招牌體",
+    "ja": "太筆看板体（繁体字）",
+    "styles": "1 Style (Regular)",
+    "styles_zh": "1 個字樣（Regular）",
+    "styles_ja": "1スタイル（Regular）",
+    "glyphs": "18,000 Han characters · 18,104 Unicode code points",
+    "glyphs_zh": "18,000 個漢字・18,104 個 Unicode 碼位",
+    "glyphs_ja": "漢字18,000字・Unicode 18,104コードポイント",
+    "desc_en": "A bold brush-lettered Traditional Chinese face for shop signs, menu headlines and packaging. Latin letters and numerals are included, with contextual alternates for partially connected Latin lettering.",
+    "desc_zh": "用粗筆手寫線條表現店招、菜單標題與包裝品名。內含英數，拉丁字母支援 OpenType 半連寫。",
+    "desc_ja": "太い筆跡を生かした繁体字書体。店舗の看板、メニューの見出し、パッケージに向き、英数字や欧文の一部をつなぐOpenType機能を収録しています。",
+    "tech_en": "TrueType (.TTF) · 1000 UPM · Contextual Alternates",
+    "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 半連寫",
+    "tech_ja": "TrueType (.TTF) · 1000 UPM · 文脈に応じた字形切替",
+    "hero": "assets/img/fzpz-brush-sign-tc_hero.webp",
+    "spec": "assets/img/fzpz-brush-sign-tc_spec.webp"
+  },
+  {
+    "id": 80,
+    "slug": "fzpz-zhuoxie-bopomofo",
+    "flagship": false,
+    "cat": "handwriting",
+    "script": "cjk",
+    "en": "FZPZ ZhuoXie Bopomofo",
+    "zh": "拙寫注音版",
+    "ja": "拙寫 注音符号版",
+    "styles": "1 Style (Regular)",
+    "styles_zh": "1 個字樣（Regular）",
+    "styles_ja": "1スタイル（Regular）",
+    "glyphs": "352 Unicode code points · Bopomofo, kana and Latin",
+    "glyphs_zh": "352 個 Unicode 碼位・注音、假名與英數",
+    "glyphs_ja": "Unicode 352コードポイント・注音符号、かな、英数字",
+    "desc_en": "A pointed handwriting face for horizontal Bopomofo headlines and short phrases. It includes tone marks, Japanese kana, Latin letters, numerals and punctuation.",
+    "desc_zh": "以拙寫體武俠版的尖筆造形設計注音，適合橫排短句與標題。收錄聲調、日文假名、英數及標點。",
+    "desc_ja": "切れのある筆致を持つ注音符号の書体。横組みの短文や見出しに向き、声調記号、かな、英数字、約物も収録しています。",
+    "script_tag_en": "Bopomofo · Japanese kana · Latin",
+    "script_tag_zh": "注音・日文假名・英數",
+    "script_tag_ja": "注音符号・かな・英数字",
+    "tech_en": "TrueType (.TTF) · 1000 UPM · Horizontal setting",
+    "tech_zh": "TrueType (.TTF) · 1000 UPM · 橫排",
+    "tech_ja": "TrueType (.TTF) · 1000 UPM · 横組み",
+    "hero": "assets/img/fzpz-zhuoxie-bopomofo_hero.webp",
+    "spec": "assets/img/fzpz-zhuoxie-bopomofo_spec.webp"
   }
 ]
