@@ -1742,7 +1742,10 @@
     "tech_zh": "TrueType (.TTF) · 1000 UPM",
     "tech_ja": "TrueType (.TTF) · 1000 UPM",
     "hero": "assets/img/fzpz-quirkhan-complete_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-complete_spec.webp"
+    "spec": "assets/img/fzpz-quirkhan-complete_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9314397",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-quirkhan-complete",
+    "payhip": "https://payhip.com/b/M3mJu"
   },
   {
     "id": 79,
