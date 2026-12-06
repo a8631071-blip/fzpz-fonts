@@ -1769,7 +1769,9 @@
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 半連寫",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · 文脈に応じた字形切替",
     "hero": "assets/img/fzpz-brush-sign-tc_hero.webp",
-    "spec": "assets/img/fzpz-brush-sign-tc_spec.webp"
+    "spec": "assets/img/fzpz-brush-sign-tc_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315150",
+    "payhip": "https://payhip.com/b/tV20S"
   },
   {
     "id": 80,
@@ -1796,7 +1798,9 @@
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 橫排",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · 横組み",
     "hero": "assets/img/fzpz-zhuoxie-bopomofo_hero.webp",
-    "spec": "assets/img/fzpz-zhuoxie-bopomofo_spec.webp"
+    "spec": "assets/img/fzpz-zhuoxie-bopomofo_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315152",
+    "payhip": "https://payhip.com/b/tRmo1"
   },
   {
     "id": 81,
@@ -1820,7 +1824,10 @@
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
     "hero": "assets/img/fzpz-quirkhan-oval-duo_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-oval-duo_spec.webp"
+    "spec": "assets/img/fzpz-quirkhan-oval-duo_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315139",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-quirkhan-oval-duo",
+    "payhip": "https://payhip.com/b/Lzp1S"
   },
   {
     "id": 82,
@@ -1844,7 +1851,9 @@
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
     "hero": "assets/img/fzpz-quirkhan-puffy-tilt_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-puffy-tilt_spec.webp"
+    "spec": "assets/img/fzpz-quirkhan-puffy-tilt_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315144",
+    "payhip": "https://payhip.com/b/7aIu1"
   },
   {
     "id": 83,
@@ -1868,7 +1877,9 @@
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
     "hero": "assets/img/fzpz-quirkhan-puffy_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-puffy_spec.webp"
+    "spec": "assets/img/fzpz-quirkhan-puffy_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315147",
+    "payhip": "https://payhip.com/b/0QzdF"
   },
   {
     "id": 84,
@@ -1892,7 +1903,9 @@
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
     "hero": "assets/img/fzpz-curve-tc_hero.webp",
-    "spec": "assets/img/fzpz-curve-tc_spec.webp"
+    "spec": "assets/img/fzpz-curve-tc_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315155",
+    "payhip": "https://payhip.com/b/he7HA"
   },
   {
     "id": 85,
@@ -1919,7 +1932,9 @@
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
     "hero": "assets/img/fzpz-barrel-puffy-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-barrel-puffy-zhuyin_spec.webp"
+    "spec": "assets/img/fzpz-barrel-puffy-zhuyin_spec.webp",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315158",
+    "payhip": "https://payhip.com/b/RM8XT"
   },
   {
     "id": 86,
@@ -1946,7 +1961,9 @@
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
     "hero": "assets/img/fzpz-ink-wedge-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-ink-wedge-zhuyin_spec.webp"
+    "spec": "assets/img/fzpz-ink-wedge-zhuyin_spec.webp",
+    "payhip": "https://payhip.com/b/CfoIc",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315220"
   },
   {
     "id": 87,
@@ -1973,7 +1990,9 @@
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
     "hero": "assets/img/fzpz-xiliu-ming-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-xiliu-ming-zhuyin_spec.webp"
+    "spec": "assets/img/fzpz-xiliu-ming-zhuyin_spec.webp",
+    "payhip": "https://payhip.com/b/R9Sws",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315225"
   },
   {
     "id": 88,
@@ -2000,7 +2019,9 @@
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
     "hero": "assets/img/fzpz-hyperwide-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-hyperwide-zhuyin_spec.webp"
+    "spec": "assets/img/fzpz-hyperwide-zhuyin_spec.webp",
+    "payhip": "https://payhip.com/b/HFeo0",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315228"
   },
   {
     "id": 89,
@@ -2027,6 +2048,8 @@
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
     "hero": "assets/img/fzpz-pinch-star-063-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-pinch-star-063-zhuyin_spec.webp"
+    "spec": "assets/img/fzpz-pinch-star-063-zhuyin_spec.webp",
+    "payhip": "https://payhip.com/b/B8wDz",
+    "booth": "https://fanzaopangzi.booth.pm/items/9315234"
   }
 ]
