@@ -594,13 +594,17 @@
     .modal-media img { display: block; width: 100%; height: auto; max-height: 60vh; object-fit: contain; }
     .view-tabs { flex-wrap: wrap; }
     .view-tab { min-height: 44px; }
-    #m-zoom { display: block; cursor: zoom-in; }
+    #m-zoom {
+      display: block; width: min(100%, 90vh); aspect-ratio: 3 / 2;
+      margin-inline: auto; cursor: zoom-in;
+    }
+    #m-zoom img { width: 100%; height: 100%; max-height: none; object-fit: contain; }
     @media (max-width: 640px) {
       .hero { padding-block: 26px 20px; }
       .hero .metrics { display: none; }
       #catalogue, #licensing { scroll-margin-top: 126px; }
       .card-body { padding: 12px; }
-      .modal-media img { max-height: 46vh; }
+      #m-zoom { width: min(100%, 69vh); }
       .grid { gap: 16px; }
     }
   </style>
