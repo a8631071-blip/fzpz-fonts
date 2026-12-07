@@ -575,7 +575,10 @@
       display: block; width: 100%; padding: 0; border: 0; border-radius: 0;
       aspect-ratio: auto; cursor: zoom-in;
     }
-    .thumb-wrap img { display: block; width: 100%; height: auto; object-fit: contain; }
+    .thumb-wrap img {
+      display: block; width: auto; height: auto; max-width: 100%;
+      max-height: min(56vh, 560px); margin-inline: auto; object-fit: contain;
+    }
     .card:hover .thumb-wrap img { transform: none; }
     .card-body { padding: 14px 20px 12px; }
     .card-desc { margin-block: 6px; }
@@ -1018,7 +1021,7 @@
       en: { hero: "Cover", spec: "Specimen", application: "In Use", latin: "Latin only · Chinese characters are not included", zhuyin: "Bopomofo with tone marks", buy: "Buy this font" },
       ja: { hero: "表紙", spec: "書体見本", application: "使用例", latin: "欧文専用・中国語の文字は含まれません", zhuyin: "声調記号付き注音符号", buy: "購入する" }
     };
-    let activeArtwork = "spec";
+    let activeArtwork = "hero";
     let modalReturnTarget = null;
 
     function specimenNote(it) {
@@ -1060,7 +1063,7 @@
         card.dataset.font = it.slug;
         card.innerHTML = `
           <button type="button" class="thumb-wrap">
-            <img width="1060" height="${it.specimenHeight}" src="${it.spec}" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async" />
+            <img width="${it.coverWidth}" height="${it.coverHeight}" src="${it.hero}" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async" />
           </button>
           <div class="card-body">
             <div class="card-meta">${fmtGlyphs(it)}</div>
@@ -1074,7 +1077,7 @@
               ${store ? '<a target="_blank" rel="noopener" href="' + store + '">' + ARTWORK_LABELS[currentLang].buy + '</a>' : ''}
             </div>
           </div>`;
-        card.querySelector("img").alt = it.specimenTitle + " — " + it.specimenText;
+        card.querySelector("img").alt = loc.title + " · " + ARTWORK_LABELS[currentLang].hero;
         card.querySelector(".thumb-wrap").setAttribute("aria-label", loc.title + " · " + dict.inspect);
         card.querySelectorAll("button").forEach(button => button.addEventListener("click", () => {
           modalReturnTarget = button;
@@ -1093,7 +1096,7 @@
       const dict = I18N[currentLang];
       const loc = getLocalized(it);
       const scriptLabel = it["script_tag_" + currentLang] || dict.script_tag[it.script];
-      switchArtwork(sameCard ? activeArtwork : "spec");
+      switchArtwork(sameCard ? activeArtwork : "hero");
       const note = document.getElementById("m-note");
       note.textContent = specimenNote(it);
       note.hidden = !note.textContent;
