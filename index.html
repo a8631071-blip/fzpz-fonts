@@ -20,9 +20,6 @@
   <meta property="og:image:alt" content="米白底上的 FP 墨字標誌與 Fanzao Pangzi Fonts 字樣">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://a8631071-blip.github.io/fzpz-fonts/assets/og-cover.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #F6F4EF;
@@ -564,6 +561,43 @@
       .dist-box { padding: 24px; }
       .search-input { width: 100%; }
     }
+    :root {
+      --serif: system-ui, sans-serif;
+      --sans: system-ui, sans-serif;
+    }
+    .hero { padding-block: 42px 26px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 56px); }
+    .metrics { margin-top: 24px; }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .card { cursor: default; min-width: 0; }
+    .thumb-wrap {
+      display: block; width: 100%; padding: 0; border: 0; border-radius: 0;
+      aspect-ratio: auto; cursor: zoom-in;
+    }
+    .thumb-wrap img { display: block; width: 100%; height: auto; object-fit: contain; }
+    .card:hover .thumb-wrap img { transform: none; }
+    .card-body { padding: 14px 20px 12px; }
+    .card-desc { margin-block: 6px; }
+    .sample-note { color: var(--muted); font-size: 13px; margin: 6px 0; }
+    .card-foot a, .card-foot button {
+      font: inherit; color: inherit; border: 0; padding: 6px 0; background: transparent;
+      text-decoration: underline; text-underline-offset: .22em; cursor: pointer;
+    }
+    .card-foot { justify-content: flex-start; gap: 8px 20px; flex-wrap: wrap; }
+    .card-foot > span:first-child { margin-right: auto; }
+    .modal { min-width: 0; }
+    .modal-media { min-width: 0; align-self: start; }
+    .modal-media img { display: block; width: 100%; height: auto; max-height: 60vh; object-fit: contain; }
+    .view-tabs { flex-wrap: wrap; }
+    .view-tab { min-height: 44px; }
+    #m-zoom { display: block; cursor: zoom-in; }
+    @media (max-width: 640px) {
+      .hero { padding-block: 26px 20px; }
+      .hero .metrics { display: none; }
+      .card-body { padding: 12px; }
+      .modal-media img { max-height: 46vh; }
+      .grid { gap: 16px; }
+    }
   </style>
 </head>
 <body>
@@ -686,13 +720,14 @@
   </footer>
 
   <!-- Lightbox Modal -->
-  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="m-title">
     <div class="modal" id="modal-box">
       <div class="modal-media">
-        <img id="m-img" src="" alt="" />
+        <a id="m-zoom" target="_blank" rel="noopener"><img id="m-img" alt="" /></a>
         <div class="view-tabs">
-          <button class="view-tab active" id="tab-hero" data-i18n="tab_hero">Studio Mockup</button>
-          <button class="view-tab" id="tab-spec" data-i18n="tab_spec">Type Specimen</button>
+          <button type="button" class="view-tab" data-artwork="hero"></button>
+          <button type="button" class="view-tab" data-artwork="spec"></button>
+          <button type="button" class="view-tab" data-artwork="application"></button>
         </div>
       </div>
       <div class="modal-info">
@@ -701,6 +736,7 @@
         <h3 class="modal-title" id="m-title"></h3>
         <div class="modal-alt" id="m-alt"></div>
         <p class="modal-desc" id="m-desc"></p>
+        <p class="sample-note" id="m-note" hidden></p>
         <div class="modal-specs">
           <div><strong data-i18n="sp_styles">Styles:</strong> <span id="m-styles"></span></div>
           <div><strong data-i18n="sp_glyphs">Coverage:</strong> <span id="m-glyphs"></span></div>
@@ -975,48 +1011,90 @@
       return true;
     }
 
+    const ARTWORK_LABELS = {
+      zh: { hero: "封面", spec: "展示圖", application: "字型運用圖", latin: "純拉丁字型｜不含中文", zhuyin: "注音字型｜含聲調", buy: "前往購買" },
+      en: { hero: "Cover", spec: "Specimen", application: "In Use", latin: "Latin only · Chinese characters are not included", zhuyin: "Bopomofo with tone marks", buy: "Buy this font" },
+      ja: { hero: "表紙", spec: "書体見本", application: "使用例", latin: "欧文専用・中国語の文字は含まれません", zhuyin: "声調記号付き注音符号", buy: "購入する" }
+    };
+    let activeArtwork = "spec";
+    let modalReturnTarget = null;
+
+    function specimenNote(it) {
+      return ARTWORK_LABELS[currentLang][it.specimenKind] || "";
+    }
+
+    function switchArtwork(key) {
+      activeArtwork = key;
+      const labels = ARTWORK_LABELS[currentLang];
+      const image = document.getElementById("m-img");
+      const zoom = document.getElementById("m-zoom");
+      const title = getLocalized(activeItem).title;
+      image.src = activeItem[key];
+      image.alt = key === "spec"
+        ? activeItem.specimenTitle + " — " + activeItem.specimenText
+        : title + " · " + labels[key];
+      zoom.href = image.src;
+      zoom.setAttribute("aria-label", title + " · " + labels[key]);
+      document.querySelectorAll("[data-artwork]").forEach(button => {
+        const selected = button.dataset.artwork === key;
+        button.textContent = labels[button.dataset.artwork];
+        button.classList.toggle("active", selected);
+        button.setAttribute("aria-pressed", String(selected));
+      });
+    }
+
     function renderGrid() {
       const grid = document.getElementById("grid");
       const dict = I18N[currentLang];
       const filtered = DATA.filter(matchesFilter);
       document.getElementById("result-count").textContent = `${filtered.length} / ${DATA.length}`;
       grid.innerHTML = "";
-      filtered.forEach(it => {
+      filtered.forEach((it, index) => {
         const loc = getLocalized(it);
-        const badgeText = it.flagship ? dict.badges.flagship : (dict.badges[it.cat] || it.cat.toUpperCase());
-        const hasStoreLink = it.booth || it.gumroad || it.payhip || it.ywft;
+        const store = it.booth || it.gumroad || it.payhip || it.ywft;
+        const note = specimenNote(it);
         const card = document.createElement("article");
         card.className = "card";
+        card.dataset.font = it.slug;
         card.innerHTML = `
-          <div class="thumb-wrap">
-            <img src="${it.hero}" alt="${loc.title}" loading="lazy" />
-            <span class="badge ${it.flagship ? 'flagship' : ''}">${badgeText}</span>
-          </div>
+          <button type="button" class="thumb-wrap">
+            <img width="1060" height="${it.specimenHeight}" src="${it.spec}" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async" />
+          </button>
           <div class="card-body">
-            <div class="card-meta">${String(it.id).padStart(2, '0')} · ${fmtGlyphs(it)}</div>
+            <div class="card-meta">${fmtGlyphs(it)}</div>
             <h3 class="card-title">${loc.title}</h3>
             <div class="card-sub">${loc.alt}</div>
+            ${note ? '<p class="sample-note">' + note + '</p>' : ''}
             <p class="card-desc">${loc.desc}</p>
             <div class="card-foot">
               <span>${fmtStylesShort(it)}</span>
-              <span>${hasStoreLink ? dict.inspect : dict.inspect_preview}</span>
+              <button type="button">${dict.inspect}</button>
+              ${store ? '<a target="_blank" rel="noopener" href="' + store + '">' + ARTWORK_LABELS[currentLang].buy + '</a>' : ''}
             </div>
-          </div>
-        `;
-        card.addEventListener("click", () => openModal(it));
+          </div>`;
+        card.querySelector("img").alt = it.specimenTitle + " — " + it.specimenText;
+        card.querySelector(".thumb-wrap").setAttribute("aria-label", loc.title + " · " + dict.inspect);
+        card.querySelectorAll("button").forEach(button => button.addEventListener("click", () => {
+          modalReturnTarget = button;
+          openModal(it);
+        }));
         grid.appendChild(card);
       });
     }
 
     function openModal(it) {
+      const sameCard = activeItem === it;
       activeItem = it;
+      const url = new URL(location.href);
+      url.searchParams.set("font", it.slug);
+      history.replaceState(null, "", url);
       const dict = I18N[currentLang];
       const loc = getLocalized(it);
       const scriptLabel = it["script_tag_" + currentLang] || dict.script_tag[it.script];
-      document.getElementById("m-img").src = it.hero;
-      document.getElementById("m-img").alt = loc.title;
-      document.getElementById("tab-hero").classList.add("active");
-      document.getElementById("tab-spec").classList.remove("active");
+      switchArtwork(sameCard ? activeArtwork : "spec");
+      const note = document.getElementById("m-note");
+      note.textContent = specimenNote(it);
+      note.hidden = !note.textContent;
       document.getElementById("m-badge").textContent = `${String(it.id).padStart(2, '0')} · ${scriptLabel}`;
       document.getElementById("m-title").textContent = loc.title;
       document.getElementById("m-alt").textContent = loc.alt;
@@ -1043,11 +1121,18 @@
       }
       linksEl.innerHTML += `<a class="btn btn-outline" href="mailto:wenhaoelep@gmail.com?subject=Typeface%20Inquiry%20-%20${encodeURIComponent(it.en)}">${dict.req_trial}</a>`;
       document.getElementById("modal-backdrop").classList.add("open");
+      if (!sameCard) document.getElementById("m-close").focus({ preventScroll: true });
     }
 
     function closeModal() {
+      if (!activeItem) return;
       activeItem = null;
       document.getElementById("modal-backdrop").classList.remove("open");
+      const url = new URL(location.href);
+      url.searchParams.delete("font");
+      history.replaceState(null, "", url);
+      modalReturnTarget?.focus({ preventScroll: true });
+      modalReturnTarget = null;
     }
 
     document.getElementById("m-close").addEventListener("click", closeModal);
@@ -1056,17 +1141,8 @@
     });
     document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
 
-    document.getElementById("tab-hero").addEventListener("click", () => {
-      if (!activeItem) return;
-      document.getElementById("m-img").src = activeItem.hero;
-      document.getElementById("tab-hero").classList.add("active");
-      document.getElementById("tab-spec").classList.remove("active");
-    });
-    document.getElementById("tab-spec").addEventListener("click", () => {
-      if (!activeItem) return;
-      document.getElementById("m-img").src = activeItem.spec;
-      document.getElementById("tab-spec").classList.add("active");
-      document.getElementById("tab-hero").classList.remove("active");
+    document.querySelectorAll("[data-artwork]").forEach(button => {
+      button.addEventListener("click", () => switchArtwork(button.dataset.artwork));
     });
 
     document.querySelectorAll(".lang-btn").forEach(btn => {
@@ -1095,6 +1171,9 @@
         DATA = items;
         currentLang = detectInitialLang();
         applyI18n();
+        const slug = new URLSearchParams(location.search).get("font");
+        const linked = DATA.find(item => item.slug === slug);
+        if (linked) openModal(linked);
       });
   </script>
 </body>

@@ -14,8 +14,14 @@
     "desc_ja": "都市看板・雑誌見出し向けに設計された長体ゴシック3ウエイト家族（Regular / Bold / Heavy）。",
     "booth": "https://fanzaopangzi.booth.pm/items/9227011",
     "id": 1,
-    "hero": "assets/img/narrowsignhei_hero.webp",
-    "spec": "assets/img/narrowsignhei_spec.webp"
+    "hero": "assets/specimen-2027/narrowsignhei-cover.webp",
+    "spec": "assets/specimen-2027/narrowsignhei-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/narrowsignhei-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "窄身招牌黑體",
+    "applicationTitle": "山城糕餅",
+    "specimenKind": "cjk"
   },
   {
     "slug": "hyperwide-cjk",
@@ -32,9 +38,15 @@
     "desc_ja": "1.44倍の光学的ワイド設計によるストリート・建築看板向けモダンゴシック体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9233406",
     "id": 2,
-    "hero": "assets/img/hyperwide-cjk_hero.webp",
-    "spec": "assets/img/hyperwide-cjk_spec.webp",
-    "ywft": "https://www.youworkforthem.com/font/T37189/hyperwide-cjk"
+    "hero": "assets/specimen-2027/hyperwide-cjk-cover.webp",
+    "spec": "assets/specimen-2027/hyperwide-cjk-specimen.webp",
+    "ywft": "https://www.youworkforthem.com/font/T37189/hyperwide-cjk",
+    "specimenHeight": 413,
+    "application": "assets/specimen-2027/hyperwide-cjk-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "超寬幅橫展黑體",
+    "applicationTitle": "海風書店",
+    "specimenKind": "cjk"
   },
   {
     "slug": "coopersoft-cjk",
@@ -51,8 +63,14 @@
     "desc_ja": "1970年代の温かみあるソフトセリフを和文・繁体字へ展開。コーヒー・ベーカリーパッケージ向け。",
     "booth": "https://fanzaopangzi.booth.pm/items/9233410",
     "id": 3,
-    "hero": "assets/img/coopersoft-cjk_hero.webp",
-    "spec": "assets/img/coopersoft-cjk_spec.webp"
+    "hero": "assets/specimen-2027/coopersoft-cjk-cover.webp",
+    "spec": "assets/specimen-2027/coopersoft-cjk-specimen.webp",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/coopersoft-cjk-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "歐美復古胖襯線",
+    "applicationTitle": "月光茶室",
+    "specimenKind": "cjk"
   },
   {
     "slug": "retro-taiwan-showa",
@@ -69,8 +87,14 @@
     "desc_ja": "台湾老街のホーロー看板と昭和商業レタリングを融合したノスタルジック書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9230623",
     "id": 4,
-    "hero": "assets/img/retro-taiwan-showa_hero.webp",
-    "spec": "assets/img/retro-taiwan-showa_spec.webp"
+    "hero": "assets/specimen-2027/retro-taiwan-showa-cover.webp",
+    "spec": "assets/specimen-2027/retro-taiwan-showa-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/retro-taiwan-showa-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "台灣老街昭和復古體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "slug": "wide-clerical-stele",
@@ -87,8 +111,14 @@
     "desc_ja": "漢代の碑刻隷書を現代の可読性で再構築。美術館ポスター・茶酒パッケージ向け。",
     "booth": "https://fanzaopangzi.booth.pm/items/9230626",
     "id": 5,
-    "hero": "assets/img/wide-clerical-stele_hero.webp",
-    "spec": "assets/img/wide-clerical-stele_spec.webp"
+    "hero": "assets/specimen-2027/wide-clerical-stele-cover.webp",
+    "spec": "assets/specimen-2027/wide-clerical-stele-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/wide-clerical-stele-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "寬扁碑刻隸書",
+    "applicationTitle": "島上來信",
+    "specimenKind": "cjk"
   },
   {
     "slug": "bricksilk-reverse",
@@ -105,8 +135,14 @@
     "desc_ja": "太い横画と繊細な縦画の逆コントラスト欧文ディスプレイ書体（312グリフ）。",
     "booth": "https://fanzaopangzi.booth.pm/items/9233431",
     "id": 6,
-    "hero": "assets/img/bricksilk-reverse_hero.webp",
-    "spec": "assets/img/bricksilk-reverse_spec.webp"
+    "hero": "assets/specimen-2027/bricksilk-reverse-cover.webp",
+    "spec": "assets/specimen-2027/bricksilk-reverse-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/bricksilk-reverse-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "BrickSilk Reverse",
+    "applicationTitle": "Golden Hour",
+    "specimenKind": "latin"
   },
   {
     "slug": "boldbrush-running",
@@ -122,9 +158,15 @@
     "desc_zh": "濃墨飽滿、筆勢流暢的現代粗行書毛筆字體，專攻餐飲招牌、拉麵居酒屋海報與茶酒禮盒，內建台灣傳承異體（ss01）。",
     "desc_ja": "力強い筆致と躍動感のある太行書体。ラーメン店看板・居酒屋メニュー・日本酒ラベル向け。",
     "booth": "https://fanzaopangzi.booth.pm/items/9239327",
-    "hero": "assets/img/boldbrush-running_hero.webp",
-    "spec": "assets/img/boldbrush-running_spec.webp",
-    "id": 7
+    "hero": "assets/specimen-2027/boldbrush-running-cover.webp",
+    "spec": "assets/specimen-2027/boldbrush-running-specimen.webp",
+    "id": 7,
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/boldbrush-running-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "濃墨粗行書",
+    "applicationTitle": "今天喝杯茶",
+    "specimenKind": "cjk"
   },
   {
     "slug": "velvet-plume-script",
@@ -140,9 +182,15 @@
     "desc_zh": "優雅流暢的現代沾水筆英文書法花體，內建 477 字形、OpenType 真連筆（calt/liga）與 1,740 組字距，主打婚禮喜帖與香水精品。",
     "desc_ja": "calt・liga・1,740カーニング搭載の本格欧文カリグラフィー筆記体（477グリフ）。",
     "booth": "https://fanzaopangzi.booth.pm/items/9239331",
-    "hero": "assets/img/velvet-plume-script_hero.webp",
-    "spec": "assets/img/velvet-plume-script_spec.webp",
-    "id": 8
+    "hero": "assets/specimen-2027/velvet-plume-script-cover.webp",
+    "spec": "assets/specimen-2027/velvet-plume-script-specimen.webp",
+    "id": 8,
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/velvet-plume-script-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Velvet Plume Script",
+    "applicationTitle": "Dear December",
+    "specimenKind": "latin"
   },
   {
     "slug": "route66-signwriter",
@@ -158,9 +206,15 @@
     "desc_zh": "1950 年代美式手工招牌平刷連筆體，477 字形含 OpenType 真連筆與 1,740 組字距，適合咖啡烘焙與復古餐飲品牌。",
     "desc_ja": "1950年代アメリカン看板風のレトロ欧文ブラシ筆記体（477グリフ・真連字対応）。",
     "booth": "https://fanzaopangzi.booth.pm/items/9239333",
-    "hero": "assets/img/route66-signwriter_hero.webp",
-    "spec": "assets/img/route66-signwriter_spec.webp",
-    "id": 9
+    "hero": "assets/specimen-2027/route66-signwriter-cover.webp",
+    "spec": "assets/specimen-2027/route66-signwriter-specimen.webp",
+    "id": 9,
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/route66-signwriter-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Route66 Signwriter",
+    "applicationTitle": "AFTER HOURS",
+    "specimenKind": "latin"
   },
   {
     "slug": "ceo-autograph",
@@ -176,9 +230,15 @@
     "desc_zh": "俐落纖細的現代時尚簽名連筆體，477 字形含 OpenType 真連筆與 1,740 組字距，專為攝影工作室與精品服飾打造。",
     "desc_ja": "洗練された細身のモダン欧文サイン筆記体。フォトスタジオ・アパレル向け（477グリフ）。",
     "booth": "https://fanzaopangzi.booth.pm/items/9239336",
-    "hero": "assets/img/ceo-autograph_hero.webp",
-    "spec": "assets/img/ceo-autograph_spec.webp",
-    "id": 10
+    "hero": "assets/specimen-2027/ceo-autograph-cover.webp",
+    "spec": "assets/specimen-2027/ceo-autograph-specimen.webp",
+    "id": 10,
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/ceo-autograph-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "CEO Autograph",
+    "applicationTitle": "WINTER MARKET",
+    "specimenKind": "latin"
   },
   {
     "slug": "hyperwide-display-latin",
@@ -195,8 +255,14 @@
     "desc_ja": "欧文ブランドロゴ・ストリートデザイン向けの純欧文312グリフ版。",
     "booth": "https://fanzaopangzi.booth.pm/items/9233426",
     "id": 11,
-    "hero": "assets/img/hyperwide-display-latin_hero.webp",
-    "spec": "assets/img/hyperwide-display-latin_spec.webp"
+    "hero": "assets/specimen-2027/hyperwide-display-latin-cover.webp",
+    "spec": "assets/specimen-2027/hyperwide-display-latin-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/hyperwide-display-latin-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "HyperWide Display",
+    "applicationTitle": "Golden Hour",
+    "specimenKind": "latin"
   },
   {
     "slug": "coopersoft-retro-latin",
@@ -213,8 +279,14 @@
     "desc_ja": "70年代アメリカンレトロな丸みのある欧文ディスプレイ書体（312グリフ）。",
     "booth": "https://fanzaopangzi.booth.pm/items/9233428",
     "id": 12,
-    "hero": "assets/img/coopersoft-retro-latin_hero.webp",
-    "spec": "assets/img/coopersoft-retro-latin_spec.webp"
+    "hero": "assets/specimen-2027/coopersoft-retro-latin-cover.webp",
+    "spec": "assets/specimen-2027/coopersoft-retro-latin-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/coopersoft-retro-latin-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "CooperSoft Retro",
+    "applicationTitle": "Café Riverside",
+    "specimenKind": "latin"
   },
   {
     "slug": "golden-reading-hei",
@@ -231,8 +303,14 @@
     "desc_ja": "長文可読性とUI表示に最適化した和欧混植バランス設計のゴシック体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9228754",
     "id": 13,
-    "hero": "assets/img/golden-reading-hei_hero.webp",
-    "spec": "assets/img/golden-reading-hei_spec.webp"
+    "hero": "assets/specimen-2027/golden-reading-hei-cover.webp",
+    "spec": "assets/specimen-2027/golden-reading-hei-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/golden-reading-hei-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "閱讀黑體",
+    "applicationTitle": "沿著海岸散步",
+    "specimenKind": "cjk"
   },
   {
     "slug": "taiwan-textbook-kai",
@@ -249,8 +327,14 @@
     "desc_ja": "端正で明快な骨格を持つ教育・文化出版向け楷書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9228761",
     "id": 14,
-    "hero": "assets/img/taiwan-textbook-kai_hero.webp",
-    "spec": "assets/img/taiwan-textbook-kai_spec.webp"
+    "hero": "assets/specimen-2027/taiwan-textbook-kai-cover.webp",
+    "spec": "assets/specimen-2027/taiwan-textbook-kai-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/taiwan-textbook-kai-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "台灣教材楷體",
+    "applicationTitle": "島上來信",
+    "specimenKind": "cjk"
   },
   {
     "slug": "barrel-puffy",
@@ -267,8 +351,14 @@
     "desc_ja": "ぷっくり膨らんだバルーン調のポップディスプレイ書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9226997",
     "id": 15,
-    "hero": "assets/img/barrel-puffy_hero.webp",
-    "spec": "assets/img/barrel-puffy_spec.webp"
+    "hero": "assets/specimen-2027/barrel-puffy-cover.webp",
+    "spec": "assets/specimen-2027/barrel-puffy-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/barrel-puffy-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "泡芙氣球體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "slug": "pinch-star",
@@ -285,8 +375,14 @@
     "desc_ja": "くびれと星のような広がりを持つY2K・ポップ向けデザイン書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9227005",
     "id": 16,
-    "hero": "assets/img/pinch-star_hero.webp",
-    "spec": "assets/img/pinch-star_spec.webp"
+    "hero": "assets/specimen-2027/pinch-star-cover.webp",
+    "spec": "assets/specimen-2027/pinch-star-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/pinch-star-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "束腰星芒體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "slug": "yokobrick",
@@ -304,8 +400,14 @@
     "booth": "https://fanzaopangzi.booth.pm/",
     "ywft": "https://www.youworkforthem.com/font/T37037/yokobrick",
     "id": 17,
-    "hero": "assets/img/yokobrick_hero.webp",
-    "spec": "assets/img/yokobrick_spec.webp"
+    "hero": "assets/specimen-2027/yokobrick-cover.webp",
+    "spec": "assets/specimen-2027/yokobrick-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/yokobrick-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "重磚體",
+    "applicationTitle": "海風書店",
+    "specimenKind": "cjk"
   },
   {
     "slug": "zanblade",
@@ -323,8 +425,14 @@
     "booth": "https://fanzaopangzi.booth.pm/",
     "ywft": "https://www.youworkforthem.com/font/T37038/zanblade",
     "id": 18,
-    "hero": "assets/img/zanblade_hero.webp",
-    "spec": "assets/img/zanblade_spec.webp"
+    "hero": "assets/specimen-2027/zanblade-cover.webp",
+    "spec": "assets/specimen-2027/zanblade-specimen.webp",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/zanblade-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "疾刃體",
+    "applicationTitle": "月光茶室",
+    "specimenKind": "cjk"
   },
   {
     "slug": "arcadebit28",
@@ -341,8 +449,14 @@
     "desc_ja": "レトロゲーム・インディーゲームUI向けの28グリッド・ドット絵書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 19,
-    "hero": "assets/img/arcadebit28_hero.webp",
-    "spec": "assets/img/arcadebit28_spec.webp"
+    "hero": "assets/specimen-2027/arcadebit28-cover.webp",
+    "spec": "assets/specimen-2027/arcadebit28-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/arcadebit28-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "機台點陣28",
+    "applicationTitle": "海岸聲響",
+    "specimenKind": "cjk"
   },
   {
     "slug": "inkwedge",
@@ -359,8 +473,14 @@
     "desc_ja": "彫りの深い楔形エレメントが際立つアートブック・展示会向け書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 20,
-    "hero": "assets/img/inkwedge_hero.webp",
-    "spec": "assets/img/inkwedge_spec.webp"
+    "hero": "assets/specimen-2027/inkwedge-cover.webp",
+    "spec": "assets/specimen-2027/inkwedge-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/inkwedge-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "黑楔體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "slug": "togeedge",
@@ -377,8 +497,14 @@
     "desc_ja": "棘のような鋭利さを持つロック・ダークファンタジー向けゴシック体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 21,
-    "hero": "assets/img/togeedge_hero.webp",
-    "spec": "assets/img/togeedge_spec.webp"
+    "hero": "assets/specimen-2027/togeedge-cover.webp",
+    "spec": "assets/specimen-2027/togeedge-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/togeedge-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "棘影體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "slug": "bountyslab",
@@ -395,8 +521,14 @@
     "desc_ja": "ウエスタン木活字風の力強いスラブセリフ。クラフト酒ラベル・ポスター向け。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 22,
-    "hero": "assets/img/bountyslab_hero.webp",
-    "spec": "assets/img/bountyslab_spec.webp"
+    "hero": "assets/specimen-2027/bountyslab-cover.webp",
+    "spec": "assets/specimen-2027/bountyslab-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/bountyslab-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "通緝體",
+    "applicationTitle": "海風書店",
+    "specimenKind": "cjk"
   },
   {
     "slug": "cursewood",
@@ -413,8 +545,14 @@
     "desc_ja": "怪談・ホラー・サスペンス作品に映える木版彫刻調ディスプレイ書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 23,
-    "hero": "assets/img/cursewood_hero.webp",
-    "spec": "assets/img/cursewood_spec.webp"
+    "hero": "assets/specimen-2027/cursewood-cover.webp",
+    "spec": "assets/specimen-2027/cursewood-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/cursewood-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "刻怨體",
+    "applicationTitle": "月光茶室",
+    "specimenKind": "cjk"
   },
   {
     "slug": "dewdidone",
@@ -431,8 +569,14 @@
     "desc_ja": "雫型のボールターミナルが優雅なハイコントラスト明朝体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 24,
-    "hero": "assets/img/dewdidone_hero.webp",
-    "spec": "assets/img/dewdidone_spec.webp"
+    "hero": "assets/specimen-2027/dewdidone-cover.webp",
+    "spec": "assets/specimen-2027/dewdidone-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/dewdidone-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "淚珠明體",
+    "applicationTitle": "海岸聲響",
+    "specimenKind": "cjk"
   },
   {
     "slug": "dualoutline",
@@ -449,8 +593,14 @@
     "desc_ja": "二重線構造が際立つクラブフライヤー・ストリートアパレル向け書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 25,
-    "hero": "assets/img/dualoutline_hero.webp",
-    "spec": "assets/img/dualoutline_spec.webp"
+    "hero": "assets/specimen-2027/dualoutline-cover.webp",
+    "spec": "assets/specimen-2027/dualoutline-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/dualoutline-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "雙線潮體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "slug": "popextrude3d",
@@ -467,9 +617,15 @@
     "desc_ja": "立体影を内蔵したポップな3D見出し書体。動画サムネイル・ポスター向け。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 26,
-    "hero": "assets/img/popextrude3d_hero.webp",
-    "spec": "assets/img/popextrude3d_spec.webp",
-    "ywft": "https://www.youworkforthem.com/font/T37108/popextrude3d"
+    "hero": "assets/specimen-2027/popextrude3d-cover.webp",
+    "spec": "assets/specimen-2027/popextrude3d-specimen.webp",
+    "ywft": "https://www.youworkforthem.com/font/T37108/popextrude3d",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/popextrude3d-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "立影體3D",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "slug": "eaveretro",
@@ -486,9 +642,15 @@
     "desc_ja": "伝統建築の反り屋根を思わせる和風・オリエンタル向けデザイン書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 27,
-    "hero": "assets/img/eaveretro_hero.webp",
-    "spec": "assets/img/eaveretro_spec.webp",
-    "ywft": "https://www.youworkforthem.com/font/T37155/eaveretro"
+    "hero": "assets/specimen-2027/eaveretro-cover.webp",
+    "spec": "assets/specimen-2027/eaveretro-specimen.webp",
+    "ywft": "https://www.youworkforthem.com/font/T37155/eaveretro",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/eaveretro-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "飛簷體",
+    "applicationTitle": "海風書店",
+    "specimenKind": "cjk"
   },
   {
     "slug": "meltdrip",
@@ -505,8 +667,14 @@
     "desc_ja": "とろける液体の質感を取り入れたストリート・イベント向け書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 28,
-    "hero": "assets/img/meltdrip_hero.webp",
-    "spec": "assets/img/meltdrip_spec.webp"
+    "hero": "assets/specimen-2027/meltdrip-cover.webp",
+    "spec": "assets/specimen-2027/meltdrip-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/meltdrip-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "融墨體",
+    "applicationTitle": "月光茶室",
+    "specimenKind": "cjk"
   },
   {
     "slug": "cyberstencil",
@@ -523,8 +691,14 @@
     "desc_ja": "近未来SF・ミリタリー・工業デザイン向けのステンシル書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 29,
-    "hero": "assets/img/cyberstencil_hero.webp",
-    "spec": "assets/img/cyberstencil_spec.webp"
+    "hero": "assets/specimen-2027/cyberstencil-cover.webp",
+    "spec": "assets/specimen-2027/cyberstencil-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/cyberstencil-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "斷機體",
+    "applicationTitle": "海岸聲響",
+    "specimenKind": "cjk"
   },
   {
     "slug": "goldenhand-v1",
@@ -541,8 +715,14 @@
     "desc_ja": "手帳やVlog字幕に馴染む素直で読みやすい細ペン手書き書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9219917",
     "id": 30,
-    "hero": "assets/img/goldenhand-v1_hero.webp",
-    "spec": "assets/img/goldenhand-v1_spec.webp"
+    "hero": "assets/specimen-2027/goldenhand-v1-cover.webp",
+    "spec": "assets/specimen-2027/goldenhand-v1-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/goldenhand-v1-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "手帳硬筆體",
+    "applicationTitle": "留一張紙條",
+    "specimenKind": "cjk"
   },
   {
     "slug": "mochiround-v2",
@@ -559,8 +739,14 @@
     "desc_ja": "丸みと親しみやすさが魅力のカフェ・イラスト向け手書き書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 31,
-    "hero": "assets/img/mochiround-v2_hero.webp",
-    "spec": "assets/img/mochiround-v2_spec.webp"
+    "hero": "assets/specimen-2027/mochiround-v2-cover.webp",
+    "spec": "assets/specimen-2027/mochiround-v2-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/mochiround-v2-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "圓潤拙趣體",
+    "applicationTitle": "今天喝杯茶",
+    "specimenKind": "cjk"
   },
   {
     "slug": "stub-italic-pen",
@@ -577,8 +763,14 @@
     "desc_ja": "万年筆スタブニブの抑揚を活かした上品なレター手書き書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 32,
-    "hero": "assets/img/stub-italic-pen_hero.webp",
-    "spec": "assets/img/stub-italic-pen_spec.webp"
+    "hero": "assets/specimen-2027/stub-italic-pen-cover.webp",
+    "spec": "assets/specimen-2027/stub-italic-pen-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/stub-italic-pen-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "斜尖書信體",
+    "applicationTitle": "週末小記",
+    "specimenKind": "cjk"
   },
   {
     "slug": "parallel-blade-pen",
@@ -595,8 +787,14 @@
     "desc_ja": "カリグラフィー用パラレルペンのキレ味を再現したデザイン手書き体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 33,
-    "hero": "assets/img/parallel-blade-pen_hero.webp",
-    "spec": "assets/img/parallel-blade-pen_spec.webp"
+    "hero": "assets/specimen-2027/parallel-blade-pen-cover.webp",
+    "spec": "assets/specimen-2027/parallel-blade-pen-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/parallel-blade-pen-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "寬刃平行鋼筆",
+    "applicationTitle": "留一張紙條",
+    "specimenKind": "cjk"
   },
   {
     "slug": "fude-brush-pen",
@@ -613,8 +811,14 @@
     "desc_ja": "筆ペンの自然な強弱を活かした温かみのある行楷手書き書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 34,
-    "hero": "assets/img/fude-brush-pen_hero.webp",
-    "spec": "assets/img/fude-brush-pen_spec.webp"
+    "hero": "assets/specimen-2027/fude-brush-pen-cover.webp",
+    "spec": "assets/specimen-2027/fude-brush-pen-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fude-brush-pen-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "彎尖行楷美工筆",
+    "applicationTitle": "今天喝杯茶",
+    "specimenKind": "cjk"
   },
   {
     "slug": "chisel-marker-pop",
@@ -631,8 +835,14 @@
     "desc_ja": "店頭POP・イベント告知に映える元気な角芯マーカー手書き書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 35,
-    "hero": "assets/img/chisel-marker-pop_hero.webp",
-    "spec": "assets/img/chisel-marker-pop_spec.webp"
+    "hero": "assets/specimen-2027/chisel-marker-pop-cover.webp",
+    "spec": "assets/specimen-2027/chisel-marker-pop-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/chisel-marker-pop-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "斜切麥克筆POP",
+    "applicationTitle": "週末小記",
+    "specimenKind": "cjk"
   },
   {
     "slug": "wild-diary-note",
@@ -649,8 +859,14 @@
     "desc_ja": "リズムよく弾むような自由奔放な手書き日記書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 36,
-    "hero": "assets/img/wild-diary-note_hero.webp",
-    "spec": "assets/img/wild-diary-note_spec.webp"
+    "hero": "assets/specimen-2027/wild-diary-note-cover.webp",
+    "spec": "assets/specimen-2027/wild-diary-note-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/wild-diary-note-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "隨性跳動日記體",
+    "applicationTitle": "留一張紙條",
+    "specimenKind": "cjk"
   },
   {
     "slug": "doodle-hollow",
@@ -667,8 +883,14 @@
     "desc_ja": "落書き風のゆる可愛い手描きアウトライン書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 37,
-    "hero": "assets/img/doodle-hollow_hero.webp",
-    "spec": "assets/img/doodle-hollow_spec.webp"
+    "hero": "assets/specimen-2027/doodle-hollow-cover.webp",
+    "spec": "assets/specimen-2027/doodle-hollow-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/doodle-hollow-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "手繪塗鴉空心體",
+    "applicationTitle": "今天喝杯茶",
+    "specimenKind": "cjk"
   },
   {
     "slug": "comic-sticker-3d",
@@ -685,8 +907,14 @@
     "desc_ja": "立体影付きの手描きコミック風ディスプレイ書体。",
     "booth": "https://fanzaopangzi.booth.pm/",
     "id": 38,
-    "hero": "assets/img/comic-sticker-3d_hero.webp",
-    "spec": "assets/img/comic-sticker-3d_spec.webp"
+    "hero": "assets/specimen-2027/comic-sticker-3d-cover.webp",
+    "spec": "assets/specimen-2027/comic-sticker-3d-specimen.webp",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/comic-sticker-3d-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "手繪漫畫3D貼紙",
+    "applicationTitle": "週末小記",
+    "specimenKind": "cjk"
   },
   {
     "slug": "blackboard-chalk",
@@ -703,8 +931,14 @@
     "desc_ja": "チョークのかすれ質感を再現したカフェ黒板メニュー向け書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9219972",
     "id": 39,
-    "hero": "assets/img/blackboard-chalk_hero.webp",
-    "spec": "assets/img/blackboard-chalk_spec.webp"
+    "hero": "assets/specimen-2027/blackboard-chalk-cover.webp",
+    "spec": "assets/specimen-2027/blackboard-chalk-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/blackboard-chalk-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "粉筆黑板飛白體",
+    "applicationTitle": "留一張紙條",
+    "specimenKind": "cjk"
   },
   {
     "slug": "vellum-vow-duo",
@@ -721,13 +955,19 @@
     "desc_ja": "パリ風リガチャーセリフと優雅なカリグラフィー筆記体を組み合わせたウェディング＆フレグランス向けデュオ書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9246845",
     "id": 40,
-    "hero": "assets/img/vellum-vow-duo_hero_1129.webp",
-    "spec": "assets/img/vellum-vow-duo_spec.webp",
+    "hero": "assets/specimen-2027/vellum-vow-duo-cover.webp",
+    "spec": "assets/specimen-2027/vellum-vow-duo-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/vvouyx",
     "styles_zh": "2 款（連字襯線＋連筆花體）",
     "styles_ja": "2書体（リガチャーセリフ＋筆記体）",
     "glyphs_zh": "181＋475 個字形 · 32 組連字 · PUA 花飾",
-    "glyphs_ja": "181＋475グリフ · 32種のリガチャー · PUA"
+    "glyphs_ja": "181＋475グリフ · 32種のリガチャー · PUA",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/vellum-vow-duo-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Vellum Vow",
+    "applicationTitle": "WINTER MARKET",
+    "specimenKind": "latin"
   },
   {
     "slug": "iron-tuscan-3layer",
@@ -744,13 +984,19 @@
     "desc_ja": "Regular・Inline・Shadowの3層を完全同座標で重ねられる、クラフトビール＆ウイスキー向けヴィンテージ立体書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9246847",
     "id": 41,
-    "hero": "assets/img/iron-tuscan-3layer_hero_1129.webp",
-    "spec": "assets/img/iron-tuscan-3layer_spec.webp",
+    "hero": "assets/specimen-2027/iron-tuscan-3layer-cover.webp",
+    "spec": "assets/specimen-2027/iron-tuscan-3layer-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/lhckjy",
     "styles_zh": "3 層（Regular、Inline、Shadow）",
     "styles_ja": "3レイヤー（Regular・Inline・Shadow）",
     "glyphs_zh": "每層 149 個字形 · 三層 1:1 對位",
-    "glyphs_ja": "各レイヤー149グリフ · 3層同座標"
+    "glyphs_ja": "各レイヤー149グリフ · 3層同座標",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/iron-tuscan-3layer-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "IronTuscan",
+    "applicationTitle": "Golden Hour",
+    "specimenKind": "latin"
   },
   {
     "slug": "maison-vogue-ligature",
@@ -767,13 +1013,19 @@
     "desc_ja": "32種のカスタムリガチャーと繊細なヘアラインを備えた、ファッション誌・香水ラベル向けラグジュアリーセリフ書体。",
     "booth": "https://fanzaopangzi.booth.pm/items/9246852",
     "id": 42,
-    "hero": "assets/img/maison-vogue-ligature_hero_1129.webp",
-    "spec": "assets/img/maison-vogue-ligature_spec.webp",
+    "hero": "assets/specimen-2027/maison-vogue-ligature-cover.webp",
+    "spec": "assets/specimen-2027/maison-vogue-ligature-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/vocldf",
     "styles_zh": "1 款（Regular，含 32 組連字）",
     "styles_ja": "1スタイル（Regular・リガチャー32種）",
     "glyphs_zh": "181 個字形 · 32 組連字 · 30 個重音字母",
-    "glyphs_ja": "181グリフ · 32種のリガチャー · アクセント付き30字"
+    "glyphs_ja": "181グリフ · 32種のリガチャー · アクセント付き30字",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/maison-vogue-ligature-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "MaisonVogue Ligature",
+    "applicationTitle": "Café Riverside",
+    "specimenKind": "latin"
   },
   {
     "id": 43,
@@ -795,8 +1047,14 @@
     "desc_ja": "繁体字の草書をもとにした4書体。書籍装丁、ポスター、見出し向け。欧文字母とかなも収録。",
     "booth": "https://fanzaopangzi.booth.pm/items/9247340",
     "gumroad": "https://wenhaoelep.gumroad.com/l/xbtukz",
-    "hero": "assets/img/zhuoxie-family_hero.webp",
-    "spec": "assets/img/zhuoxie-family_spec.webp"
+    "hero": "assets/specimen-2027/zhuoxie-family-cover.webp",
+    "spec": "assets/specimen-2027/zhuoxie-family-specimen.webp",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/zhuoxie-family-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "拙寫體・完整四款家族",
+    "applicationTitle": "今天喝杯茶",
+    "specimenKind": "cjk"
   },
   {
     "id": 44,
@@ -818,8 +1076,14 @@
     "desc_ja": "親しみのある繁体字手書き書体の4スタイル。パッケージ、マンガ、見出し向け。欧文字母とかなも収録。",
     "booth": "https://fanzaopangzi.booth.pm/items/9247368",
     "gumroad": "https://wenhaoelep.gumroad.com/l/tjlqr",
-    "hero": "assets/img/quirkhan-family_hero.webp",
-    "spec": "assets/img/quirkhan-family_spec.webp"
+    "hero": "assets/specimen-2027/quirkhan-family-cover.webp",
+    "spec": "assets/specimen-2027/quirkhan-family-specimen.webp",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/quirkhan-family-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "拙趣體・完整四款家族",
+    "applicationTitle": "週末小記",
+    "specimenKind": "cjk"
   },
   {
     "id": 45,
@@ -842,11 +1106,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-reading-widebase_hero.webp",
-    "spec": "assets/img/fzpz-reading-widebase_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-reading-widebase-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-reading-widebase-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-reading-widebase",
     "payhip": "https://payhip.com/b/RyfWb",
-    "booth": "https://fanzaopangzi.booth.pm/items/9255551"
+    "booth": "https://fanzaopangzi.booth.pm/items/9255551",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-reading-widebase-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Reading Widebase",
+    "applicationTitle": "WINTER MARKET",
+    "specimenKind": "latin"
   },
   {
     "id": 46,
@@ -869,11 +1139,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-reading-tiltform_hero.webp",
-    "spec": "assets/img/fzpz-reading-tiltform_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-reading-tiltform-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-reading-tiltform-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-reading-tiltform",
     "payhip": "https://payhip.com/b/wTWib",
-    "booth": "https://fanzaopangzi.booth.pm/items/9255582"
+    "booth": "https://fanzaopangzi.booth.pm/items/9255582",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-reading-tiltform-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Reading Tiltform",
+    "applicationTitle": "Golden Hour",
+    "specimenKind": "latin"
   },
   {
     "id": 47,
@@ -896,11 +1172,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-wedge-crosswide_hero.webp",
-    "spec": "assets/img/fzpz-wedge-crosswide_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-wedge-crosswide-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-wedge-crosswide-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-crosswide",
     "payhip": "https://payhip.com/b/mta0i",
-    "booth": "https://fanzaopangzi.booth.pm/items/9255581"
+    "booth": "https://fanzaopangzi.booth.pm/items/9255581",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-wedge-crosswide-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Wedge Crosswide",
+    "applicationTitle": "Café Riverside",
+    "specimenKind": "latin"
   },
   {
     "id": 48,
@@ -923,11 +1205,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-wedge-shift_hero.webp",
-    "spec": "assets/img/fzpz-wedge-shift_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-wedge-shift-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-wedge-shift-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-shift",
     "payhip": "https://payhip.com/b/fIOBx",
-    "booth": "https://fanzaopangzi.booth.pm/items/9255584"
+    "booth": "https://fanzaopangzi.booth.pm/items/9255584",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-wedge-shift-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Wedge Shift",
+    "applicationTitle": "Dear December",
+    "specimenKind": "latin"
   },
   {
     "id": 49,
@@ -950,11 +1238,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-wedge-gridstep_hero.webp",
-    "spec": "assets/img/fzpz-wedge-gridstep_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-wedge-gridstep-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-wedge-gridstep-specimen.webp",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-gridstep",
     "payhip": "https://payhip.com/b/0qvUQ",
-    "booth": "https://fanzaopangzi.booth.pm/items/9255583"
+    "booth": "https://fanzaopangzi.booth.pm/items/9255583",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-wedge-gridstep-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "Wedge Gridstep",
+    "applicationTitle": "AFTER HOURS",
+    "specimenKind": "latin"
   },
   {
     "id": 50,
@@ -974,11 +1268,17 @@
     "desc_en": "70s soft-serif display family with discretionary ligatures (dlig) crafted for bakery packaging, cafe menus, and confectionery branding.",
     "desc_zh": "承襲歐美復古胖襯線骨架，內建「奶油」「バター」「レモン」等預設關閉的選擇性合字（dlig），專為烘焙包裝、甜點品牌與咖啡店視覺打造。",
     "desc_ja": "70年代風の丸みあるソフトセリフ体に「バター」「レモン」「奶油」などの任意合字（dlig）を内蔵した、製菓・ベーカリー向けディスプレイ書体。",
-    "hero": "assets/img/pastry-ligatures_hero.webp",
-    "spec": "assets/img/pastry-ligatures_spec.webp",
+    "hero": "assets/specimen-2027/pastry-ligatures-cover.webp",
+    "spec": "assets/specimen-2027/pastry-ligatures-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9258899",
     "gumroad": "https://wenhaoelep.gumroad.com/l/pastry-ligatures-font",
-    "payhip": "https://payhip.com/b/4RmYJ"
+    "payhip": "https://payhip.com/b/4RmYJ",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/pastry-ligatures-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "糕餅合字體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "id": 51,
@@ -996,11 +1296,17 @@
     "desc_en": "Crisp architectural gothic built from 0-degree straight polylines and 45-degree chamfered terminals for tech branding, posters, and editorial titles.",
     "desc_zh": "以 0 度平直折線與 45 度精準切角構築的高辨識度機能黑體，兼顧高密字結構與現代科技感，適合科技品牌、活動海報與包裝主標。",
     "desc_ja": "水平・垂直の折線構造と45度カットの端部を組み合わせたシャープな機能系ゴシック体。テック系ブランディングやポスター見出しに最適。",
-    "hero": "assets/img/tech-polyline-hei_hero.webp",
-    "spec": "assets/img/tech-polyline-hei_spec.webp",
+    "hero": "assets/specimen-2027/tech-polyline-hei-cover.webp",
+    "spec": "assets/specimen-2027/tech-polyline-hei-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278068",
     "gumroad": "https://wenhaoelep.gumroad.com/l/tech-polyline-hei-font",
-    "payhip": "https://payhip.com/b/SUoVr"
+    "payhip": "https://payhip.com/b/SUoVr",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/tech-polyline-hei-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "機能折線平切黑體",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "id": 52,
@@ -1018,11 +1324,17 @@
     "desc_en": "Clean modern rounded sans combining capsule-rounded outer terminals with subtly softened inner corners for approachable packaging and UI headlines.",
     "desc_zh": "平直骨架搭配全圓膠囊外端點與內角微圓修飾，在親和圓潤與俐落辨識之間取得平衡，適合品牌識別、商品包裝與介面標題。",
     "desc_ja": "直線的な骨格にカプセル状の丸い端部と控えめな内角ラウンドを組み合わせた現代的丸ゴシック。パッケージやUI見出しに好適。",
-    "hero": "assets/img/modern-crisp-round_hero.webp",
-    "spec": "assets/img/modern-crisp-round_spec.webp",
+    "hero": "assets/specimen-2027/modern-crisp-round-cover.webp",
+    "spec": "assets/specimen-2027/modern-crisp-round-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278070",
     "gumroad": "https://wenhaoelep.gumroad.com/l/modern-crisp-round-font",
-    "payhip": "https://payhip.com/b/AjrxO"
+    "payhip": "https://payhip.com/b/AjrxO",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/modern-crisp-round-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "現代外圓內微圓粗圓體",
+    "applicationTitle": "山城糕餅",
+    "specimenKind": "cjk"
   },
   {
     "id": 53,
@@ -1042,11 +1354,17 @@
     "desc_en": "Condensed upright polyline gothic engineered with clean geometric bends and full JIS combining dakuten support for vertical and compact headlines.",
     "desc_zh": "強調垂直挺拔比例的折線幾何黑體，日文版完整支援獨立與組合濁點，適合海報主標題、數位介面與直排視覺編排。",
     "desc_ja": "直立プロポーションと幾何学的な折線構造を備えたゴシック体。単体・合成濁点を含むJIS 7,037字収録で見出し・縦組みに最適。",
-    "hero": "assets/img/fzpz-upright-polyline-hei_hero.webp",
-    "spec": "assets/img/fzpz-upright-polyline-hei_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-upright-polyline-hei-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-upright-polyline-hei-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278073",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-upright-polyline-hei",
-    "payhip": "https://payhip.com/b/e3ptQ"
+    "payhip": "https://payhip.com/b/e3ptQ",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-upright-polyline-hei-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "直立折線黑體",
+    "applicationTitle": "月光茶室",
+    "specimenKind": "cjk"
   },
   {
     "id": 54,
@@ -1066,11 +1384,17 @@
     "desc_en": "Modernized seal-script display typeface blending symmetrical classical component motifs with crisp contemporary title legibility.",
     "desc_zh": "將傳統篆書對稱筆意融入現代標題骨架，兼顧古典印記韻味與商設易讀性，適合茶酒包裝、文創品牌與展覽主視覺。",
     "desc_ja": "篆書の左右対称な造形美を現代の見出し骨格に融合させたディスプレイ書体。茶・酒類のパッケージや文化イベントのタイトルに。",
-    "hero": "assets/img/fzpz-seal-component-title_hero.webp",
-    "spec": "assets/img/fzpz-seal-component-title_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-seal-component-title-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-seal-component-title-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278076",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-seal-component-title",
-    "payhip": "https://payhip.com/b/F1brS"
+    "payhip": "https://payhip.com/b/F1brS",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-seal-component-title-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "篆意部件標題體",
+    "applicationTitle": "海岸聲響",
+    "specimenKind": "cjk"
   },
   {
     "id": 55,
@@ -1093,11 +1417,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-puffy-twist_hero.webp",
-    "spec": "assets/img/fzpz-puffy-twist_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-puffy-twist-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-puffy-twist-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278083",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-puffy-twist-font",
-    "payhip": "https://payhip.com/b/xkYJA"
+    "payhip": "https://payhip.com/b/xkYJA",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-puffy-twist-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Puffy Twist",
+    "applicationTitle": "WINTER MARKET",
+    "specimenKind": "latin"
   },
   {
     "id": 56,
@@ -1120,11 +1450,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-cooper-twist_hero.webp",
-    "spec": "assets/img/fzpz-cooper-twist_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-cooper-twist-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-cooper-twist-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278085",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-cooper-twist-font",
-    "payhip": "https://payhip.com/b/lf23S"
+    "payhip": "https://payhip.com/b/lf23S",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-cooper-twist-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Cooper Twist",
+    "applicationTitle": "Golden Hour",
+    "specimenKind": "latin"
   },
   {
     "id": 57,
@@ -1147,11 +1483,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-mochi-twist_hero.webp",
-    "spec": "assets/img/fzpz-mochi-twist_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-mochi-twist-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-mochi-twist-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278087",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-mochi-twist-font",
-    "payhip": "https://payhip.com/b/DGSlq"
+    "payhip": "https://payhip.com/b/DGSlq",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-mochi-twist-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Mochi Twist",
+    "applicationTitle": "Café Riverside",
+    "specimenKind": "latin"
   },
   {
     "id": 58,
@@ -1174,11 +1516,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-melt-twist_hero.webp",
-    "spec": "assets/img/fzpz-melt-twist_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-melt-twist-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-melt-twist-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278091",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-melt-twist-font",
-    "payhip": "https://payhip.com/b/XmGde"
+    "payhip": "https://payhip.com/b/XmGde",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-melt-twist-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Melt Twist",
+    "applicationTitle": "Dear December",
+    "specimenKind": "latin"
   },
   {
     "id": 59,
@@ -1201,11 +1549,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · OpenType kerning and mark positioning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 字距與重音定位",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · OpenType カーニング・アクセント配置",
-    "hero": "assets/img/fzpz-hyper-twist_hero.webp",
-    "spec": "assets/img/fzpz-hyper-twist_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-hyper-twist-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-hyper-twist-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9278093",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-hyper-twist-font",
-    "payhip": "https://payhip.com/b/Y48Fg"
+    "payhip": "https://payhip.com/b/Y48Fg",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-hyper-twist-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Hyper Twist",
+    "applicationTitle": "AFTER HOURS",
+    "specimenKind": "latin"
   },
   {
     "id": 60,
@@ -1228,14 +1582,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-showa-oval-003_hero.webp",
-    "spec": "assets/img/fzpz-showa-oval-003_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-showa-oval-003-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-showa-oval-003-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292593",
     "payhip": "https://payhip.com/b/cD6nO",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-showa-oval-003",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-showa-oval-003-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "昭和橢球",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "id": 61,
@@ -1258,14 +1618,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-clerical-oval-054_hero.webp",
-    "spec": "assets/img/fzpz-clerical-oval-054_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-clerical-oval-054-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-clerical-oval-054-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292616",
     "payhip": "https://payhip.com/b/ZGlIP",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-clerical-oval-054",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 413,
+    "application": "assets/specimen-2027/fzpz-clerical-oval-054-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "碑刻隸書橢球",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "id": 62,
@@ -1288,14 +1654,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-pastry-oval-015_hero.webp",
-    "spec": "assets/img/fzpz-pastry-oval-015_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-pastry-oval-015-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-pastry-oval-015-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292628",
     "payhip": "https://payhip.com/b/RcT7p",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-pastry-oval-015",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/fzpz-pastry-oval-015-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "糕餅橢球",
+    "applicationTitle": "海風書店",
+    "specimenKind": "cjk"
   },
   {
     "id": 63,
@@ -1318,11 +1690,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-oval-maison_hero.webp",
-    "spec": "assets/img/fzpz-oval-maison_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-oval-maison-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-oval-maison-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292632",
     "payhip": "https://payhip.com/b/vezQx",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-oval-maison"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-oval-maison",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-oval-maison-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Oval Maison",
+    "applicationTitle": "Dear December",
+    "specimenKind": "latin"
   },
   {
     "id": 64,
@@ -1345,14 +1723,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-hyperwide-oval-060_hero.webp",
-    "spec": "assets/img/fzpz-hyperwide-oval-060_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-hyperwide-oval-060-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-hyperwide-oval-060-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292637",
     "payhip": "https://payhip.com/b/7MJqB",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-hyperwide-oval-060",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 413,
+    "application": "assets/specimen-2027/fzpz-hyperwide-oval-060-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "橫展橢球",
+    "applicationTitle": "海岸聲響",
+    "specimenKind": "cjk"
   },
   {
     "id": 65,
@@ -1375,14 +1759,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-yokobrick-oval-009_hero.webp",
-    "spec": "assets/img/fzpz-yokobrick-oval-009_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-yokobrick-oval-009-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-yokobrick-oval-009-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292643",
     "payhip": "https://payhip.com/b/uFeUZ",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-yokobrick-oval-009",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-yokobrick-oval-009-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "重磚橢球",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "id": 66,
@@ -1405,14 +1795,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-pinchstar-oval-063_hero.webp",
-    "spec": "assets/img/fzpz-pinchstar-oval-063_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-pinchstar-oval-063-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-pinchstar-oval-063-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292646",
     "payhip": "https://payhip.com/b/cxDTs",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-pinchstar-oval-063",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-pinchstar-oval-063-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "束腰星芒橢球",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "id": 67,
@@ -1435,11 +1831,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-bricksilk-oval_hero.webp",
-    "spec": "assets/img/fzpz-bricksilk-oval_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-bricksilk-oval-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-bricksilk-oval-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292650",
     "payhip": "https://payhip.com/b/WQzaS",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-bricksilk-oval"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-bricksilk-oval",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-bricksilk-oval-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ BrickSilk Oval",
+    "applicationTitle": "Café Riverside",
+    "specimenKind": "latin"
   },
   {
     "id": 68,
@@ -1462,14 +1864,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-boldbrush-oval-018_hero.webp",
-    "spec": "assets/img/fzpz-boldbrush-oval-018_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-boldbrush-oval-018-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-boldbrush-oval-018-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292668",
     "payhip": "https://payhip.com/b/ZCO5n",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-boldbrush-oval-018",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-boldbrush-oval-018-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "濃墨粗行書橢球",
+    "applicationTitle": "月光茶室",
+    "specimenKind": "cjk"
   },
   {
     "id": 69,
@@ -1492,14 +1900,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-zanblade-oval-030_hero.webp",
-    "spec": "assets/img/fzpz-zanblade-oval-030_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-zanblade-oval-030-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-zanblade-oval-030-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292676",
     "payhip": "https://payhip.com/b/WD9K7",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-zanblade-oval-030",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
-    "script_tag_ja": "繁体字・日本語・欧文"
+    "script_tag_ja": "繁体字・日本語・欧文",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/fzpz-zanblade-oval-030-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "疾刃橢球",
+    "applicationTitle": "海岸聲響",
+    "specimenKind": "cjk"
   },
   {
     "id": 70,
@@ -1522,14 +1936,20 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-cyberstencil-oval-042_hero.webp",
-    "spec": "assets/img/fzpz-cyberstencil-oval-042_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-cyberstencil-oval-042-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-cyberstencil-oval-042-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292681",
     "payhip": "https://payhip.com/b/mJ2Fh",
     "script_tag_en": "Traditional Chinese, Japanese & Latin",
     "script_tag_zh": "繁中・日文・拉丁",
     "script_tag_ja": "繁体字・日本語・欧文",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-cyberstencil-oval-042"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-cyberstencil-oval-042",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/fzpz-cyberstencil-oval-042-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "斷機橢球",
+    "applicationTitle": "春日豆漿",
+    "specimenKind": "cjk"
   },
   {
     "id": 71,
@@ -1552,11 +1972,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-widebase-oval_hero.webp",
-    "spec": "assets/img/fzpz-widebase-oval_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-widebase-oval-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-widebase-oval-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292685",
     "payhip": "https://payhip.com/b/yY7u9",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-widebase-oval"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-widebase-oval",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-widebase-oval-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Widebase Oval",
+    "applicationTitle": "Golden Hour",
+    "specimenKind": "latin"
   },
   {
     "id": 72,
@@ -1579,11 +2005,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-liquidtwist_hero.webp",
-    "spec": "assets/img/fzpz-liquidtwist_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-liquidtwist-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-liquidtwist-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292688",
     "payhip": "https://payhip.com/b/S0Jsw",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-liquidtwist-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ LiquidTwist",
+    "applicationTitle": "AFTER HOURS",
+    "specimenKind": "latin"
   },
   {
     "id": 73,
@@ -1606,11 +2038,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-tilt-oval_hero.webp",
-    "spec": "assets/img/fzpz-tilt-oval_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-tilt-oval-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-tilt-oval-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292705",
     "payhip": "https://payhip.com/b/Nmw4E",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-tilt-oval"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-tilt-oval",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-tilt-oval-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Tilt Oval",
+    "applicationTitle": "Dear December",
+    "specimenKind": "latin"
   },
   {
     "id": 74,
@@ -1633,11 +2071,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-upright-oval_hero.webp",
-    "spec": "assets/img/fzpz-upright-oval_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-upright-oval-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-upright-oval-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292707",
     "payhip": "https://payhip.com/b/wgrWm",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-upright-oval"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-upright-oval",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-upright-oval-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Upright Oval",
+    "applicationTitle": "AFTER HOURS",
+    "specimenKind": "latin"
   },
   {
     "id": 75,
@@ -1660,11 +2104,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-showa-oval-latin-duo_hero.webp",
-    "spec": "assets/img/fzpz-showa-oval-latin-duo_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-showa-oval-latin-duo-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-showa-oval-latin-duo-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292710",
     "payhip": "https://payhip.com/b/mobkA",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-showa-oval-latin-duo"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-showa-oval-latin-duo",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-showa-oval-latin-duo-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ Showa Oval Latin Duo",
+    "applicationTitle": "WINTER MARKET",
+    "specimenKind": "latin"
   },
   {
     "id": 76,
@@ -1687,11 +2137,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-irontuscan-oval_hero.webp",
-    "spec": "assets/img/fzpz-irontuscan-oval_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-irontuscan-oval-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-irontuscan-oval-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292716",
     "payhip": "https://payhip.com/b/AMYwh",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-irontuscan-oval"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-irontuscan-oval",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-irontuscan-oval-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ IronTuscan Oval",
+    "applicationTitle": "Golden Hour",
+    "specimenKind": "latin"
   },
   {
     "id": 77,
@@ -1714,11 +2170,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Kerning",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 字距調整",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · カーニング",
-    "hero": "assets/img/fzpz-liquidtwist-oval_hero.webp",
-    "spec": "assets/img/fzpz-liquidtwist-oval_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-liquidtwist-oval-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-liquidtwist-oval-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9292720",
     "payhip": "https://payhip.com/b/9Ynhr",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist-oval"
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist-oval",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-liquidtwist-oval-use.webp",
+    "specimenText": "Welcome to 2027! Hello, New Year.",
+    "specimenTitle": "FZPZ LiquidTwist Oval",
+    "applicationTitle": "Café Riverside",
+    "specimenKind": "latin"
   },
   {
     "id": 78,
@@ -1741,11 +2203,17 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM",
     "tech_zh": "TrueType (.TTF) · 1000 UPM",
     "tech_ja": "TrueType (.TTF) · 1000 UPM",
-    "hero": "assets/img/fzpz-quirkhan-complete_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-complete_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-quirkhan-complete-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-quirkhan-complete-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9314397",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-quirkhan-complete",
-    "payhip": "https://payhip.com/b/M3mJu"
+    "payhip": "https://payhip.com/b/M3mJu",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-quirkhan-complete-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "拙趣體 完整版",
+    "applicationTitle": "留一張紙條",
+    "specimenKind": "cjk"
   },
   {
     "id": 79,
@@ -1768,10 +2236,16 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Contextual Alternates",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · OpenType 半連寫",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · 文脈に応じた字形切替",
-    "hero": "assets/img/fzpz-brush-sign-tc_hero.webp",
-    "spec": "assets/img/fzpz-brush-sign-tc_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-brush-sign-tc-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-brush-sign-tc-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9315150",
-    "payhip": "https://payhip.com/b/tV20S"
+    "payhip": "https://payhip.com/b/tV20S",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-brush-sign-tc-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！",
+    "specimenTitle": "粗筆招牌體",
+    "applicationTitle": "山城製菓",
+    "specimenKind": "cjk"
   },
   {
     "id": 80,
@@ -1797,10 +2271,16 @@
     "tech_en": "TrueType (.TTF) · 1000 UPM · Horizontal setting",
     "tech_zh": "TrueType (.TTF) · 1000 UPM · 橫排",
     "tech_ja": "TrueType (.TTF) · 1000 UPM · 横組み",
-    "hero": "assets/img/fzpz-zhuoxie-bopomofo_hero.webp",
-    "spec": "assets/img/fzpz-zhuoxie-bopomofo_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-zhuoxie-bopomofo-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-zhuoxie-bopomofo-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9315152",
-    "payhip": "https://payhip.com/b/tRmo1"
+    "payhip": "https://payhip.com/b/tRmo1",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-zhuoxie-bopomofo-use.webp",
+    "specimenText": "ㄒㄧㄣ ㄋㄧㄢˊ ㄕㄨㄣˋ ㄒㄧㄣ ㄇㄚ ㄇㄚˊ ㄇㄚˇ ㄇㄚˋ ˙ㄇㄚ",
+    "specimenTitle": "ㄓㄨㄛˊ ㄒㄧㄝˇ ㄓㄨˋ ㄧㄣ",
+    "applicationTitle": "ㄒㄧㄣ ㄋㄧㄢˊ",
+    "specimenKind": "zhuyin"
   },
   {
     "id": 81,
@@ -1823,11 +2303,17 @@
     "tech_en": "TrueType (.TTF)",
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
-    "hero": "assets/img/fzpz-quirkhan-oval-duo_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-oval-duo_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-quirkhan-oval-duo-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-quirkhan-oval-duo-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9315139",
     "gumroad": "https://wenhaoelep.gumroad.com/l/fzpz-quirkhan-oval-duo",
-    "payhip": "https://payhip.com/b/Lzp1S"
+    "payhip": "https://payhip.com/b/Lzp1S",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-quirkhan-oval-duo-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "拙趣體 橢球雙寬",
+    "applicationTitle": "留一張紙條",
+    "specimenKind": "cjk"
   },
   {
     "id": 82,
@@ -1850,10 +2336,16 @@
     "tech_en": "TrueType (.TTF)",
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
-    "hero": "assets/img/fzpz-quirkhan-puffy-tilt_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-puffy-tilt_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-quirkhan-puffy-tilt-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-quirkhan-puffy-tilt-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9315144",
-    "payhip": "https://payhip.com/b/7aIu1"
+    "payhip": "https://payhip.com/b/7aIu1",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/fzpz-quirkhan-puffy-tilt-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "拙趣體 泡芙斜角 C",
+    "applicationTitle": "今天喝杯茶",
+    "specimenKind": "cjk"
   },
   {
     "id": 83,
@@ -1876,10 +2368,16 @@
     "tech_en": "TrueType (.TTF)",
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
-    "hero": "assets/img/fzpz-quirkhan-puffy_hero.webp",
-    "spec": "assets/img/fzpz-quirkhan-puffy_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-quirkhan-puffy-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-quirkhan-puffy-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9315147",
-    "payhip": "https://payhip.com/b/0QzdF"
+    "payhip": "https://payhip.com/b/0QzdF",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-quirkhan-puffy-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "拙趣體 泡芙粗筆 07a",
+    "applicationTitle": "週末小記",
+    "specimenKind": "cjk"
   },
   {
     "id": 84,
@@ -1902,10 +2400,16 @@
     "tech_en": "TrueType (.TTF)",
     "tech_zh": "TrueType (.TTF)",
     "tech_ja": "TrueType (.TTF)",
-    "hero": "assets/img/fzpz-curve-tc_hero.webp",
-    "spec": "assets/img/fzpz-curve-tc_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-curve-tc-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-curve-tc-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9315155",
-    "payhip": "https://payhip.com/b/he7HA"
+    "payhip": "https://payhip.com/b/he7HA",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-curve-tc-use.webp",
+    "specimenText": "即將邁入 2027，願新年順心。 Hello, New Year！よいお年を。",
+    "specimenTitle": "曲線體",
+    "applicationTitle": "海岸聲響",
+    "specimenKind": "cjk"
   },
   {
     "id": 85,
@@ -1931,10 +2435,16 @@
     "tech_en": "TrueType (.TTF) · Version 2.000",
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
-    "hero": "assets/img/fzpz-barrel-puffy-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-barrel-puffy-zhuyin_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-barrel-puffy-zhuyin-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-barrel-puffy-zhuyin-specimen.webp",
     "booth": "https://fanzaopangzi.booth.pm/items/9315158",
-    "payhip": "https://payhip.com/b/RM8XT"
+    "payhip": "https://payhip.com/b/RM8XT",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-barrel-puffy-zhuyin-use.webp",
+    "specimenText": "ㄒㄧㄣ ㄋㄧㄢˊ ㄕㄨㄣˋ ㄒㄧㄣ ㄇㄚ ㄇㄚˊ ㄇㄚˇ ㄇㄚˋ ˙ㄇㄚ",
+    "specimenTitle": "ㄆㄠˋ ㄈㄨˊ ㄑㄧˋ ㄑㄧㄡˊ",
+    "applicationTitle": "ㄔㄨㄣ ㄊㄧㄢ",
+    "specimenKind": "zhuyin"
   },
   {
     "id": 86,
@@ -1960,10 +2470,16 @@
     "tech_en": "TrueType (.TTF) · Version 2.000",
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
-    "hero": "assets/img/fzpz-ink-wedge-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-ink-wedge-zhuyin_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-ink-wedge-zhuyin-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-ink-wedge-zhuyin-specimen.webp",
     "payhip": "https://payhip.com/b/CfoIc",
-    "booth": "https://fanzaopangzi.booth.pm/items/9315220"
+    "booth": "https://fanzaopangzi.booth.pm/items/9315220",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-ink-wedge-zhuyin-use.webp",
+    "specimenText": "ㄒㄧㄣ ㄋㄧㄢˊ ㄕㄨㄣˋ ㄒㄧㄣ ㄇㄚ ㄇㄚˊ ㄇㄚˇ ㄇㄚˋ ˙ㄇㄚ",
+    "specimenTitle": "ㄏㄟ ㄒㄧㄝ",
+    "applicationTitle": "ㄒㄧㄣ ㄋㄧㄢˊ",
+    "specimenKind": "zhuyin"
   },
   {
     "id": 87,
@@ -1989,10 +2505,16 @@
     "tech_en": "TrueType (.TTF) · Version 2.000",
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
-    "hero": "assets/img/fzpz-xiliu-ming-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-xiliu-ming-zhuyin_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-xiliu-ming-zhuyin-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-xiliu-ming-zhuyin-specimen.webp",
     "payhip": "https://payhip.com/b/R9Sws",
-    "booth": "https://fanzaopangzi.booth.pm/items/9315225"
+    "booth": "https://fanzaopangzi.booth.pm/items/9315225",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-xiliu-ming-zhuyin-use.webp",
+    "specimenText": "ㄒㄧㄣ ㄋㄧㄢˊ ㄕㄨㄣˋ ㄒㄧㄣ ㄇㄚ ㄇㄚˊ ㄇㄚˇ ㄇㄚˋ ˙ㄇㄚ",
+    "specimenTitle": "ㄒㄧˋ ㄌㄧㄡˇ ㄇㄧㄥˊ",
+    "applicationTitle": "ㄔㄨㄣ ㄊㄧㄢ",
+    "specimenKind": "zhuyin"
   },
   {
     "id": 88,
@@ -2018,10 +2540,16 @@
     "tech_en": "TrueType (.TTF) · Version 2.000",
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
-    "hero": "assets/img/fzpz-hyperwide-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-hyperwide-zhuyin_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-hyperwide-zhuyin-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-hyperwide-zhuyin-specimen.webp",
     "payhip": "https://payhip.com/b/HFeo0",
-    "booth": "https://fanzaopangzi.booth.pm/items/9315228"
+    "booth": "https://fanzaopangzi.booth.pm/items/9315228",
+    "specimenHeight": 340,
+    "application": "assets/specimen-2027/fzpz-hyperwide-zhuyin-use.webp",
+    "specimenText": "ㄒㄧㄣ ㄋㄧㄢˊ ㄕㄨㄣˋ ㄒㄧㄣ ㄇㄚ ㄇㄚˊ ㄇㄚˇ ㄇㄚˋ ˙ㄇㄚ",
+    "specimenTitle": "ㄔㄠ ㄎㄨㄢ ㄈㄨˊ ㄏㄥˊ ㄓㄢˇ",
+    "applicationTitle": "ㄒㄧㄣ ㄋㄧㄢˊ",
+    "specimenKind": "zhuyin"
   },
   {
     "id": 89,
@@ -2047,9 +2575,15 @@
     "tech_en": "TrueType (.TTF) · Version 2.000",
     "tech_zh": "TrueType (.TTF) · 2.000 版",
     "tech_ja": "TrueType (.TTF) · バージョン2.000",
-    "hero": "assets/img/fzpz-pinch-star-063-zhuyin_hero.webp",
-    "spec": "assets/img/fzpz-pinch-star-063-zhuyin_spec.webp",
+    "hero": "assets/specimen-2027/fzpz-pinch-star-063-zhuyin-cover.webp",
+    "spec": "assets/specimen-2027/fzpz-pinch-star-063-zhuyin-specimen.webp",
     "payhip": "https://payhip.com/b/B8wDz",
-    "booth": "https://fanzaopangzi.booth.pm/items/9315234"
+    "booth": "https://fanzaopangzi.booth.pm/items/9315234",
+    "specimenHeight": 267,
+    "application": "assets/specimen-2027/fzpz-pinch-star-063-zhuyin-use.webp",
+    "specimenText": "ㄒㄧㄣ ㄋㄧㄢˊ ㄕㄨㄣˋ ㄒㄧㄣ ㄇㄚ ㄇㄚˊ ㄇㄚˇ ㄇㄚˋ ˙ㄇㄚ",
+    "specimenTitle": "ㄕㄨˋ ㄧㄠ ㄒㄧㄥ ㄇㄤˊ",
+    "applicationTitle": "ㄔㄨㄣ ㄊㄧㄢ",
+    "specimenKind": "zhuyin"
   }
 ]
