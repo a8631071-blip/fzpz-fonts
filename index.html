@@ -568,6 +568,7 @@
     .hero { padding-block: 42px 26px; }
     .hero h1 { font-size: clamp(32px, 5vw, 56px); }
     .metrics { margin-top: 24px; }
+    #catalogue, #licensing { scroll-margin-top: 80px; }
     .grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
     .card { cursor: default; min-width: 0; }
     .thumb-wrap {
@@ -594,6 +595,7 @@
     @media (max-width: 640px) {
       .hero { padding-block: 26px 20px; }
       .hero .metrics { display: none; }
+      #catalogue, #licensing { scroll-margin-top: 126px; }
       .card-body { padding: 12px; }
       .modal-media img { max-height: 46vh; }
       .grid { gap: 16px; }
@@ -660,7 +662,7 @@
       <div class="sec-head">
         <div>
           <h2 class="sec-title" data-i18n="cat_title">Complete Commercial Catalogue</h2>
-          <p class="sec-sub" data-i18n="cat_sub">Click any typeface card to inspect high-resolution specimens, glyph coverage, and licensing links.</p>
+          <p class="sec-sub" data-i18n="cat_sub">Open a typeface to see its cover, specimen, use example, and purchase links.</p>
         </div>
         <div id="result-count" style="font-size:13px; color:var(--muted); font-weight:600;">80 / 80</div>
       </div>
@@ -766,8 +768,8 @@
         m4_val: "Non-Exclusive",
         m4: "Marketplace listings & direct licensing",
         cat_title: "Complete Commercial Catalogue",
-        cat_sub: "Click any typeface card to inspect high-resolution specimens, glyph coverage, and licensing links.",
-        f_all: "All ({total})", f_flag: "Flagship ({flag})", f_cjk: "CJK ({cjk})", f_lat: "Pure Latin ({lat})",
+        cat_sub: "Open a typeface to see its cover, specimen, use example, and purchase links.",
+        f_all: "All ({total})", f_flag: "Flagship ({flag})", f_cjk: "CJK & Bopomofo ({cjk})", f_lat: "Pure Latin ({lat})",
         f_disp: "Display & Retro ({disp})", f_hw: "Handwriting ({hw})", f_ed: "Editorial & Families ({ed})",
         inspect: "Inspect Specimen →", inspect_preview: "View specimen →",
         dist_kicker: "FOR DISTRIBUTORS & BRANDS",
@@ -811,8 +813,8 @@
         m4_val: "全平台商用",
         m4: "平台購買與直接授權",
         cat_title: "全系列商用字型型錄",
-        cat_sub: "點擊任一張字型卡片，即可放大檢視實景海報、實機字樣表、字數規格與官方購買連結。",
-        f_all: "全部 ({total})", f_flag: "旗艦主打 ({flag})", f_cjk: "中日文字型 ({cjk})", f_lat: "歐美純拉丁 ({lat})",
+        cat_sub: "點開任一款字型，即可切換封面、展示圖與字型運用圖，並查看字數規格和購買連結。",
+        f_all: "全部 ({total})", f_flag: "旗艦主打 ({flag})", f_cjk: "中日文與注音 ({cjk})", f_lat: "歐美純拉丁 ({lat})",
         f_disp: "展示與復古 ({disp})", f_hw: "手寫家族 ({hw})", f_ed: "編輯與多字重 ({ed})",
         inspect: "檢視字樣與購買 →", inspect_preview: "檢視字樣 →",
         dist_kicker: "商業授權與企業合作",
@@ -856,8 +858,8 @@
         m4_val: "商用利用可",
         m4: "販売サイト・直接ライセンス",
         cat_title: "商用フォント一覧",
-        cat_sub: "各カードをクリックすると、使用イメージ・書体見本・収録文字数・購入リンクをご確認いただけます。",
-        f_all: "すべて ({total})", f_flag: "代表書体 ({flag})", f_cjk: "日本語・繁体字 ({cjk})", f_lat: "欧文専用 ({lat})",
+        cat_sub: "各カードで表紙・書体見本・使用例を切り替え、収録文字数と購入リンクをご確認いただけます。",
+        f_all: "すべて ({total})", f_flag: "代表書体 ({flag})", f_cjk: "日本語・繁体字・注音 ({cjk})", f_lat: "欧文専用 ({lat})",
         f_disp: "ディスプレイ・レトロ ({disp})", f_hw: "手書きシリーズ ({hw})", f_ed: "本文・ファミリー ({ed})",
         inspect: "書体見本を見る →", inspect_preview: "書体見本を見る →",
         dist_kicker: "法人ライセンス・ディストリビューション",
