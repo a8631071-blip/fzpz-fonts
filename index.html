@@ -607,6 +607,11 @@
       #m-zoom { width: min(100%, 69vh); }
       .grid { gap: 16px; }
     }
+    .store-list, .edition-controls { display:flex; gap:8px; flex-wrap:wrap; }
+    .store-list { margin-top:12px; }
+    .edition-controls { margin:12px 0 0; }
+    .edition-controls[hidden], .view-tab[hidden] { display:none; }
+    .edition-btn[aria-pressed="true"] { background:var(--text, #141414); color:white; border-color:var(--text, #141414); }
   </style>
 </head>
 <body>
@@ -719,6 +724,21 @@
         </div>
       </div>
     </section>
+    <section id="stores" class="dist-section" aria-labelledby="stores-title" style="margin:32px 0">
+      <div class="dist-card">
+        <h2 id="stores-title" data-i18n="stores_title">Where to buy FZPZ fonts</h2>
+        <div class="store-list">
+          <a class="btn btn-outline" href="https://fanzaopangzi.booth.pm/" target="_blank" rel="noopener">BOOTH</a>
+          <a class="btn btn-outline" href="https://wenhaoelep.gumroad.com/" target="_blank" rel="noopener">Gumroad</a>
+          <a class="btn btn-outline" href="https://payhip.com/fanzaopangzi" target="_blank" rel="noopener">Payhip</a>
+          <a class="btn btn-outline" href="https://www.myfonts.com/collections/fanzao-pangzi-foundry" target="_blank" rel="noopener">MyFonts</a>
+          <a class="btn btn-outline" href="https://www.youworkforthem.com/designer/2346/fanzao-pangzi-fonts" target="_blank" rel="noopener">YouWorkForThem</a>
+          <a class="btn btn-outline" href="https://www.creativefabrica.com/designer/wenhaoelep/" target="_blank" rel="noopener">Creative Fabrica</a>
+          <a class="btn btn-outline" href="https://fanzaopangzi.itch.io/" target="_blank" rel="noopener">itch.io</a>
+          <a class="btn btn-outline" href="https://www.dlsite.com/home/circle/profile/=/maker_id/RG01089091.html" target="_blank" rel="noopener">DLsite</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -737,12 +757,17 @@
           <button type="button" class="view-tab" data-artwork="hero"></button>
           <button type="button" class="view-tab" data-artwork="spec"></button>
           <button type="button" class="view-tab" data-artwork="application"></button>
+          <button type="button" class="view-tab" data-artwork="latinArtwork" hidden></button>
         </div>
       </div>
-      <div class="modal-info">
+        <div class="modal-info">
         <button class="modal-close" id="m-close" aria-label="Close">×</button>
         <div class="card-meta" id="m-badge"></div>
         <h3 class="modal-title" id="m-title"></h3>
+        <div class="edition-controls" id="m-edition" hidden>
+          <button type="button" class="btn btn-outline edition-btn" data-edition="complete"></button>
+          <button type="button" class="btn btn-outline edition-btn" data-edition="standard"></button>
+        </div>
         <div class="modal-alt" id="m-alt"></div>
         <p class="modal-desc" id="m-desc"></p>
         <p class="sample-note" id="m-note" hidden></p>
@@ -995,6 +1020,7 @@
         if (dict[k]) el.textContent = fmtTpl(dict[k], counts);
       });
       document.getElementById("search-box").placeholder = dict.search_ph;
+      document.getElementById("stores-title").textContent = SALES_LABELS[currentLang].stores;
       document.querySelectorAll(".lang-btn").forEach(b => {
         b.classList.toggle("active", b.dataset.lang === currentLang);
       });
@@ -1025,27 +1051,49 @@
       en: { hero: "Cover", spec: "Specimen", application: "In Use", latin: "Latin only · Chinese characters are not included", zhuyin: "Bopomofo with tone marks", buy: "Buy this font" },
       ja: { hero: "表紙", spec: "書体見本", application: "使用例", latin: "欧文専用・中国語の文字は含まれません", zhuyin: "声調記号付き注音符号", buy: "購入する" }
     };
+    const SALES_LABELS = {
+      zh: { stores: "販售通路", jpy: "以日圓購買", usd: "以美元購買", complete: "完整版 · 18,000 漢字", standard: "標準版", bundle: "厚圓＋細柳完整版套組", latin: "拉丁樣張" },
+      en: { stores: "Where to buy FZPZ fonts", jpy: "Buy in JPY", usd: "Buy in USD", complete: "Complete · 18,000 Han characters", standard: "Standard", bundle: "HouYuanHei + XiLiuMing complete bundle", latin: "Latin specimen" },
+      ja: { stores: "FZPZの販売サイト", jpy: "日本円で購入", usd: "米ドルで購入", complete: "完全版・漢字18,000字", standard: "標準版", bundle: "厚圓黒体＋細柳明朝 完全版セット", latin: "欧文見本" }
+    };
     let activeArtwork = "hero";
+    let activeEdition = "complete";
     let modalReturnTarget = null;
 
     function specimenNote(it) {
       return ARTWORK_LABELS[currentLang][it.specimenKind] || "";
     }
 
+    function modalEdition() {
+      return activeEdition === "standard" && activeItem.standard
+        ? { ...activeItem, ...activeItem.standard }
+        : activeItem;
+    }
+
+    function purchaseOptions(it) {
+      const links = [];
+      if (it.booth?.includes("/items/")) links.push(["jpy", it.booth]);
+      const usd = it.gumroad || it.payhip;
+      if (usd) links.push(["usd", usd]);
+      return links;
+    }
+
     function switchArtwork(key) {
       activeArtwork = key;
-      const labels = ARTWORK_LABELS[currentLang];
+      const labels = { ...ARTWORK_LABELS[currentLang], latinArtwork: SALES_LABELS[currentLang].latin };
+      const it = modalEdition();
       const image = document.getElementById("m-img");
       const zoom = document.getElementById("m-zoom");
-      const title = getLocalized(activeItem).title;
-      image.src = activeItem[key];
+      const title = getLocalized(it).title;
+      image.src = it[key];
       image.alt = key === "spec"
-        ? activeItem.specimenTitle + " — " + activeItem.specimenText
+        ? it.specimenTitle + " — " + it.specimenText
         : title + " · " + labels[key];
       zoom.href = image.src;
       zoom.setAttribute("aria-label", title + " · " + labels[key]);
       document.querySelectorAll("[data-artwork]").forEach(button => {
         const selected = button.dataset.artwork === key;
+        button.hidden = !it[button.dataset.artwork];
         button.textContent = labels[button.dataset.artwork];
         button.classList.toggle("active", selected);
         button.setAttribute("aria-pressed", String(selected));
@@ -1060,7 +1108,7 @@
       grid.innerHTML = "";
       filtered.forEach((it, index) => {
         const loc = getLocalized(it);
-        const store = it.booth || it.gumroad || it.payhip || it.ywft;
+        const store = purchaseOptions(it).length > 0;
         const note = specimenNote(it);
         const card = document.createElement("article");
         card.className = "card";
@@ -1078,7 +1126,7 @@
             <div class="card-foot">
               <span>${fmtStylesShort(it)}</span>
               <button type="button">${dict.inspect}</button>
-              ${store ? '<a target="_blank" rel="noopener" href="' + store + '">' + ARTWORK_LABELS[currentLang].buy + '</a>' : ''}
+              ${store ? '<button type="button">' + ARTWORK_LABELS[currentLang].buy + '</button>' : ''}
             </div>
           </div>`;
         card.querySelector("img").alt = loc.title + " · " + ARTWORK_LABELS[currentLang].hero;
@@ -1091,13 +1139,16 @@
       });
     }
 
-    function openModal(it) {
-      const sameCard = activeItem === it;
-      activeItem = it;
+    function openModal(card) {
+      const sameCard = activeItem === card;
+      if (!sameCard) activeEdition = "complete";
+      activeItem = card;
+      const it = modalEdition();
       const url = new URL(location.href);
       url.searchParams.set("font", it.slug);
       history.replaceState(null, "", url);
       const dict = I18N[currentLang];
+      const sales = SALES_LABELS[currentLang];
       const loc = getLocalized(it);
       const scriptLabel = it["script_tag_" + currentLang] || dict.script_tag[it.script];
       switchArtwork(sameCard ? activeArtwork : "hero");
@@ -1106,6 +1157,12 @@
       note.hidden = !note.textContent;
       document.getElementById("m-badge").textContent = `${String(it.id).padStart(2, '0')} · ${scriptLabel}`;
       document.getElementById("m-title").textContent = loc.title;
+      const editions = document.getElementById("m-edition");
+      editions.hidden = !card.standard;
+      editions.querySelectorAll("button").forEach(button => {
+        button.textContent = sales[button.dataset.edition];
+        button.setAttribute("aria-pressed", String(button.dataset.edition === activeEdition));
+      });
       document.getElementById("m-alt").textContent = loc.alt;
       document.getElementById("m-desc").textContent = loc.desc;
       document.getElementById("m-styles").textContent = fmtStylesFull(it);
@@ -1116,17 +1173,14 @@
 
       const linksEl = document.getElementById("m-links");
       linksEl.innerHTML = "";
-      if (it.booth) {
-        linksEl.innerHTML += `<a class="btn btn-primary" href="${it.booth}" target="_blank" rel="noopener">${dict.buy_booth}</a>`;
+      for (const [currency, href] of purchaseOptions(it)) {
+        linksEl.innerHTML += `<a class="btn ${currency === "jpy" ? "btn-primary" : "btn-outline"}" href="${href}" target="_blank" rel="noopener">${sales[currency]}</a>`;
       }
-      if (it.gumroad) {
-        linksEl.innerHTML += `<a class="btn btn-outline" href="${it.gumroad}" target="_blank" rel="noopener">${dict.buy_gumroad}</a>`;
-      }
-      if (it.payhip) {
-        linksEl.innerHTML += `<a class="btn btn-outline" href="${it.payhip}" target="_blank" rel="noopener">${dict.buy_payhip}</a>`;
-      }
-      if (it.ywft) {
-        linksEl.innerHTML += `<a class="btn btn-outline" href="${it.ywft}" target="_blank" rel="noopener">${dict.buy_ywft}</a>`;
+      if (card.standard) {
+        linksEl.innerHTML += `<div><strong>${sales.bundle}</strong><div class="store-list">
+          <a class="btn btn-outline" href="https://fanzaopangzi.booth.pm/items/9328445" target="_blank" rel="noopener">${sales.jpy}</a>
+          <a class="btn btn-outline" href="https://wenhaoelep.gumroad.com/l/rzggbt" target="_blank" rel="noopener">${sales.usd}</a>
+        </div></div>`;
       }
       linksEl.innerHTML += `<a class="btn btn-outline" href="mailto:wenhaoelep@gmail.com?subject=Typeface%20Inquiry%20-%20${encodeURIComponent(it.en)}">${dict.req_trial}</a>`;
       document.getElementById("modal-backdrop").classList.add("open");
@@ -1152,6 +1206,12 @@
 
     document.querySelectorAll("[data-artwork]").forEach(button => {
       button.addEventListener("click", () => switchArtwork(button.dataset.artwork));
+    });
+    document.querySelectorAll("[data-edition]").forEach(button => {
+      button.addEventListener("click", () => {
+        activeEdition = button.dataset.edition;
+        openModal(activeItem);
+      });
     });
 
     document.querySelectorAll(".lang-btn").forEach(btn => {

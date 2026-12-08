@@ -23,7 +23,9 @@
     "applicationTitle": "山城糕餅",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/narrowsignhei-font",
+    "payhip": "https://payhip.com/b/zk6gS"
   },
   {
     "slug": "hyperwide-cjk",
@@ -50,7 +52,9 @@
     "applicationTitle": "海風書店",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/hyperwidecjk-font",
+    "payhip": "https://payhip.com/b/Jco98"
   },
   {
     "slug": "coopersoft-cjk",
@@ -76,7 +80,9 @@
     "applicationTitle": "月光茶室",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/coopersoftcjk-font",
+    "payhip": "https://payhip.com/b/6gZmM"
   },
   {
     "slug": "retro-taiwan-showa",
@@ -86,8 +92,8 @@
     "en": "Retro Taiwan Showa",
     "zh": "台灣老街昭和復古體",
     "ja": "台湾老街・昭和レトロ体",
-    "styles": "2 Styles (TC Regular, JP Regular)",
-    "glyphs": "TW 14,091 · JP 7,033",
+    "styles": "5 files (Traditional Chinese, Japanese, and 3 Latin styles)",
+    "glyphs": "Traditional Chinese: 14,091 · Japanese: 7,033 · Latin: 464 per style",
     "desc_en": "Nostalgic geometry inspired by vintage Taiwanese enamel signboards and mid-century Japanese Showa commercial lettering, preserving authentic regional punctuation.",
     "desc_zh": "取材台灣老街琺瑯招牌與日本昭和商用美術字，精準還原台灣居中與日本左下原生標點，極適合茶飲與懷舊品牌。",
     "desc_ja": "台湾老街のホーロー看板と昭和商業レタリングを融合したノスタルジック書体。",
@@ -102,7 +108,14 @@
     "applicationTitle": "春日豆漿",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/retrotaiwanshowa-font",
+    "payhip": "https://payhip.com/b/SPHjN",
+    "styles_zh": "5 檔（繁中、日文、拉丁標準 Regular／窄版 Regular／標準 Bold）",
+    "styles_ja": "5ファイル（繁体字・日本語・欧文3書体：標準 Regular、幅狭 Regular、標準 Bold）",
+    "glyphs_zh": "繁中 14,091 · 日文 7,033 · 拉丁每款 464 個碼位",
+    "glyphs_ja": "繁体字14,091・日本語7,033・欧文は各464コードポイント",
+    "latinArtwork": "assets/specimen-1200/retro-taiwan-showa-latin.webp"
   },
   {
     "slug": "wide-clerical-stele",
@@ -128,7 +141,9 @@
     "applicationTitle": "島上來信",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/wideclericalstele-font",
+    "payhip": "https://payhip.com/b/8TsHd"
   },
   {
     "slug": "bricksilk-reverse",
@@ -154,7 +169,9 @@
     "applicationTitle": "Golden Hour",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/bricksilkreverse-latin",
+    "payhip": "https://payhip.com/b/NBHJc"
   },
   {
     "slug": "boldbrush-running",
@@ -180,7 +197,9 @@
     "applicationTitle": "今天喝杯茶",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/boldbrushrunning-font",
+    "payhip": "https://payhip.com/b/5vbg9"
   },
   {
     "slug": "velvet-plume-script",
@@ -206,7 +225,9 @@
     "applicationTitle": "Dear December",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/velvetplumescript-font",
+    "payhip": "https://payhip.com/b/bTQXr"
   },
   {
     "slug": "route66-signwriter",
@@ -232,7 +253,9 @@
     "applicationTitle": "AFTER HOURS",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/route66signwriter-font",
+    "payhip": "https://payhip.com/b/Lr5P8"
   },
   {
     "slug": "ceo-autograph",
@@ -258,7 +281,9 @@
     "applicationTitle": "WINTER MARKET",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/ceoautograph-font",
+    "payhip": "https://payhip.com/b/h0wmA"
   },
   {
     "slug": "hyperwide-display-latin",
@@ -284,7 +309,9 @@
     "applicationTitle": "Golden Hour",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/hyperwidedisplay-latin",
+    "payhip": "https://payhip.com/b/gJycT"
   },
   {
     "slug": "coopersoft-retro-latin",
@@ -310,7 +337,9 @@
     "applicationTitle": "Café Riverside",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/coopersoftretro-latin",
+    "payhip": "https://payhip.com/b/EAx27"
   },
   {
     "slug": "golden-reading-hei",
@@ -336,7 +365,9 @@
     "applicationTitle": "沿著海岸散步",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/goldenreadinghei-font",
+    "payhip": "https://payhip.com/b/cOCWU"
   },
   {
     "slug": "taiwan-textbook-kai",
@@ -362,7 +393,9 @@
     "applicationTitle": "島上來信",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/taiwantextbookkai-font",
+    "payhip": "https://payhip.com/b/RxbQ0"
   },
   {
     "slug": "barrel-puffy",
@@ -388,7 +421,9 @@
     "applicationTitle": "春日豆漿",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/barrelpuffy-font",
+    "payhip": "https://payhip.com/b/TuySC"
   },
   {
     "slug": "pinch-star",
@@ -414,7 +449,9 @@
     "applicationTitle": "春日豆漿",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/pinchstar-font",
+    "payhip": "https://payhip.com/b/LAuHv"
   },
   {
     "slug": "yokobrick",
@@ -429,7 +466,7 @@
     "desc_en": "Heavy architectural block display with massive horizontal weight for streetwear, sports graphics, and high-impact posters. Live on YouWorkForThem.",
     "desc_zh": "如重磚疊砌般極具份量的厚重展示體，適合運動賽事、街頭品牌與高衝擊海報（已上線 YouWorkForThem）。",
     "desc_ja": "重厚なブロック感で視線を奪うインパクト系タイトル書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9213133",
     "ywft": "https://www.youworkforthem.com/font/T37037/yokobrick",
     "id": 17,
     "hero": "assets/specimen-1200/yokobrick-hero.webp",
@@ -441,7 +478,9 @@
     "applicationTitle": "海風書店",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/yokobrick-font",
+    "payhip": "https://payhip.com/b/LNi5g"
   },
   {
     "slug": "zanblade",
@@ -456,7 +495,7 @@
     "desc_en": "Razor-sharp kinetic slash display engineered for action games, esports, motorsport, and anime title cards. Live on MyFonts & YouWorkForThem.",
     "desc_zh": "凌厲刀鋒筆勢與速度感兼備的疾刃展示字，專為電競、動漫標題與賽車視覺設計（已上線 MyFonts 與 YWFT）。",
     "desc_ja": "鋭い斬撃のようなスピード感を持つゲーム・アニメ・eスポーツ向け書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9213192",
     "ywft": "https://www.youworkforthem.com/font/T37038/zanblade",
     "id": 18,
     "hero": "assets/specimen-1200/zanblade-hero.webp",
@@ -468,7 +507,9 @@
     "applicationTitle": "月光茶室",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/zanblade-font",
+    "payhip": "https://payhip.com/b/9b7SE"
   },
   {
     "slug": "arcadebit28",
@@ -483,7 +524,7 @@
     "desc_en": "Crisp retro 28-grid pixel display built for indie games, chiptune covers, and cyber-nostalgic interfaces.",
     "desc_zh": "俐落 28 格復古街機點陣字型，適合獨立遊戲 UI、復古電玩海報與像素視覺。",
     "desc_ja": "レトロゲーム・インディーゲームUI向けの28グリッド・ドット絵書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9213200",
     "id": 19,
     "hero": "assets/specimen-1200/arcadebit28-hero.webp",
     "spec": "assets/specimen-1200/arcadebit28-spec.webp",
@@ -494,7 +535,9 @@
     "applicationTitle": "海岸聲響",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/arcadebit28-font",
+    "payhip": "https://payhip.com/b/kr901"
   },
   {
     "slug": "inkwedge",
@@ -509,7 +552,7 @@
     "desc_en": "Sculptural wedge-serif display combining bold ink mass with chiseled terminals for art books and contemporary exhibitions.",
     "desc_zh": "刀鑿楔形筆端搭配厚實墨塊的雕塑感展示字，適合藝術畫冊與當代展覽海報。",
     "desc_ja": "彫りの深い楔形エレメントが際立つアートブック・展示会向け書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9213206",
     "id": 20,
     "hero": "assets/specimen-1200/inkwedge-hero.webp",
     "spec": "assets/specimen-1200/inkwedge-spec.webp",
@@ -520,7 +563,9 @@
     "applicationTitle": "春日豆漿",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/inkwedge-font",
+    "payhip": "https://payhip.com/b/PuGOo"
   },
   {
     "slug": "togeedge",
@@ -535,7 +580,7 @@
     "desc_en": "Spiked dark-gothic display tailored for rock/metal albums, dark fantasy games, and edgy subculture apparel.",
     "desc_zh": "帶棘刺鋒芒的暗黑哥德展示體，專攻搖滾專輯、暗黑奇幻遊戲與次文化服飾。",
     "desc_ja": "棘のような鋭利さを持つロック・ダークファンタジー向けゴシック体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9213216",
     "id": 21,
     "hero": "assets/specimen-1200/togeedge-hero.webp",
     "spec": "assets/specimen-1200/togeedge-spec.webp",
@@ -546,7 +591,9 @@
     "applicationTitle": "春日豆漿",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/togeedge-font",
+    "payhip": "https://payhip.com/b/9YBC7"
   },
   {
     "slug": "bountyslab",
@@ -561,7 +608,7 @@
     "desc_en": "Rugged Western woodtype slab-serif display for craft whiskey labels, vintage posters, and rugged outdoor branding. Live on MyFonts.",
     "desc_zh": "粗獷西部木活字粗襯線風格，適合精釀烈酒酒標、復古通緝令海報與戶外品牌（已上線 MyFonts）。",
     "desc_ja": "ウエスタン木活字風の力強いスラブセリフ。クラフト酒ラベル・ポスター向け。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9213223",
     "id": 22,
     "hero": "assets/specimen-1200/bountyslab-hero.webp",
     "spec": "assets/specimen-1200/bountyslab-spec.webp",
@@ -572,7 +619,9 @@
     "applicationTitle": "海風書店",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/bountyslab-font",
+    "payhip": "https://payhip.com/b/gQAZ5"
   },
   {
     "slug": "cursewood",
@@ -587,7 +636,7 @@
     "desc_en": "Carved woodblock horror/folklore display ideal for suspense manga, thriller films, and atmospheric sake packaging.",
     "desc_zh": "粗獷木刻怪談氣息的民俗驚悚展示體，適合懸疑漫畫、恐怖電影與個性清酒包裝。",
     "desc_ja": "怪談・ホラー・サスペンス作品に映える木版彫刻調ディスプレイ書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9213234",
     "id": 23,
     "hero": "assets/specimen-1200/cursewood-hero.webp",
     "spec": "assets/specimen-1200/cursewood-spec.webp",
@@ -598,7 +647,9 @@
     "applicationTitle": "月光茶室",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/cursewood-font",
+    "payhip": "https://payhip.com/b/GfHv5"
   },
   {
     "slug": "dewdidone",
@@ -613,7 +664,7 @@
     "desc_en": "High-contrast Didone-inspired mincho with teardrop ball terminals for luxury cosmetics, fragrance labels, and editorial mastheads.",
     "desc_zh": "融合歐式 Didone 高反差與水滴圓珠收尾的精品明體，適合香氛美妝與時尚刊頭。",
     "desc_ja": "雫型のボールターミナルが優雅なハイコントラスト明朝体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9216399",
     "id": 24,
     "hero": "assets/specimen-1200/dewdidone-hero.webp",
     "spec": "assets/specimen-1200/dewdidone-spec.webp",
@@ -624,7 +675,9 @@
     "applicationTitle": "海岸聲響",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/dewdidone-font",
+    "payhip": "https://payhip.com/b/QjUBK"
   },
   {
     "slug": "dualoutline",
@@ -639,7 +692,7 @@
     "desc_en": "Graphic double-inline street display designed for vinyl covers, nightclub flyers, and bold contemporary merchandise.",
     "desc_zh": "俐落雙線空心結構的街頭潮流字，適合唱片封面、派對視覺與潮流周邊印刷。",
     "desc_ja": "二重線構造が際立つクラブフライヤー・ストリートアパレル向け書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9216402",
     "id": 25,
     "hero": "assets/specimen-1200/dualoutline-hero.webp",
     "spec": "assets/specimen-1200/dualoutline-spec.webp",
@@ -650,7 +703,9 @@
     "applicationTitle": "春日豆漿",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/dualoutline-font",
+    "payhip": "https://payhip.com/b/FTUCL"
   },
   {
     "slug": "popextrude3d",
@@ -665,7 +720,7 @@
     "desc_en": "Built-in extruded 3D drop-shadow display for YouTube thumbnails, arcade banners, and energetic pop posters.",
     "desc_zh": "自帶立體擠出陰影的流行展示體，免後製即可做出立體海報與 YouTube 縮圖標題。",
     "desc_ja": "立体影を内蔵したポップな3D見出し書体。動画サムネイル・ポスター向け。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9216406",
     "id": 26,
     "hero": "assets/specimen-1200/popextrude3d-hero.webp",
     "spec": "assets/specimen-1200/popextrude3d-spec.webp",
@@ -677,7 +732,9 @@
     "applicationTitle": "春日豆漿",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/popextrude3d-font",
+    "payhip": "https://payhip.com/b/9yv54"
   },
   {
     "slug": "eaveretro",
@@ -692,7 +749,7 @@
     "desc_en": "Architectural upturned-eave heritage display crafted for specialty tea tins, oriental restaurants, and cultural festivals.",
     "desc_zh": "擷取傳統飛簷翹角意象的復古東方展示字，適合精品茶葉罐、餐飲招牌與節慶主視覺。",
     "desc_ja": "伝統建築の反り屋根を思わせる和風・オリエンタル向けデザイン書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9216411",
     "id": 27,
     "hero": "assets/specimen-1200/eaveretro-hero.webp",
     "spec": "assets/specimen-1200/eaveretro-spec.webp",
@@ -704,7 +761,9 @@
     "applicationTitle": "海風書店",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/eaveretro-font",
+    "payhip": "https://payhip.com/b/H8nW2"
   },
   {
     "slug": "meltdrip",
@@ -719,7 +778,7 @@
     "desc_en": "Melting liquid-drip graphic display for streetwear drops, Halloween specials, music videos, and urban stickers.",
     "desc_zh": "液態融化垂滴造型的個性展示體，適合潮流聯名、音樂影像、萬聖節與貼紙設計。",
     "desc_ja": "とろける液体の質感を取り入れたストリート・イベント向け書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9216413",
     "id": 28,
     "hero": "assets/specimen-1200/meltdrip-hero.webp",
     "spec": "assets/specimen-1200/meltdrip-spec.webp",
@@ -730,7 +789,9 @@
     "applicationTitle": "月光茶室",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/meltdrip-font",
+    "payhip": "https://payhip.com/b/7rx2f"
   },
   {
     "slug": "cyberstencil",
@@ -745,7 +806,7 @@
     "desc_en": "Industrial futuristic stencil display engineered for sci-fi interfaces, tactical gear packaging, and mechanical graphics.",
     "desc_zh": "硬派工業斷筆鏤版風格，適合科幻介面、軍事機械包裝與賽博龐克海報。",
     "desc_ja": "近未来SF・ミリタリー・工業デザイン向けのステンシル書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9216422",
     "id": 29,
     "hero": "assets/specimen-1200/cyberstencil-hero.webp",
     "spec": "assets/specimen-1200/cyberstencil-spec.webp",
@@ -756,7 +817,9 @@
     "applicationTitle": "海岸聲響",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/cyberstencil-font",
+    "payhip": "https://payhip.com/b/xTM35"
   },
   {
     "slug": "goldenhand-v1",
@@ -782,7 +845,9 @@
     "applicationTitle": "留一張紙條",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/goldenhandv1-font",
+    "payhip": "https://payhip.com/b/SI9Av"
   },
   {
     "slug": "mochiround-v2",
@@ -797,7 +862,7 @@
     "desc_en": "Soft, bouncy rounded handwriting full of friendly charm for cafe menus, kids' books, and cute social graphics.",
     "desc_zh": "圓潤 Q 彈的可愛手寫體，適合甜點咖啡菜單、童書繪本與社群插畫配字。",
     "desc_ja": "丸みと親しみやすさが魅力のカフェ・イラスト向け手書き書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219926",
     "id": 31,
     "hero": "assets/specimen-1200/mochiround-v2-hero.webp",
     "spec": "assets/specimen-1200/mochiround-v2-spec.webp",
@@ -808,7 +873,9 @@
     "applicationTitle": "今天喝杯茶",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/mochiroundv2-font",
+    "payhip": "https://payhip.com/b/8L9fF"
   },
   {
     "slug": "stub-italic-pen",
@@ -823,7 +890,7 @@
     "desc_en": "Expressive stub-nib fountain pen handwriting with graceful ribbon contrast for wedding stationery and literary quotes.",
     "desc_zh": "帶有優雅粗細變化的斜尖鋼筆手寫字，適合婚禮喜帖、書信感文創與詩集引言。",
     "desc_ja": "万年筆スタブニブの抑揚を活かした上品なレター手書き書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219931",
     "id": 32,
     "hero": "assets/specimen-1200/stub-italic-pen-hero.webp",
     "spec": "assets/specimen-1200/stub-italic-pen-spec.webp",
@@ -834,7 +901,9 @@
     "applicationTitle": "週末小記",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/stubitalicpen-font",
+    "payhip": "https://payhip.com/b/RKOc5"
   },
   {
     "slug": "parallel-blade-pen",
@@ -849,7 +918,7 @@
     "desc_en": "Broad-edge parallel calligraphy pen script delivering crisp calligraphic rhythm for boutique branding and menus.",
     "desc_zh": "寬刃平頭藝術筆書寫的俐落節奏感，適合質感選物店、藝文海報與餐飲菜單。",
     "desc_ja": "カリグラフィー用パラレルペンのキレ味を再現したデザイン手書き体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219937",
     "id": 33,
     "hero": "assets/specimen-1200/parallel-blade-pen-hero.webp",
     "spec": "assets/specimen-1200/parallel-blade-pen-spec.webp",
@@ -860,7 +929,9 @@
     "applicationTitle": "留一張紙條",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/parallelbladepen-font",
+    "payhip": "https://payhip.com/b/FCvYl"
   },
   {
     "slug": "fude-brush-pen",
@@ -875,7 +946,7 @@
     "desc_en": "Bent-nib fude brush pen script blending approachable running-kai elegance with organic ink modulation.",
     "desc_zh": "彎尖美工鋼筆揮灑出的行楷韻味，兼具手寫溫度與書法張力，適合茶酒與文創包裝。",
     "desc_ja": "筆ペンの自然な強弱を活かした温かみのある行楷手書き書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219946",
     "id": 34,
     "hero": "assets/specimen-1200/fude-brush-pen-hero.webp",
     "spec": "assets/specimen-1200/fude-brush-pen-spec.webp",
@@ -886,7 +957,9 @@
     "applicationTitle": "今天喝杯茶",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/fudebrushpen-font",
+    "payhip": "https://payhip.com/b/HZg4E"
   },
   {
     "slug": "chisel-marker-pop",
@@ -901,7 +974,7 @@
     "desc_en": "Energetic retail chisel-marker POP lettering made for supermarket promos, street food signs, and punchy banners.",
     "desc_zh": "活潑醒目的手繪斜切麥克筆 POP 體，專為門市促銷、市集看板與電商活動標語設計。",
     "desc_ja": "店頭POP・イベント告知に映える元気な角芯マーカー手書き書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219951",
     "id": 35,
     "hero": "assets/specimen-1200/chisel-marker-pop-hero.webp",
     "spec": "assets/specimen-1200/chisel-marker-pop-spec.webp",
@@ -912,7 +985,9 @@
     "applicationTitle": "週末小記",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/chiselmarkerpop-font",
+    "payhip": "https://payhip.com/b/IKNRD"
   },
   {
     "slug": "wild-diary-note",
@@ -927,7 +1002,7 @@
     "desc_en": "Lively, bouncing organic diary handwriting packed with youthful spontaneity for indie zines and lifestyle videos.",
     "desc_zh": "字身自由跳動的率真日記體，充滿青春手寫生命力，適合獨立刊物與綜藝字幕。",
     "desc_ja": "リズムよく弾むような自由奔放な手書き日記書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219954",
     "id": 36,
     "hero": "assets/specimen-1200/wild-diary-note-hero.webp",
     "spec": "assets/specimen-1200/wild-diary-note-spec.webp",
@@ -938,7 +1013,9 @@
     "applicationTitle": "留一張紙條",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/wilddiarynote-font",
+    "payhip": "https://payhip.com/b/6fAnh"
   },
   {
     "slug": "doodle-hollow",
@@ -953,7 +1030,7 @@
     "desc_en": "Playful hand-drawn hollow outline script ideal for stickers, craft packaging, and lighthearted YouTube titles.",
     "desc_zh": "童趣手繪空心線條字，適合文具貼紙、手作包裝與輕鬆系影片標題。",
     "desc_ja": "落書き風のゆる可愛い手描きアウトライン書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219962",
     "id": 37,
     "hero": "assets/specimen-1200/doodle-hollow-hero.webp",
     "spec": "assets/specimen-1200/doodle-hollow-spec.webp",
@@ -964,7 +1041,9 @@
     "applicationTitle": "今天喝杯茶",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/doodlehollow-font",
+    "payhip": "https://payhip.com/b/OfRLb"
   },
   {
     "slug": "comic-sticker-3d",
@@ -979,7 +1058,7 @@
     "desc_en": "Hand-lettered comic display with bold 3D sticker depth for manga SFX, YouTube thumbnails, and pop merch.",
     "desc_zh": "自帶手繪立體陰影的漫畫貼紙字，一鍵搞定動漫音效字、綜藝花字與潮流貼紙。",
     "desc_ja": "立体影付きの手描きコミック風ディスプレイ書体。",
-    "booth": "https://fanzaopangzi.booth.pm/",
+    "booth": "https://fanzaopangzi.booth.pm/items/9219966",
     "id": 38,
     "hero": "assets/specimen-1200/comic-sticker-3d-hero.webp",
     "spec": "assets/specimen-1200/comic-sticker-3d-spec.webp",
@@ -990,7 +1069,9 @@
     "applicationTitle": "週末小記",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/comicsticker3d-font",
+    "payhip": "https://payhip.com/b/RgHy5"
   },
   {
     "slug": "blackboard-chalk",
@@ -1016,7 +1097,9 @@
     "applicationTitle": "留一張紙條",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "gumroad": "https://wenhaoelep.gumroad.com/l/blackboardchalk-font",
+    "payhip": "https://payhip.com/b/sSQbM"
   },
   {
     "slug": "vellum-vow-duo",
@@ -1078,7 +1161,8 @@
     "applicationTitle": "Golden Hour",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "payhip": "https://payhip.com/b/Zpeq2"
   },
   {
     "slug": "maison-vogue-ligature",
@@ -1109,7 +1193,8 @@
     "applicationTitle": "Café Riverside",
     "specimenKind": "latin",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "payhip": "https://payhip.com/b/jZEdo"
   },
   {
     "id": 43,
@@ -1140,7 +1225,8 @@
     "applicationTitle": "今天喝杯茶",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "payhip": "https://payhip.com/b/Swav3"
   },
   {
     "id": 44,
@@ -1171,7 +1257,8 @@
     "applicationTitle": "週末小記",
     "specimenKind": "cjk",
     "coverWidth": 1200,
-    "coverHeight": 800
+    "coverHeight": 800,
+    "payhip": "https://payhip.com/b/b3htM"
   },
   {
     "id": 45,
@@ -2770,29 +2857,46 @@
     "flagship": false,
     "cat": "display",
     "script": "tc",
-    "zh": "厚圓黑體",
-    "en": "HouYuanHei",
-    "ja": "厚圓黒体",
+    "zh": "厚圓黑體 完整版",
+    "en": "HouYuanHei Complete",
+    "ja": "厚圓黒体 完全版",
     "desc_zh": "厚筆畫與圓潤收筆形成飽滿字面，適合招牌、短標與包裝。含繁體中文、英數與日文假名。",
     "desc_en": "Heavy strokes and rounded endings suit signs, short headlines and packaging. Includes Traditional Chinese, Latin letters, numerals and Japanese kana.",
     "desc_ja": "太い線と丸みのある筆端が、看板や短い見出し、パッケージに映える書体です。繁体字・英数字・かなを収録。",
-    "booth": "https://fanzaopangzi.booth.pm/items/9209801",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/houyuanhei-regular",
+    "booth": "https://fanzaopangzi.booth.pm/items/9328419",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/qvtqao",
     "styles": "1 style (Regular)",
     "styles_zh": "1 字樣（Regular）",
     "styles_ja": "1スタイル（Regular）",
-    "glyphs": "6,823 Han characters · 7,389 code points in total",
-    "glyphs_zh": "6,823 個漢字 · 共 7,389 個碼位",
-    "glyphs_ja": "漢字6,823字・全7,389コードポイント",
-    "hero": "assets/specimen-1200/houyuanhei-hero.webp",
-    "spec": "assets/specimen-1200/houyuanhei-spec.webp",
-    "application": "assets/specimen-1200/houyuanhei-application.webp",
+    "glyphs": "18,000 Han characters · 18,566 Unicode code points",
+    "glyphs_zh": "18,000 個漢字 · 共 18,566 個 Unicode 碼位",
+    "glyphs_ja": "漢字18,000字・全18,566コードポイント",
+    "hero": "assets/specimen-1200/houyuanhei-complete-hero.webp",
+    "spec": "assets/specimen-1200/houyuanhei-complete-spec.webp",
+    "application": "assets/specimen-1200/houyuanhei-complete-application.webp",
     "coverWidth": 1200,
     "coverHeight": 800,
     "specimenHeight": 800,
     "specimenKind": "cjk",
-    "specimenTitle": "厚圓黑體",
-    "specimenText": "熱騰騰的麵包，今天也剛出爐。 Hello, New Year! 轉角的燈箱亮了，街道慢慢熱鬧起來。 週六 10:00 開門，晚間 8:00 休息。 春日市集・店面招牌・商品包裝"
+    "specimenTitle": "厚圓黑體 完整版",
+    "specimenText": "18,000 Han characters, including uncommon characters for names and places.",
+    "payhip": "https://payhip.com/b/vVTAR",
+    "standard": {
+      "zh": "厚圓黑體",
+      "en": "HouYuanHei",
+      "ja": "厚圓黒体",
+      "booth": "https://fanzaopangzi.booth.pm/items/9209801",
+      "gumroad": "https://wenhaoelep.gumroad.com/l/houyuanhei-regular",
+      "payhip": "https://payhip.com/b/CbdMP",
+      "glyphs": "6,823 Han characters · 7,389 code points in total",
+      "glyphs_zh": "6,823 個漢字 · 共 7,389 個碼位",
+      "glyphs_ja": "漢字6,823字・全7,389コードポイント",
+      "hero": "assets/specimen-1200/houyuanhei-hero.webp",
+      "spec": "assets/specimen-1200/houyuanhei-spec.webp",
+      "application": "assets/specimen-1200/houyuanhei-application.webp",
+      "specimenTitle": "厚圓黑體",
+      "specimenText": "熱騰騰的麵包，今天也剛出爐。 Hello, New Year! 轉角的燈箱亮了，街道慢慢熱鬧起來。 週六 10:00 開門，晚間 8:00 休息。 春日市集・店面招牌・商品包裝"
+    }
   },
   {
     "id": 91,
@@ -2800,29 +2904,46 @@
     "flagship": false,
     "cat": "editorial",
     "script": "tc",
-    "zh": "細柳明體",
-    "en": "XiLiuMing",
-    "ja": "細柳明朝",
+    "zh": "細柳明體 完整版",
+    "en": "XiLiuMing Complete",
+    "ja": "細柳明朝 完全版",
     "desc_zh": "細橫與較實的直筆帶出明體的筆畫反差，適合書封、刊物標題與品牌短文。含繁體中文、英數與日文假名。",
     "desc_en": "Fine horizontals and firmer verticals give this Ming typeface its contrast for book covers, editorial titles and short brand copy. Includes Traditional Chinese, Latin letters, numerals and Japanese kana.",
     "desc_ja": "細い横線としっかりした縦線の対比が特徴の明朝体です。書籍の表紙、雑誌の見出し、短いコピーに。繁体字・英数字・かなを収録。",
-    "booth": "https://fanzaopangzi.booth.pm/items/9209808",
-    "gumroad": "https://wenhaoelep.gumroad.com/l/xiliuming-regular",
+    "booth": "https://fanzaopangzi.booth.pm/items/9328444",
+    "gumroad": "https://wenhaoelep.gumroad.com/l/bxrone",
     "styles": "1 style (Regular)",
     "styles_zh": "1 字樣（Regular）",
     "styles_ja": "1スタイル（Regular）",
-    "glyphs": "6,823 Han characters · 7,389 code points in total",
-    "glyphs_zh": "6,823 個漢字 · 共 7,389 個碼位",
-    "glyphs_ja": "漢字6,823字・全7,389コードポイント",
-    "hero": "assets/specimen-1200/xiliuming-hero.webp",
-    "spec": "assets/specimen-1200/xiliuming-spec.webp",
-    "application": "assets/specimen-1200/xiliuming-application.webp",
+    "glyphs": "18,000 Han characters · 18,566 Unicode code points",
+    "glyphs_zh": "18,000 個漢字 · 共 18,566 個 Unicode 碼位",
+    "glyphs_ja": "漢字18,000字・全18,566コードポイント",
+    "hero": "assets/specimen-1200/xiliuming-complete-hero.webp",
+    "spec": "assets/specimen-1200/xiliuming-complete-spec.webp",
+    "application": "assets/specimen-1200/xiliuming-complete-application.webp",
     "coverWidth": 1200,
     "coverHeight": 800,
     "specimenHeight": 800,
     "specimenKind": "cjk",
-    "specimenTitle": "細柳明體",
-    "specimenText": "雨停以後，路面映著窗邊的燈。 Hello, New Year! 早晨的光從窗邊落進來。 翻過一頁，遠方的山已慢慢亮了。 閱讀筆記 01／窗邊的日常"
+    "specimenTitle": "細柳明體 完整版",
+    "specimenText": "18,000 Han characters, including uncommon characters for names and places.",
+    "payhip": "https://payhip.com/b/Hy24G",
+    "standard": {
+      "zh": "細柳明體",
+      "en": "XiLiuMing",
+      "ja": "細柳明朝",
+      "booth": "https://fanzaopangzi.booth.pm/items/9209808",
+      "gumroad": "https://wenhaoelep.gumroad.com/l/xiliuming-regular",
+      "payhip": "https://payhip.com/b/tuehG",
+      "glyphs": "6,823 Han characters · 7,389 code points in total",
+      "glyphs_zh": "6,823 個漢字 · 共 7,389 個碼位",
+      "glyphs_ja": "漢字6,823字・全7,389コードポイント",
+      "hero": "assets/specimen-1200/xiliuming-hero.webp",
+      "spec": "assets/specimen-1200/xiliuming-spec.webp",
+      "application": "assets/specimen-1200/xiliuming-application.webp",
+      "specimenTitle": "細柳明體",
+      "specimenText": "雨停以後，路面映著窗邊的燈。 Hello, New Year! 早晨的光從窗邊落進來。 翻過一頁，遠方的山已慢慢亮了。 閱讀筆記 01／窗邊的日常"
+    }
   },
   {
     "id": 92,
