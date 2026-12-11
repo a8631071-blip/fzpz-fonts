@@ -1,0 +1,4178 @@
+{
+  "platforms": [
+    {
+      "key": "booth",
+      "name": "BOOTH",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "houyuanhei",
+          "url": "https://fanzaopangzi.booth.pm/items/9328445",
+          "original": "厚圓黑體＋細柳明體｜18,000 漢字完整版雙款套組",
+          "title": "厚圓黑體＋細柳明體 完整版套組",
+          "count": 2,
+          "kind": "繁中套組",
+          "price": "¥6,400",
+          "shortSample": "assets/short/hou-xi-bundle.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://fanzaopangzi.booth.pm/items/9328444",
+          "original": "細柳明體 完整版｜FZPZ XiLiuMing Complete",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥4,600",
+          "shortSample": "assets/short/xiliuming.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://fanzaopangzi.booth.pm/items/9328419",
+          "original": "厚圓黑體 完整版｜FZPZ HouYuanHei Complete｜18,000 漢字",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥4,600",
+          "shortSample": "assets/short/houyuanhei.webp"
+        },
+        {
+          "slug": "fzpz-pinch-star-063-zhuyin",
+          "url": "https://fanzaopangzi.booth.pm/items/9315234",
+          "original": "063 束腰星芒橢球注音體｜FZPZ Pinch Star Oval 063 Zhuyin｜商用字型",
+          "count": 1,
+          "kind": "注音",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-pinch-star-063-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-hyperwide-zhuyin",
+          "url": "https://fanzaopangzi.booth.pm/items/9315228",
+          "original": "超寬幅橫展注音體｜FZPZ HyperWide Zhuyin｜商用字型",
+          "count": 1,
+          "kind": "注音",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-hyperwide-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-xiliu-ming-zhuyin",
+          "url": "https://fanzaopangzi.booth.pm/items/9315225",
+          "original": "細柳明注音體｜FZPZ XiLiu Ming Zhuyin｜商用字型",
+          "count": 1,
+          "kind": "注音",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-xiliu-ming-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-ink-wedge-zhuyin",
+          "url": "https://fanzaopangzi.booth.pm/items/9315220",
+          "original": "黑楔注音體｜FZPZ Ink Wedge Zhuyin｜商用字型",
+          "count": 1,
+          "kind": "注音",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-ink-wedge-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-barrel-puffy-zhuyin",
+          "url": "https://fanzaopangzi.booth.pm/items/9315158",
+          "original": "泡芙氣球注音體｜FZPZ Barrel Puffy Zhuyin｜商用字型",
+          "count": 1,
+          "kind": "注音",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-barrel-puffy-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-curve-tc",
+          "url": "https://fanzaopangzi.booth.pm/items/9315155",
+          "original": "曲線體｜FZPZ Curve TC｜商用字型",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-curve-tc.webp"
+        },
+        {
+          "slug": "fzpz-zhuoxie-bopomofo",
+          "url": "https://fanzaopangzi.booth.pm/items/9315152",
+          "original": "拙寫注音版｜FZPZ ZhuoXie Bopomofo｜商用字型",
+          "count": 1,
+          "kind": "注音",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-zhuoxie-bopomofo.webp"
+        },
+        {
+          "slug": "fzpz-brush-sign-tc",
+          "url": "https://fanzaopangzi.booth.pm/items/9315150",
+          "original": "粗筆招牌體｜FZPZ Brush Sign TC｜商用字型",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-brush-sign-tc.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-puffy",
+          "url": "https://fanzaopangzi.booth.pm/items/9315147",
+          "original": "拙趣體 泡芙粗筆 07a｜FZPZ QuirkHan Puffy｜商用字型",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-quirkhan-puffy.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-puffy-tilt",
+          "url": "https://fanzaopangzi.booth.pm/items/9315144",
+          "original": "拙趣體 泡芙斜角 C｜FZPZ QuirkHan Puffy Tilt｜商用字型",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-quirkhan-puffy-tilt.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-oval-duo",
+          "url": "https://fanzaopangzi.booth.pm/items/9315139",
+          "original": "拙趣體 橢球雙寬｜FZPZ QuirkHan Oval Duo｜商用字型",
+          "count": 2,
+          "kind": "繁中",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-quirkhan-oval-duo.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-complete",
+          "url": "https://fanzaopangzi.booth.pm/items/9314397",
+          "original": "拙趣體 完整版｜FZPZ QuirkHan Complete｜繁體中文 18,000 字・商用字型",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-quirkhan-complete.webp"
+        },
+        {
+          "slug": "fzpz-liquidtwist-oval",
+          "url": "https://fanzaopangzi.booth.pm/items/9292720",
+          "original": "FZPZ LiquidTwist Oval｜液態扭曲橢球雙層｜欧文 商用フォント",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "¥2,800",
+          "shortSample": "assets/short/fzpz-liquidtwist-oval.webp"
+        },
+        {
+          "slug": "fzpz-irontuscan-oval",
+          "url": "https://fanzaopangzi.booth.pm/items/9292716",
+          "original": "FZPZ IronTuscan Oval｜托斯卡納橢球三層｜欧文 商用フォント",
+          "count": 3,
+          "kind": "純拉丁",
+          "price": "¥2,800",
+          "shortSample": "assets/short/fzpz-irontuscan-oval.webp"
+        },
+        {
+          "slug": "fzpz-showa-oval-latin-duo",
+          "url": "https://fanzaopangzi.booth.pm/items/9292710",
+          "original": "FZPZ Showa Oval Latin Duo｜昭和橢球拉丁雙款｜欧文 商用フォント",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "¥2,800",
+          "shortSample": "assets/short/fzpz-showa-oval-latin-duo.webp"
+        },
+        {
+          "slug": "fzpz-upright-oval",
+          "url": "https://fanzaopangzi.booth.pm/items/9292707",
+          "original": "FZPZ Upright Oval｜直立橢球｜欧文 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-upright-oval.webp"
+        },
+        {
+          "slug": "fzpz-tilt-oval",
+          "url": "https://fanzaopangzi.booth.pm/items/9292705",
+          "original": "FZPZ Tilt Oval｜偏心橢球｜欧文 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-tilt-oval.webp"
+        },
+        {
+          "slug": "fzpz-liquidtwist",
+          "url": "https://fanzaopangzi.booth.pm/items/9292688",
+          "original": "FZPZ LiquidTwist｜液態扭曲體｜欧文 商用フォント",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "¥2,800",
+          "shortSample": "assets/short/fzpz-liquidtwist.webp"
+        },
+        {
+          "slug": "fzpz-widebase-oval",
+          "url": "https://fanzaopangzi.booth.pm/items/9292685",
+          "original": "FZPZ Widebase Oval｜寬底橢球｜欧文 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-widebase-oval.webp"
+        },
+        {
+          "slug": "fzpz-cyberstencil-oval-042",
+          "url": "https://fanzaopangzi.booth.pm/items/9292681",
+          "original": "FZPZ CyberStencil Oval 042｜斷機橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-cyberstencil-oval-042.webp"
+        },
+        {
+          "slug": "fzpz-zanblade-oval-030",
+          "url": "https://fanzaopangzi.booth.pm/items/9292676",
+          "original": "FZPZ ZanBlade Oval 030｜疾刃橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-zanblade-oval-030.webp"
+        },
+        {
+          "slug": "fzpz-boldbrush-oval-018",
+          "url": "https://fanzaopangzi.booth.pm/items/9292668",
+          "original": "FZPZ BoldBrush Oval 018｜濃墨粗行書橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-boldbrush-oval-018.webp"
+        },
+        {
+          "slug": "fzpz-bricksilk-oval",
+          "url": "https://fanzaopangzi.booth.pm/items/9292650",
+          "original": "FZPZ BrickSilk Oval｜逆反差橢球｜欧文 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-bricksilk-oval.webp"
+        },
+        {
+          "slug": "fzpz-pinchstar-oval-063",
+          "url": "https://fanzaopangzi.booth.pm/items/9292646",
+          "original": "FZPZ PinchStar Oval 063｜束腰星芒橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-pinchstar-oval-063.webp"
+        },
+        {
+          "slug": "fzpz-yokobrick-oval-009",
+          "url": "https://fanzaopangzi.booth.pm/items/9292643",
+          "original": "FZPZ YokoBrick Oval 009｜重磚橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-yokobrick-oval-009.webp"
+        },
+        {
+          "slug": "fzpz-hyperwide-oval-060",
+          "url": "https://fanzaopangzi.booth.pm/items/9292637",
+          "original": "FZPZ HyperWide Oval 060｜橫展橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-hyperwide-oval-060.webp"
+        },
+        {
+          "slug": "fzpz-oval-maison",
+          "url": "https://fanzaopangzi.booth.pm/items/9292632",
+          "original": "FZPZ Oval Maison｜尖弧橢球體｜欧文 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-oval-maison.webp"
+        },
+        {
+          "slug": "fzpz-pastry-oval-015",
+          "url": "https://fanzaopangzi.booth.pm/items/9292628",
+          "original": "FZPZ Pastry Oval 015｜糕餅橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-pastry-oval-015.webp"
+        },
+        {
+          "slug": "fzpz-clerical-oval-054",
+          "url": "https://fanzaopangzi.booth.pm/items/9292616",
+          "original": "FZPZ Clerical Oval 054｜碑刻隸書橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-clerical-oval-054.webp"
+        },
+        {
+          "slug": "fzpz-showa-oval-003",
+          "url": "https://fanzaopangzi.booth.pm/items/9292593",
+          "original": "FZPZ Showa Oval 003｜昭和橢球｜繁體中文・日本語・欧文 商用フォント",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-showa-oval-003.webp"
+        },
+        {
+          "slug": "fzpz-hyper-twist",
+          "url": "https://fanzaopangzi.booth.pm/items/9278093",
+          "original": "FZPZ Hyper Twist｜超寬波動黑體｜歐美拉丁 464 碼位 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-hyper-twist.webp"
+        },
+        {
+          "slug": "fzpz-melt-twist",
+          "url": "https://fanzaopangzi.booth.pm/items/9278091",
+          "original": "FZPZ Melt Twist｜融墨流體顫動體｜歐美拉丁 464 碼位 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-melt-twist.webp"
+        },
+        {
+          "slug": "fzpz-mochi-twist",
+          "url": "https://fanzaopangzi.booth.pm/items/9278087",
+          "original": "FZPZ Mochi Twist｜拙趣顫動體｜歐美拉丁 464 碼位 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-mochi-twist.webp"
+        },
+        {
+          "slug": "fzpz-cooper-twist",
+          "url": "https://fanzaopangzi.booth.pm/items/9278085",
+          "original": "FZPZ Cooper Twist｜胖襯線波浪體｜歐美拉丁 464 碼位 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-cooper-twist.webp"
+        },
+        {
+          "slug": "fzpz-puffy-twist",
+          "url": "https://fanzaopangzi.booth.pm/items/9278083",
+          "original": "FZPZ Puffy Twist｜泡芙顫動體｜歐美拉丁 464 碼位 商用フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-puffy-twist.webp"
+        },
+        {
+          "slug": "fzpz-seal-component-title",
+          "url": "https://fanzaopangzi.booth.pm/items/9278076",
+          "original": "FZPZ Seal Component Title｜篆意部件標題體｜繁體中文・日本語 商用フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-seal-component-title.webp"
+        },
+        {
+          "slug": "fzpz-upright-polyline-hei",
+          "url": "https://fanzaopangzi.booth.pm/items/9278073",
+          "original": "FZPZ Upright Polyline Hei｜直立折線黑體｜繁體中文・日本語 商用フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,800",
+          "shortSample": "assets/short/fzpz-upright-polyline-hei.webp"
+        },
+        {
+          "slug": "modern-crisp-round",
+          "url": "https://fanzaopangzi.booth.pm/items/9278070",
+          "original": "Modern Crisp Round｜現代外圓內微圓粗圓體｜繁體中文・日本語 商用フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,800",
+          "shortSample": "assets/short/modern-crisp-round.webp"
+        },
+        {
+          "slug": "tech-polyline-hei",
+          "url": "https://fanzaopangzi.booth.pm/items/9278068",
+          "original": "Tech Polyline Hei｜機能折線平切黑體｜繁體中文・日本語 商用フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,800",
+          "shortSample": "assets/short/tech-polyline-hei.webp"
+        },
+        {
+          "slug": "pastry-ligatures",
+          "url": "https://fanzaopangzi.booth.pm/items/9258899",
+          "original": "Pastry Ligatures｜糕餅合字體｜繁體中文・日本語 商用フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,800",
+          "shortSample": "assets/short/pastry-ligatures.webp"
+        },
+        {
+          "slug": "fzpz-wedge-shift",
+          "url": "https://fanzaopangzi.booth.pm/items/9255584",
+          "original": "FZPZ Wedge Shift",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-wedge-shift.webp"
+        },
+        {
+          "slug": "fzpz-wedge-gridstep",
+          "url": "https://fanzaopangzi.booth.pm/items/9255583",
+          "original": "FZPZ Wedge Gridstep",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-wedge-gridstep.webp"
+        },
+        {
+          "slug": "fzpz-reading-tiltform",
+          "url": "https://fanzaopangzi.booth.pm/items/9255582",
+          "original": "FZPZ Reading Tiltform",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-reading-tiltform.webp"
+        },
+        {
+          "slug": "fzpz-wedge-crosswide",
+          "url": "https://fanzaopangzi.booth.pm/items/9255581",
+          "original": "FZPZ Wedge Crosswide",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-wedge-crosswide.webp"
+        },
+        {
+          "slug": "fzpz-reading-widebase",
+          "url": "https://fanzaopangzi.booth.pm/items/9255551",
+          "original": "FZPZ Reading Widebase",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/fzpz-reading-widebase.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://fanzaopangzi.booth.pm/items/9247368",
+          "original": "拙趣體・完整四款家族 | QuirkHan Family",
+          "count": 4,
+          "kind": "繁中",
+          "price": "¥4,700",
+          "shortSample": "assets/short/quirkhan-family.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://fanzaopangzi.booth.pm/items/9247340",
+          "original": "拙寫體・完整四款家族 | ZhuoXie Family",
+          "count": 4,
+          "kind": "繁中",
+          "price": "¥5,700",
+          "shortSample": "assets/short/zhuoxie-family.webp"
+        },
+        {
+          "slug": "maison-vogue-ligature",
+          "url": "https://fanzaopangzi.booth.pm/items/9246852",
+          "original": "MaisonVogue Ligature Serif | 巴黎時尚藝術連字襯線體 (32組連字) 商用字體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/maison-vogue-ligature.webp"
+        },
+        {
+          "slug": "iron-tuscan-3layer",
+          "url": "https://fanzaopangzi.booth.pm/items/9246847",
+          "original": "IronTuscan 3-Layer Font Family | 美式復古托斯卡納三層立體字 商用字體",
+          "count": 3,
+          "kind": "純拉丁",
+          "price": "¥2,800",
+          "shortSample": "assets/short/iron-tuscan-3layer.webp"
+        },
+        {
+          "slug": "vellum-vow-duo",
+          "url": "https://fanzaopangzi.booth.pm/items/9246845",
+          "original": "Vellum Vow Font Duo | 婚禮奢華雙字組 (連字襯線＋花體書法) 商用字體",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "¥2,800",
+          "shortSample": "assets/short/vellum-vow-duo.webp"
+        },
+        {
+          "slug": "ceo-autograph",
+          "url": "https://fanzaopangzi.booth.pm/items/9239336",
+          "original": "CEO Autograph（時尚總裁簽名連筆體・歐美真連筆477字）｜精品攝影簽名英文商業字體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/ceo-autograph.webp"
+        },
+        {
+          "slug": "route66-signwriter",
+          "url": "https://fanzaopangzi.booth.pm/items/9239333",
+          "original": "Route66 Signwriter（美式復古招牌連筆體・歐美真連筆477字）｜咖啡烘焙英文商業字體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/route66-signwriter.webp"
+        },
+        {
+          "slug": "velvet-plume-script",
+          "url": "https://fanzaopangzi.booth.pm/items/9239331",
+          "original": "Velvet Plume Script（現代沾水筆婚禮花體・歐美真連筆477字）｜婚禮香水英文商業字體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/velvet-plume-script.webp"
+        },
+        {
+          "slug": "boldbrush-running",
+          "url": "https://fanzaopangzi.booth.pm/items/9239327",
+          "original": "BoldBrushRunning（濃墨粗行書）｜繁體中文 14,091字＆日本語JIS 7,033字 商業毛筆行書字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/boldbrush-running.webp"
+        },
+        {
+          "slug": "bricksilk-reverse",
+          "url": "https://fanzaopangzi.booth.pm/items/9233431",
+          "original": "BrickSilk Reverse（極致反差逆轉體・純拉丁312字專版）｜巴黎前衛時尚展覽英文商業字體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/bricksilk-reverse.webp"
+        },
+        {
+          "slug": "coopersoft-retro-latin",
+          "url": "https://fanzaopangzi.booth.pm/items/9233428",
+          "original": "CooperSoft Retro（歐美復古胖襯線・純拉丁312字專版）｜70年代咖啡黑膠英文商業字體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/coopersoft-retro-latin.webp"
+        },
+        {
+          "slug": "hyperwide-display-latin",
+          "url": "https://fanzaopangzi.booth.pm/items/9233426",
+          "original": "HyperWide Display（超寬幅橫展黑體・純拉丁312字專版）｜歐美潮牌寬體英文商業字體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "shortSample": "assets/short/hyperwide-display-latin.webp"
+        },
+        {
+          "slug": "coopersoft-cjk",
+          "url": "https://fanzaopangzi.booth.pm/items/9233410",
+          "original": "CooperSoft CJK（歐美復古胖襯線）｜繁體中文 14,091字＆日本語JIS 7,033字 商業展示字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/coopersoft-cjk.webp"
+        },
+        {
+          "slug": "hyperwide-cjk",
+          "url": "https://fanzaopangzi.booth.pm/items/9233406",
+          "original": "HyperWide CJK（超寬幅橫展黑體）｜繁體中文 14,091字＆日本語JIS 7,033字 商業字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/hyperwide-cjk.webp"
+        },
+        {
+          "slug": "wide-clerical-stele",
+          "url": "https://fanzaopangzi.booth.pm/items/9230626",
+          "original": "Wide Clerical Stele（寬扁碑刻隸書 / 広幅碑刻隷書）｜繁體中文 14,091字＆日本語JIS 7,033字 商業字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/wide-clerical-stele.webp"
+        },
+        {
+          "slug": "retro-taiwan-showa",
+          "url": "https://fanzaopangzi.booth.pm/items/9230623",
+          "original": "Retro Taiwan Showa（台灣老街昭和復古體 / 昭和レトロ看板体）｜繁體中文 14,091字＆日本語JIS 7,033字 商業字體",
+          "count": 5,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥3,800",
+          "shortSample": "assets/short/retro-taiwan-showa.webp"
+        },
+        {
+          "slug": "taiwan-textbook-kai",
+          "url": "https://fanzaopangzi.booth.pm/items/9228761",
+          "original": "Taiwan Textbook Kai（台灣教材楷體 / 台湾教科書楷書）｜繁體中文 14,091字＆日本語JIS 7,033字 商業字體 V2",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/taiwan-textbook-kai.webp"
+        },
+        {
+          "slug": "golden-reading-hei",
+          "url": "https://fanzaopangzi.booth.pm/items/9228754",
+          "original": "Golden Reading Hei（閱讀黑體 / リーディングゴシック）｜繁體中文 14,091字＆日本語JIS 7,033字 商業字體 V2",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/golden-reading-hei.webp"
+        },
+        {
+          "slug": "narrowsignhei",
+          "url": "https://fanzaopangzi.booth.pm/items/9227011",
+          "original": "NarrowSignHei（窄身招牌黑體 3字重家族 / ナロー看板ゴシック 3ウエイト）｜Regular・Bold・Heavy 繁中14,091字＆日文JIS 7,033字",
+          "count": 6,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "pinch-star",
+          "url": "https://fanzaopangzi.booth.pm/items/9227005",
+          "original": "PinchStar（束腰星芒體 / ピンチスター）｜繁體中文 14,090字＆日本語JIS 7,033字 商業字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/pinch-star.webp"
+        },
+        {
+          "slug": "barrel-puffy",
+          "url": "https://fanzaopangzi.booth.pm/items/9226997",
+          "original": "BarrelPuffy（泡芙氣球體 / パフバルーン）｜繁體中文 14,090字＆日本語JIS 7,033字 商業字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/barrel-puffy.webp"
+        },
+        {
+          "slug": "blackboard-chalk",
+          "url": "https://fanzaopangzi.booth.pm/items/9219972",
+          "original": "BlackboardChalk（粉筆黑板飛白體 / 黒板チョーク手書き）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/blackboard-chalk.webp"
+        },
+        {
+          "slug": "comic-sticker-3d",
+          "url": "https://fanzaopangzi.booth.pm/items/9219966",
+          "original": "ComicSticker3D（手繪漫畫3D貼紙 / 手描き立体3Dステッカー）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/comic-sticker-3d.webp"
+        },
+        {
+          "slug": "doodle-hollow",
+          "url": "https://fanzaopangzi.booth.pm/items/9219962",
+          "original": "DoodleHollow（手繪塗鴉空心體 / 手描き中抜きPOP）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/doodle-hollow.webp"
+        },
+        {
+          "slug": "wild-diary-note",
+          "url": "https://fanzaopangzi.booth.pm/items/9219954",
+          "original": "WildDiaryNote（隨性跳動日記體 / きまぐれ日記ペン）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/wild-diary-note.webp"
+        },
+        {
+          "slug": "chisel-marker-pop",
+          "url": "https://fanzaopangzi.booth.pm/items/9219951",
+          "original": "ChiselMarkerPop（斜切麥克筆POP / 角芯マーカーPOP）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/chisel-marker-pop.webp"
+        },
+        {
+          "slug": "fude-brush-pen",
+          "url": "https://fanzaopangzi.booth.pm/items/9219946",
+          "original": "FudeBrushPen（彎尖行楷美工筆 / 美工ふでペン楷）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/fude-brush-pen.webp"
+        },
+        {
+          "slug": "parallel-blade-pen",
+          "url": "https://fanzaopangzi.booth.pm/items/9219937",
+          "original": "ParallelBladePen（寬刃平行鋼筆 / パラレル万年筆）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/parallel-blade-pen.webp"
+        },
+        {
+          "slug": "stub-italic-pen",
+          "url": "https://fanzaopangzi.booth.pm/items/9219931",
+          "original": "StubItalicPen（斜尖書信體 / 斜めペン手紙）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/stub-italic-pen.webp"
+        },
+        {
+          "slug": "mochiround-v2",
+          "url": "https://fanzaopangzi.booth.pm/items/9219926",
+          "original": "MochiRoundV2（圓潤拙趣體 / もち丸手書き）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/mochiround-v2.webp"
+        },
+        {
+          "slug": "goldenhand-v1",
+          "url": "https://fanzaopangzi.booth.pm/items/9219917",
+          "original": "GoldenHandV1（手帳硬筆體 / ペン字手帳）｜繁體中文 14,090字＆日本語JIS 7,033字 商業手寫字體",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/goldenhand-v1.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://fanzaopangzi.booth.pm/items/9216422",
+          "original": "断機ステンシル（CyberStencil）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "meltdrip",
+          "url": "https://fanzaopangzi.booth.pm/items/9216413",
+          "original": "溶墨ドリップ（MeltDrip）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/meltdrip.webp"
+        },
+        {
+          "slug": "eaveretro",
+          "url": "https://fanzaopangzi.booth.pm/items/9216411",
+          "original": "飛檐レトロ（EaveRetro）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/eaveretro.webp"
+        },
+        {
+          "slug": "popextrude3d",
+          "url": "https://fanzaopangzi.booth.pm/items/9216406",
+          "original": "立体影3Dゴシック（PopExtrude3D）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/popextrude3d.webp"
+        },
+        {
+          "slug": "dualoutline",
+          "url": "https://fanzaopangzi.booth.pm/items/9216402",
+          "original": "二重枠ゴシック（DualOutline）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/dualoutline.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://fanzaopangzi.booth.pm/items/9216399",
+          "original": "珠滴明朝（DewDidone）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "cursewood",
+          "url": "https://fanzaopangzi.booth.pm/items/9213234",
+          "original": "刻怨木版（CurseWood）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/cursewood.webp"
+        },
+        {
+          "slug": "bountyslab",
+          "url": "https://fanzaopangzi.booth.pm/items/9213223",
+          "original": "賞金稼ぎスラブ（BountySlab）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/bountyslab.webp"
+        },
+        {
+          "slug": "togeedge",
+          "url": "https://fanzaopangzi.booth.pm/items/9213216",
+          "original": "棘影ゴシック（TogeEdge）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/togeedge.webp"
+        },
+        {
+          "slug": "inkwedge",
+          "url": "https://fanzaopangzi.booth.pm/items/9213206",
+          "original": "墨罠ゴシック（InkWedge）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://fanzaopangzi.booth.pm/items/9213200",
+          "original": "アーケード28（ArcadeBit28）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://fanzaopangzi.booth.pm/items/9213192",
+          "original": "斬鉄スピード（ZanBlade）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/zanblade.webp"
+        },
+        {
+          "slug": "yokobrick",
+          "url": "https://fanzaopangzi.booth.pm/items/9213133",
+          "original": "重煉瓦ゴシック（YokoBrick）｜JIS第1・第2水準＆繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥3,800",
+          "shortSample": "assets/short/yokobrick.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://fanzaopangzi.booth.pm/items/9209808",
+          "original": "細柳明體 XiLiuMing Regular｜繁体字・日本語かな・英数字収録（7,389文字）",
+          "title": "細柳明體 標準版",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥3,200",
+          "edition": "standard",
+          "shortSample": "assets/short/xiliuming-standard.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://fanzaopangzi.booth.pm/items/9209801",
+          "original": "厚圓黑體 HouYuanHei Regular｜繁体字・日本語かな・英数字収録（7,389文字）",
+          "title": "厚圓黑體 標準版",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥3,200",
+          "edition": "standard",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://fanzaopangzi.booth.pm/items/9039593",
+          "original": "拙寫體 ZhuoXie｜繁体字・日本語対応の手書きフォント【17,478文字収録】",
+          "title": "拙寫體 Regular",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "¥6,800",
+          "shortSample": "assets/short/zhuoxie-family-regular.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://fanzaopangzi.booth.pm/items/8982399",
+          "original": "拙趣體 RC3 完整版｜QuirkHan Regular｜日本語・繁體中文対応フォント（7,389文字）",
+          "title": "拙趣體 RC3",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "¥5,000",
+          "shortSample": "assets/short/quirkhan-family-rc3.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://fanzaopangzi.booth.pm/items/8963373",
+          "original": "QuirkHan TC Lite｜拙趣體・繁體中文字型（2500漢字）",
+          "title": "拙趣體 TC Lite（2,500 字）",
+          "count": 1,
+          "kind": "繁中",
+          "price": "¥3,000",
+          "shortSample": "assets/short/quirkhan-family-lite.webp"
+        }
+      ]
+    },
+    {
+      "key": "gumroad",
+      "name": "Gumroad",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "houyuanhei",
+          "url": "https://wenhaoelep.gumroad.com/l/rzggbt",
+          "original": "厚圓黑體＋細柳明體｜18,000 漢字完整版雙款套組",
+          "title": "厚圓黑體＋細柳明體 完整版套組",
+          "count": 2,
+          "kind": "繁中套組",
+          "price": "US$49",
+          "shortSample": "assets/short/hou-xi-bundle.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://wenhaoelep.gumroad.com/l/bxrone",
+          "original": "細柳明體 完整版｜FZPZ XiLiuMing Complete",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$35",
+          "shortSample": "assets/short/xiliuming.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://wenhaoelep.gumroad.com/l/qvtqao",
+          "original": "FZPZ HouYuanHei Complete — 厚圓黑體完整版",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$35",
+          "shortSample": "assets/short/houyuanhei.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-oval-duo",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-quirkhan-oval-duo",
+          "original": "FZPZ QuirkHan Oval Duo — 拙趣體 橢球雙寬",
+          "count": 2,
+          "kind": "繁中",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-quirkhan-oval-duo.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-complete",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-quirkhan-complete",
+          "original": "FZPZ QuirkHan Complete — Traditional Chinese Handwriting Font (18,000 Han Characters)",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-quirkhan-complete.webp"
+        },
+        {
+          "slug": "fzpz-liquidtwist-oval",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist-oval",
+          "original": "FZPZ LiquidTwist Oval — Two-Layer Latin Display Font",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29",
+          "shortSample": "assets/short/fzpz-liquidtwist-oval.webp"
+        },
+        {
+          "slug": "fzpz-irontuscan-oval",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-irontuscan-oval",
+          "original": "FZPZ IronTuscan Oval — Three-Layer Latin Display Font",
+          "count": 3,
+          "kind": "純拉丁",
+          "price": "US$29",
+          "shortSample": "assets/short/fzpz-irontuscan-oval.webp"
+        },
+        {
+          "slug": "fzpz-showa-oval-latin-duo",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-showa-oval-latin-duo",
+          "original": "FZPZ Showa Oval Latin Duo — Latin Display Font",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29",
+          "shortSample": "assets/short/fzpz-showa-oval-latin-duo.webp"
+        },
+        {
+          "slug": "fzpz-upright-oval",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-upright-oval",
+          "original": "FZPZ Upright Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-upright-oval.webp"
+        },
+        {
+          "slug": "fzpz-tilt-oval",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-tilt-oval",
+          "original": "FZPZ Tilt Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-tilt-oval.webp"
+        },
+        {
+          "slug": "fzpz-liquidtwist",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-liquidtwist",
+          "original": "FZPZ LiquidTwist — Two-Layer Latin Display Font",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29",
+          "shortSample": "assets/short/fzpz-liquidtwist.webp"
+        },
+        {
+          "slug": "fzpz-widebase-oval",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-widebase-oval",
+          "original": "FZPZ Widebase Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-widebase-oval.webp"
+        },
+        {
+          "slug": "fzpz-cyberstencil-oval-042",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-cyberstencil-oval-042",
+          "original": "FZPZ CyberStencil Oval 042 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-cyberstencil-oval-042.webp"
+        },
+        {
+          "slug": "fzpz-zanblade-oval-030",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-zanblade-oval-030",
+          "original": "FZPZ ZanBlade Oval 030 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-zanblade-oval-030.webp"
+        },
+        {
+          "slug": "fzpz-boldbrush-oval-018",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-boldbrush-oval-018",
+          "original": "FZPZ BoldBrush Oval 018 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-boldbrush-oval-018.webp"
+        },
+        {
+          "slug": "fzpz-bricksilk-oval",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-bricksilk-oval",
+          "original": "FZPZ BrickSilk Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-bricksilk-oval.webp"
+        },
+        {
+          "slug": "fzpz-pinchstar-oval-063",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-pinchstar-oval-063",
+          "original": "FZPZ PinchStar Oval 063 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-pinchstar-oval-063.webp"
+        },
+        {
+          "slug": "fzpz-yokobrick-oval-009",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-yokobrick-oval-009",
+          "original": "FZPZ YokoBrick Oval 009 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-yokobrick-oval-009.webp"
+        },
+        {
+          "slug": "fzpz-hyperwide-oval-060",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-hyperwide-oval-060",
+          "original": "FZPZ HyperWide Oval 060 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-hyperwide-oval-060.webp"
+        },
+        {
+          "slug": "fzpz-oval-maison",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-oval-maison",
+          "original": "FZPZ Oval Maison — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-oval-maison.webp"
+        },
+        {
+          "slug": "fzpz-pastry-oval-015",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-pastry-oval-015",
+          "original": "FZPZ Pastry Oval 015 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-pastry-oval-015.webp"
+        },
+        {
+          "slug": "fzpz-clerical-oval-054",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-clerical-oval-054",
+          "original": "FZPZ Clerical Oval 054 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-clerical-oval-054.webp"
+        },
+        {
+          "slug": "fzpz-showa-oval-003",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-showa-oval-003",
+          "original": "FZPZ Showa Oval 003 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-showa-oval-003.webp"
+        },
+        {
+          "slug": "fzpz-hyper-twist",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-hyper-twist-font",
+          "original": "FZPZ Hyper Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-hyper-twist.webp"
+        },
+        {
+          "slug": "fzpz-melt-twist",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-melt-twist-font",
+          "original": "FZPZ Melt Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-melt-twist.webp"
+        },
+        {
+          "slug": "fzpz-mochi-twist",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-mochi-twist-font",
+          "original": "FZPZ Mochi Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-mochi-twist.webp"
+        },
+        {
+          "slug": "fzpz-cooper-twist",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-cooper-twist-font",
+          "original": "FZPZ Cooper Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-cooper-twist.webp"
+        },
+        {
+          "slug": "fzpz-puffy-twist",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-puffy-twist-font",
+          "original": "FZPZ Puffy Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-puffy-twist.webp"
+        },
+        {
+          "slug": "fzpz-seal-component-title",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-seal-component-title",
+          "original": "FZPZ Seal Component Title — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-seal-component-title.webp"
+        },
+        {
+          "slug": "fzpz-upright-polyline-hei",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-upright-polyline-hei",
+          "original": "FZPZ Upright Polyline Hei — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/fzpz-upright-polyline-hei.webp"
+        },
+        {
+          "slug": "modern-crisp-round",
+          "url": "https://wenhaoelep.gumroad.com/l/modern-crisp-round-font",
+          "original": "Modern Crisp Round — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/modern-crisp-round.webp"
+        },
+        {
+          "slug": "tech-polyline-hei",
+          "url": "https://wenhaoelep.gumroad.com/l/tech-polyline-hei-font",
+          "original": "Tech Polyline Hei — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/tech-polyline-hei.webp"
+        },
+        {
+          "slug": "pastry-ligatures",
+          "url": "https://wenhaoelep.gumroad.com/l/pastry-ligatures-font",
+          "original": "Pastry Ligatures — Traditional Chinese & Japanese Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/pastry-ligatures.webp"
+        },
+        {
+          "slug": "fzpz-wedge-gridstep",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-gridstep",
+          "original": "FZPZ Wedge Gridstep",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-wedge-gridstep.webp"
+        },
+        {
+          "slug": "fzpz-wedge-shift",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-shift",
+          "original": "FZPZ Wedge Shift",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-wedge-shift.webp"
+        },
+        {
+          "slug": "fzpz-wedge-crosswide",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-crosswide",
+          "original": "FZPZ Wedge Crosswide",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-wedge-crosswide.webp"
+        },
+        {
+          "slug": "fzpz-reading-tiltform",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-reading-tiltform",
+          "original": "FZPZ Reading Tiltform",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-reading-tiltform.webp"
+        },
+        {
+          "slug": "fzpz-reading-widebase",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-reading-widebase",
+          "original": "FZPZ Reading Widebase",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-reading-widebase.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://wenhaoelep.gumroad.com/l/tjlqr",
+          "original": "QuirkHan Family Four Styles",
+          "count": 4,
+          "kind": "繁中",
+          "price": "US$49",
+          "shortSample": "assets/short/quirkhan-family.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://wenhaoelep.gumroad.com/l/xbtukz",
+          "original": "ZhuoXie Family Four Styles",
+          "count": 4,
+          "kind": "繁中",
+          "price": "US$59",
+          "shortSample": "assets/short/zhuoxie-family.webp"
+        },
+        {
+          "slug": "maison-vogue-ligature",
+          "url": "https://wenhaoelep.gumroad.com/l/vocldf",
+          "original": "MaisonVogue Ligature Serif — Parisian High-Contrast Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/maison-vogue-ligature.webp"
+        },
+        {
+          "slug": "iron-tuscan-3layer",
+          "url": "https://wenhaoelep.gumroad.com/l/lhckjy",
+          "original": "IronTuscan 3-Layer Font Family — Vintage Chromatic Tuscan Display",
+          "count": 3,
+          "kind": "純拉丁",
+          "price": "US$29",
+          "shortSample": "assets/short/iron-tuscan-3layer.webp"
+        },
+        {
+          "slug": "vellum-vow-duo",
+          "url": "https://wenhaoelep.gumroad.com/l/vvouyx",
+          "original": "Vellum Vow Font Duo — Wedding Ligature Serif & Calligraphy Script",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29",
+          "shortSample": "assets/short/vellum-vow-duo.webp"
+        },
+        {
+          "slug": "ceo-autograph",
+          "url": "https://wenhaoelep.gumroad.com/l/ceoautograph-font",
+          "original": "CEO Autograph — High-Fashion Signature Connected Script Font (477 Glyphs)",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/ceo-autograph.webp"
+        },
+        {
+          "slug": "route66-signwriter",
+          "url": "https://wenhaoelep.gumroad.com/l/route66signwriter-font",
+          "original": "Route66 Signwriter — Vintage American Signpainter Brush Script (477 Glyphs)",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/route66-signwriter.webp"
+        },
+        {
+          "slug": "velvet-plume-script",
+          "url": "https://wenhaoelep.gumroad.com/l/velvetplumescript-font",
+          "original": "Velvet Plume Script — Modern Dip-Pen Wedding Calligraphy Font (477 Glyphs)",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/velvet-plume-script.webp"
+        },
+        {
+          "slug": "boldbrush-running",
+          "url": "https://wenhaoelep.gumroad.com/l/boldbrushrunning-font",
+          "original": "BoldBrushRunning — Bold Brush Calligraphy CJK & Japanese Commercial Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/boldbrush-running.webp"
+        },
+        {
+          "slug": "bricksilk-reverse",
+          "url": "https://wenhaoelep.gumroad.com/l/bricksilkreverse-latin",
+          "original": "BrickSilk Reverse (Pure Latin 312) — Reverse-Contrast Editorial Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/bricksilk-reverse.webp"
+        },
+        {
+          "slug": "coopersoft-retro-latin",
+          "url": "https://wenhaoelep.gumroad.com/l/coopersoftretro-latin",
+          "original": "CooperSoft Retro (Pure Latin 312) — 1970s Plump Soft-Serif Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/coopersoft-retro-latin.webp"
+        },
+        {
+          "slug": "hyperwide-display-latin",
+          "url": "https://wenhaoelep.gumroad.com/l/hyperwidedisplay-latin",
+          "original": "HyperWide Display (Pure Latin 312) — Ultra-Wide Streetwear Sans Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "shortSample": "assets/short/hyperwide-display-latin.webp"
+        },
+        {
+          "slug": "coopersoft-cjk",
+          "url": "https://wenhaoelep.gumroad.com/l/coopersoftcjk-font",
+          "original": "CooperSoft CJK — 1970s Plump Soft-Serif Bilingual Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/coopersoft-cjk.webp"
+        },
+        {
+          "slug": "hyperwide-cjk",
+          "url": "https://wenhaoelep.gumroad.com/l/hyperwidecjk-font",
+          "original": "HyperWide CJK — Ultra-Wide Architectural Gothic Bilingual Commercial Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/hyperwide-cjk.webp"
+        },
+        {
+          "slug": "wide-clerical-stele",
+          "url": "https://wenhaoelep.gumroad.com/l/wideclericalstele-font",
+          "original": "Wide Clerical Stele — Han Lishu Calligraphic CJK & Japanese Commercial Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/wide-clerical-stele.webp"
+        },
+        {
+          "slug": "retro-taiwan-showa",
+          "url": "https://wenhaoelep.gumroad.com/l/retrotaiwanshowa-font",
+          "original": "Retro Taiwan Showa — Vintage Signboard CJK & Japanese Commercial Font",
+          "count": 5,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$29",
+          "shortSample": "assets/short/retro-taiwan-showa.webp"
+        },
+        {
+          "slug": "taiwan-textbook-kai",
+          "url": "https://wenhaoelep.gumroad.com/l/taiwantextbookkai-font",
+          "original": "Taiwan Textbook Kai — Bilingual Traditional Chinese & Japanese JIS Commercial Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/taiwan-textbook-kai.webp"
+        },
+        {
+          "slug": "golden-reading-hei",
+          "url": "https://wenhaoelep.gumroad.com/l/goldenreadinghei-font",
+          "original": "Golden Reading Hei (閱讀黑體 / リーディングゴシック) | 14K Traditional Chinese & Japanese JIS Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/golden-reading-hei.webp"
+        },
+        {
+          "slug": "narrowsignhei",
+          "url": "https://wenhaoelep.gumroad.com/l/narrowsignhei-font",
+          "original": "NarrowSignHei 3-Weight Family (窄身招牌黑體 Regular/Bold/Heavy) | 14K TC & 7K JP Display Font",
+          "count": 6,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "pinch-star",
+          "url": "https://wenhaoelep.gumroad.com/l/pinchstar-font",
+          "original": "PinchStar (束腰星芒體 / ピンチスター) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/pinch-star.webp"
+        },
+        {
+          "slug": "barrel-puffy",
+          "url": "https://wenhaoelep.gumroad.com/l/barrelpuffy-font",
+          "original": "BarrelPuffy (泡芙氣球體 / パフバルーン) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/barrel-puffy.webp"
+        },
+        {
+          "slug": "blackboard-chalk",
+          "url": "https://wenhaoelep.gumroad.com/l/blackboardchalk-font",
+          "original": "BlackboardChalk (粉筆黑板飛白體 / 黒板チョーク手書き) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/blackboard-chalk.webp"
+        },
+        {
+          "slug": "comic-sticker-3d",
+          "url": "https://wenhaoelep.gumroad.com/l/comicsticker3d-font",
+          "original": "ComicSticker3D (手繪漫畫3D貼紙 / 手描き立体3Dステッカー) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/comic-sticker-3d.webp"
+        },
+        {
+          "slug": "doodle-hollow",
+          "url": "https://wenhaoelep.gumroad.com/l/doodlehollow-font",
+          "original": "DoodleHollow (手繪塗鴉空心體 / 手描き中抜きPOP) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/doodle-hollow.webp"
+        },
+        {
+          "slug": "wild-diary-note",
+          "url": "https://wenhaoelep.gumroad.com/l/wilddiarynote-font",
+          "original": "WildDiaryNote (隨性跳動日記體 / きまぐれ日記ペン) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/wild-diary-note.webp"
+        },
+        {
+          "slug": "chisel-marker-pop",
+          "url": "https://wenhaoelep.gumroad.com/l/chiselmarkerpop-font",
+          "original": "ChiselMarkerPop (斜切麥克筆POP / 角芯マーカーPOP) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/chisel-marker-pop.webp"
+        },
+        {
+          "slug": "fude-brush-pen",
+          "url": "https://wenhaoelep.gumroad.com/l/fudebrushpen-font",
+          "original": "FudeBrushPen (彎尖行楷美工筆 / 美工ふでペン楷) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/fude-brush-pen.webp"
+        },
+        {
+          "slug": "parallel-blade-pen",
+          "url": "https://wenhaoelep.gumroad.com/l/parallelbladepen-font",
+          "original": "ParallelBladePen (寬刃平行鋼筆 / パラレル万年筆) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/parallel-blade-pen.webp"
+        },
+        {
+          "slug": "stub-italic-pen",
+          "url": "https://wenhaoelep.gumroad.com/l/stubitalicpen-font",
+          "original": "StubItalicPen (斜尖書信體 / 斜めペン手紙) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/stub-italic-pen.webp"
+        },
+        {
+          "slug": "mochiround-v2",
+          "url": "https://wenhaoelep.gumroad.com/l/mochiroundv2-font",
+          "original": "MochiRoundV2 (圓潤拙趣體 / もち丸手書き) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/mochiround-v2.webp"
+        },
+        {
+          "slug": "goldenhand-v1",
+          "url": "https://wenhaoelep.gumroad.com/l/goldenhandv1-font",
+          "original": "GoldenHandV1 (手帳硬筆體 / ペン字手帳) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/goldenhand-v1.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://wenhaoelep.gumroad.com/l/cyberstencil-font",
+          "original": "CyberStencil (斷機體 / 断機ステンシル) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "meltdrip",
+          "url": "https://wenhaoelep.gumroad.com/l/meltdrip-font",
+          "original": "MeltDrip (融墨體 / 溶墨ドリップ) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/meltdrip.webp"
+        },
+        {
+          "slug": "eaveretro",
+          "url": "https://wenhaoelep.gumroad.com/l/eaveretro-font",
+          "original": "EaveRetro (飛簷體 / 飛檐レトロ) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/eaveretro.webp"
+        },
+        {
+          "slug": "popextrude3d",
+          "url": "https://wenhaoelep.gumroad.com/l/popextrude3d-font",
+          "original": "PopExtrude3D (立影體3D / 立体影3Dゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/popextrude3d.webp"
+        },
+        {
+          "slug": "dualoutline",
+          "url": "https://wenhaoelep.gumroad.com/l/dualoutline-font",
+          "original": "DualOutline (雙線潮體 / 二重枠ゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/dualoutline.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://wenhaoelep.gumroad.com/l/dewdidone-font",
+          "original": "DewDidone (淚珠明體 / 珠滴明朝) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "cursewood",
+          "url": "https://wenhaoelep.gumroad.com/l/cursewood-font",
+          "original": "CurseWood (刻怨體 / 刻怨木版) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/cursewood.webp"
+        },
+        {
+          "slug": "bountyslab",
+          "url": "https://wenhaoelep.gumroad.com/l/bountyslab-font",
+          "original": "BountySlab (通緝體 / 賞金稼ぎスラブ) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/bountyslab.webp"
+        },
+        {
+          "slug": "togeedge",
+          "url": "https://wenhaoelep.gumroad.com/l/togeedge-font",
+          "original": "TogeEdge (棘影體 / 棘影ゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/togeedge.webp"
+        },
+        {
+          "slug": "inkwedge",
+          "url": "https://wenhaoelep.gumroad.com/l/inkwedge-font",
+          "original": "InkWedge (黑楔體 / 墨罠ゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://wenhaoelep.gumroad.com/l/arcadebit28-font",
+          "original": "ArcadeBit28 (機台點陣28 / アーケード28) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://wenhaoelep.gumroad.com/l/zanblade-font",
+          "original": "ZanBlade (疾刃體 / 斬鉄スピード) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/zanblade.webp"
+        },
+        {
+          "slug": "yokobrick",
+          "url": "https://wenhaoelep.gumroad.com/l/yokobrick-font",
+          "original": "YokoBrick (重磚體 / 重煉瓦ゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29",
+          "shortSample": "assets/short/yokobrick.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://wenhaoelep.gumroad.com/l/xiliuming-regular",
+          "original": "XiLiuMing Regular (細柳明體) | Traditional Chinese, Full Kana & Latin Font (7,389 Glyphs)",
+          "title": "細柳明體 標準版",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$24",
+          "edition": "standard",
+          "shortSample": "assets/short/xiliuming-standard.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://wenhaoelep.gumroad.com/l/houyuanhei-regular",
+          "original": "HouYuanHei Regular (厚圓黑體) | Traditional Chinese, Full Kana & Latin Font (7,389 Glyphs)",
+          "title": "厚圓黑體 標準版",
+          "count": 1,
+          "kind": "繁中",
+          "price": "NT$794.39",
+          "edition": "standard",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://wenhaoelep.gumroad.com/l/zhuoxie-regular",
+          "original": "ZhuoXie Regular | Chinese & Japanese Handwritten Font (17,478 Characters)",
+          "title": "拙寫體 Regular",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "US$49.99",
+          "shortSample": "assets/short/zhuoxie-family-regular.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://wenhaoelep.gumroad.com/l/quirkhan-rc3",
+          "original": "QuirkHan RC3 | 拙趣體 Regular | Chinese & Japanese Handwritten Font (7,389 Characters)",
+          "title": "拙趣體 RC3",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "NT$1,323.65",
+          "shortSample": "assets/short/quirkhan-family-rc3.webp"
+        }
+      ]
+    },
+    {
+      "key": "payhip",
+      "name": "Payhip",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "houyuanhei",
+          "url": "https://payhip.com/b/zdq2k",
+          "original": "厚圓黑體＋細柳明體｜18,000 漢字完整版雙款套組",
+          "title": "厚圓黑體＋細柳明體 完整版套組",
+          "count": 2,
+          "kind": "繁中套組",
+          "price": "US$49.00",
+          "shortSample": "assets/short/hou-xi-bundle.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://payhip.com/b/Hy24G",
+          "original": "細柳明體 完整版｜FZPZ XiLiuMing Complete",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$35.00",
+          "shortSample": "assets/short/xiliuming.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://payhip.com/b/vVTAR",
+          "original": "厚圓黑體 完整版｜FZPZ HouYuanHei Complete",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$35.00",
+          "shortSample": "assets/short/houyuanhei.webp"
+        },
+        {
+          "slug": "fzpz-pinch-star-063-zhuyin",
+          "url": "https://payhip.com/b/B8wDz",
+          "original": "FZPZ Pinch Star Oval 063 Zhuyin — 063 束腰星芒橢球注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-pinch-star-063-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-hyperwide-zhuyin",
+          "url": "https://payhip.com/b/HFeo0",
+          "original": "FZPZ HyperWide Zhuyin — 超寬幅橫展注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-hyperwide-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-xiliu-ming-zhuyin",
+          "url": "https://payhip.com/b/R9Sws",
+          "original": "FZPZ XiLiu Ming Zhuyin — 細柳明注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-xiliu-ming-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-ink-wedge-zhuyin",
+          "url": "https://payhip.com/b/CfoIc",
+          "original": "FZPZ Ink Wedge Zhuyin — 黑楔注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-ink-wedge-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-barrel-puffy-zhuyin",
+          "url": "https://payhip.com/b/RM8XT",
+          "original": "FZPZ Barrel Puffy Zhuyin — 泡芙氣球注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-barrel-puffy-zhuyin.webp"
+        },
+        {
+          "slug": "fzpz-curve-tc",
+          "url": "https://payhip.com/b/he7HA",
+          "original": "FZPZ Curve TC — 曲線體",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-curve-tc.webp"
+        },
+        {
+          "slug": "fzpz-zhuoxie-bopomofo",
+          "url": "https://payhip.com/b/tRmo1",
+          "original": "FZPZ ZhuoXie Bopomofo — 拙寫注音版",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-zhuoxie-bopomofo.webp"
+        },
+        {
+          "slug": "fzpz-brush-sign-tc",
+          "url": "https://payhip.com/b/tV20S",
+          "original": "FZPZ Brush Sign TC — 粗筆招牌體",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-brush-sign-tc.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-puffy",
+          "url": "https://payhip.com/b/0QzdF",
+          "original": "FZPZ QuirkHan Puffy — 拙趣體 泡芙粗筆 07a",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-quirkhan-puffy.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-puffy-tilt",
+          "url": "https://payhip.com/b/7aIu1",
+          "original": "FZPZ QuirkHan Puffy Tilt — 拙趣體 泡芙斜角 C",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-quirkhan-puffy-tilt.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-oval-duo",
+          "url": "https://payhip.com/b/Lzp1S",
+          "original": "FZPZ QuirkHan Oval Duo — 拙趣體 橢球雙寬",
+          "count": 2,
+          "kind": "繁中",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-quirkhan-oval-duo.webp"
+        },
+        {
+          "slug": "fzpz-quirkhan-complete",
+          "url": "https://payhip.com/b/M3mJu",
+          "original": "FZPZ QuirkHan Complete — Traditional Chinese Handwriting Font (18,000 Han Characters)",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-quirkhan-complete.webp"
+        },
+        {
+          "slug": "fzpz-liquidtwist-oval",
+          "url": "https://payhip.com/b/9Ynhr",
+          "original": "FZPZ LiquidTwist Oval — Latin Display Font",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29.00",
+          "shortSample": "assets/short/fzpz-liquidtwist-oval.webp"
+        },
+        {
+          "slug": "fzpz-irontuscan-oval",
+          "url": "https://payhip.com/b/AMYwh",
+          "original": "FZPZ IronTuscan Oval — Latin Display Font",
+          "count": 3,
+          "kind": "純拉丁",
+          "price": "US$29.00",
+          "shortSample": "assets/short/fzpz-irontuscan-oval.webp"
+        },
+        {
+          "slug": "fzpz-showa-oval-latin-duo",
+          "url": "https://payhip.com/b/mobkA",
+          "original": "FZPZ Showa Oval Latin Duo — Latin Display Font",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29.00",
+          "shortSample": "assets/short/fzpz-showa-oval-latin-duo.webp"
+        },
+        {
+          "slug": "fzpz-upright-oval",
+          "url": "https://payhip.com/b/wgrWm",
+          "original": "FZPZ Upright Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-upright-oval.webp"
+        },
+        {
+          "slug": "fzpz-tilt-oval",
+          "url": "https://payhip.com/b/Nmw4E",
+          "original": "FZPZ Tilt Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-tilt-oval.webp"
+        },
+        {
+          "slug": "fzpz-liquidtwist",
+          "url": "https://payhip.com/b/S0Jsw",
+          "original": "FZPZ LiquidTwist — Latin Display Font",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29.00",
+          "shortSample": "assets/short/fzpz-liquidtwist.webp"
+        },
+        {
+          "slug": "fzpz-widebase-oval",
+          "url": "https://payhip.com/b/yY7u9",
+          "original": "FZPZ Widebase Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-widebase-oval.webp"
+        },
+        {
+          "slug": "fzpz-cyberstencil-oval-042",
+          "url": "https://payhip.com/b/mJ2Fh",
+          "original": "FZPZ CyberStencil Oval 042 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-cyberstencil-oval-042.webp"
+        },
+        {
+          "slug": "fzpz-zanblade-oval-030",
+          "url": "https://payhip.com/b/WD9K7",
+          "original": "FZPZ ZanBlade Oval 030 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-zanblade-oval-030.webp"
+        },
+        {
+          "slug": "fzpz-boldbrush-oval-018",
+          "url": "https://payhip.com/b/ZCO5n",
+          "original": "FZPZ BoldBrush Oval 018 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-boldbrush-oval-018.webp"
+        },
+        {
+          "slug": "fzpz-bricksilk-oval",
+          "url": "https://payhip.com/b/WQzaS",
+          "original": "FZPZ BrickSilk Oval — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-bricksilk-oval.webp"
+        },
+        {
+          "slug": "fzpz-pinchstar-oval-063",
+          "url": "https://payhip.com/b/cxDTs",
+          "original": "FZPZ PinchStar Oval 063 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-pinchstar-oval-063.webp"
+        },
+        {
+          "slug": "fzpz-yokobrick-oval-009",
+          "url": "https://payhip.com/b/uFeUZ",
+          "original": "FZPZ YokoBrick Oval 009 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-yokobrick-oval-009.webp"
+        },
+        {
+          "slug": "fzpz-hyperwide-oval-060",
+          "url": "https://payhip.com/b/7MJqB",
+          "original": "FZPZ HyperWide Oval 060 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-hyperwide-oval-060.webp"
+        },
+        {
+          "slug": "fzpz-oval-maison",
+          "url": "https://payhip.com/b/vezQx",
+          "original": "FZPZ Oval Maison — Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-oval-maison.webp"
+        },
+        {
+          "slug": "fzpz-pastry-oval-015",
+          "url": "https://payhip.com/b/RcT7p",
+          "original": "FZPZ Pastry Oval 015 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-pastry-oval-015.webp"
+        },
+        {
+          "slug": "fzpz-clerical-oval-054",
+          "url": "https://payhip.com/b/ZGlIP",
+          "original": "FZPZ Clerical Oval 054 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-clerical-oval-054.webp"
+        },
+        {
+          "slug": "fzpz-showa-oval-003",
+          "url": "https://payhip.com/b/cD6nO",
+          "original": "FZPZ Showa Oval 003 — Traditional Chinese, Japanese & Latin Display Font",
+          "count": 6,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-showa-oval-003.webp"
+        },
+        {
+          "slug": "fzpz-seal-component-title",
+          "url": "https://payhip.com/b/F1brS",
+          "original": "FZPZ Seal Component Title — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-seal-component-title.webp"
+        },
+        {
+          "slug": "fzpz-upright-polyline-hei",
+          "url": "https://payhip.com/b/e3ptQ",
+          "original": "FZPZ Upright Polyline Hei — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/fzpz-upright-polyline-hei.webp"
+        },
+        {
+          "slug": "modern-crisp-round",
+          "url": "https://payhip.com/b/AjrxO",
+          "original": "Modern Crisp Round — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/modern-crisp-round.webp"
+        },
+        {
+          "slug": "tech-polyline-hei",
+          "url": "https://payhip.com/b/SUoVr",
+          "original": "Tech Polyline Hei — Traditional Chinese + Japanese Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/tech-polyline-hei.webp"
+        },
+        {
+          "slug": "fzpz-hyper-twist",
+          "url": "https://payhip.com/b/Y48Fg",
+          "original": "FZPZ Hyper Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-hyper-twist.webp"
+        },
+        {
+          "slug": "fzpz-melt-twist",
+          "url": "https://payhip.com/b/XmGde",
+          "original": "FZPZ Melt Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-melt-twist.webp"
+        },
+        {
+          "slug": "fzpz-mochi-twist",
+          "url": "https://payhip.com/b/DGSlq",
+          "original": "FZPZ Mochi Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-mochi-twist.webp"
+        },
+        {
+          "slug": "fzpz-cooper-twist",
+          "url": "https://payhip.com/b/lf23S",
+          "original": "FZPZ Cooper Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-cooper-twist.webp"
+        },
+        {
+          "slug": "fzpz-puffy-twist",
+          "url": "https://payhip.com/b/xkYJA",
+          "original": "FZPZ Puffy Twist — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-puffy-twist.webp"
+        },
+        {
+          "slug": "pastry-ligatures",
+          "url": "https://payhip.com/b/4RmYJ",
+          "original": "Pastry Ligatures — Traditional Chinese + Japanese Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/pastry-ligatures.webp"
+        },
+        {
+          "slug": "fzpz-reading-widebase",
+          "url": "https://payhip.com/b/RyfWb",
+          "original": "FZPZ Reading Widebase",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-reading-widebase.webp"
+        },
+        {
+          "slug": "fzpz-wedge-shift",
+          "url": "https://payhip.com/b/fIOBx",
+          "original": "FZPZ Wedge Shift",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-wedge-shift.webp"
+        },
+        {
+          "slug": "fzpz-reading-tiltform",
+          "url": "https://payhip.com/b/wTWib",
+          "original": "FZPZ Reading Tiltform",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-reading-tiltform.webp"
+        },
+        {
+          "slug": "fzpz-wedge-crosswide",
+          "url": "https://payhip.com/b/mta0i",
+          "original": "FZPZ Wedge Crosswide",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-wedge-crosswide.webp"
+        },
+        {
+          "slug": "fzpz-wedge-gridstep",
+          "url": "https://payhip.com/b/0qvUQ",
+          "original": "FZPZ Wedge Gridstep",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/fzpz-wedge-gridstep.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://payhip.com/b/CbdMP",
+          "original": "HouYuanHei Regular (厚圓黑體) | Traditional Chinese, Full Kana & Latin Font (7,389 Glyphs)",
+          "title": "厚圓黑體 標準版",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$24.00",
+          "edition": "standard",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://payhip.com/b/tuehG",
+          "original": "XiLiuMing Regular (細柳明體) | Traditional Chinese, Full Kana & Latin Font (7,389 Glyphs)",
+          "title": "細柳明體 標準版",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$24.00",
+          "edition": "standard",
+          "shortSample": "assets/short/xiliuming-standard.webp"
+        },
+        {
+          "slug": "yokobrick",
+          "url": "https://payhip.com/b/LNi5g",
+          "original": "YokoBrick (重磚體 / 重煉瓦ゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/yokobrick.webp"
+        },
+        {
+          "slug": "cursewood",
+          "url": "https://payhip.com/b/GfHv5",
+          "original": "CurseWood (刻怨體 / 刻怨木版) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/cursewood.webp"
+        },
+        {
+          "slug": "dualoutline",
+          "url": "https://payhip.com/b/FTUCL",
+          "original": "DualOutline (雙線潮體 / 二重枠ゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/dualoutline.webp"
+        },
+        {
+          "slug": "popextrude3d",
+          "url": "https://payhip.com/b/9yv54",
+          "original": "PopExtrude3D (立影體3D / 立体影3Dゴシック) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/popextrude3d.webp"
+        },
+        {
+          "slug": "eaveretro",
+          "url": "https://payhip.com/b/H8nW2",
+          "original": "EaveRetro (飛簷體 / 飛檐レトロ) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/eaveretro.webp"
+        },
+        {
+          "slug": "meltdrip",
+          "url": "https://payhip.com/b/7rx2f",
+          "original": "MeltDrip (融墨體 / 溶墨ドリップ) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/meltdrip.webp"
+        },
+        {
+          "slug": "goldenhand-v1",
+          "url": "https://payhip.com/b/SI9Av",
+          "original": "GoldenHandV1 (手帳硬筆體 / ペン字手帳) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/goldenhand-v1.webp"
+        },
+        {
+          "slug": "mochiround-v2",
+          "url": "https://payhip.com/b/8L9fF",
+          "original": "MochiRoundV2 (圓潤拙趣體 / もち丸手書き) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/mochiround-v2.webp"
+        },
+        {
+          "slug": "fude-brush-pen",
+          "url": "https://payhip.com/b/HZg4E",
+          "original": "FudeBrushPen (彎尖行楷美工筆 / 美工ふでペン楷) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/fude-brush-pen.webp"
+        },
+        {
+          "slug": "wild-diary-note",
+          "url": "https://payhip.com/b/6fAnh",
+          "original": "WildDiaryNote (隨性跳動日記體 / きまぐれ日記ペン) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/wild-diary-note.webp"
+        },
+        {
+          "slug": "doodle-hollow",
+          "url": "https://payhip.com/b/OfRLb",
+          "original": "DoodleHollow (手繪塗鴉空心體 / 手描き中抜きPOP) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/doodle-hollow.webp"
+        },
+        {
+          "slug": "blackboard-chalk",
+          "url": "https://payhip.com/b/sSQbM",
+          "original": "BlackboardChalk (粉筆黑板飛白體 / 黒板チョーク手書き) | 14K Traditional Chinese & Japanese JIS Handwriting Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/blackboard-chalk.webp"
+        },
+        {
+          "slug": "pinch-star",
+          "url": "https://payhip.com/b/LAuHv",
+          "original": "PinchStar (束腰星芒體 / ピンチスター) | 14K Traditional Chinese & Japanese JIS Display Font",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$29.00",
+          "shortSample": "assets/short/pinch-star.webp"
+        },
+        {
+          "slug": "hyperwide-display-latin",
+          "url": "https://payhip.com/b/gJycT",
+          "original": "HyperWide Display (Pure Latin 312) — Ultra-Wide Streetwear Sans Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/hyperwide-display-latin.webp"
+        },
+        {
+          "slug": "coopersoft-retro-latin",
+          "url": "https://payhip.com/b/EAx27",
+          "original": "CooperSoft Retro (Pure Latin 312) — 1970s Plump Soft-Serif Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/coopersoft-retro-latin.webp"
+        },
+        {
+          "slug": "bricksilk-reverse",
+          "url": "https://payhip.com/b/NBHJc",
+          "original": "BrickSilk Reverse (Pure Latin 312) — Reverse-Contrast Editorial Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/bricksilk-reverse.webp"
+        },
+        {
+          "slug": "velvet-plume-script",
+          "url": "https://payhip.com/b/bTQXr",
+          "original": "Velvet Plume Script — Modern Dip-Pen Wedding Calligraphy Font (477 Glyphs)",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/velvet-plume-script.webp"
+        },
+        {
+          "slug": "route66-signwriter",
+          "url": "https://payhip.com/b/Lr5P8",
+          "original": "Route66 Signwriter — Vintage American Signpainter Brush Script (477 Glyphs)",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/route66-signwriter.webp"
+        },
+        {
+          "slug": "ceo-autograph",
+          "url": "https://payhip.com/b/h0wmA",
+          "original": "CEO Autograph — High-Fashion Signature Connected Script Font (477 Glyphs)",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/ceo-autograph.webp"
+        },
+        {
+          "slug": "iron-tuscan-3layer",
+          "url": "https://payhip.com/b/Zpeq2",
+          "original": "IronTuscan 3-Layer Font Family — Vintage Chromatic Tuscan Display",
+          "count": 3,
+          "kind": "純拉丁",
+          "price": "US$29.00",
+          "shortSample": "assets/short/iron-tuscan-3layer.webp"
+        },
+        {
+          "slug": "maison-vogue-ligature",
+          "url": "https://payhip.com/b/jZEdo",
+          "original": "MaisonVogue Ligature Serif — Parisian High-Contrast Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "shortSample": "assets/short/maison-vogue-ligature.webp"
+        },
+        {
+          "slug": "inkwedge",
+          "url": "https://payhip.com/b/PuGOo",
+          "original": "InkWedge — Wedge Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "chisel-marker-pop",
+          "url": "https://payhip.com/b/IKNRD",
+          "original": "ChiselMarkerPop — Chisel Marker Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/chisel-marker-pop.webp"
+        },
+        {
+          "slug": "parallel-blade-pen",
+          "url": "https://payhip.com/b/FCvYl",
+          "original": "ParallelBladePen — Broad-Nib Lettering Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/parallel-blade-pen.webp"
+        },
+        {
+          "slug": "coopersoft-cjk",
+          "url": "https://payhip.com/b/6gZmM",
+          "original": "CooperSoftCJK — Soft Retro Display Serif (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/coopersoft-cjk.webp"
+        },
+        {
+          "slug": "hyperwide-cjk",
+          "url": "https://payhip.com/b/Jco98",
+          "original": "HyperWideCJK — Ultra-Wide Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/hyperwide-cjk.webp"
+        },
+        {
+          "slug": "taiwan-textbook-kai",
+          "url": "https://payhip.com/b/RxbQ0",
+          "original": "TaiwanTextbookKai — Textbook Kai Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/taiwan-textbook-kai.webp"
+        },
+        {
+          "slug": "golden-reading-hei",
+          "url": "https://payhip.com/b/cOCWU",
+          "original": "GoldenReadingHei — Reading Sans (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/golden-reading-hei.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://payhip.com/b/QjUBK",
+          "original": "DewDidone — High-Contrast Display Serif (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "stub-italic-pen",
+          "url": "https://payhip.com/b/RKOc5",
+          "original": "StubItalicPen — Angled Handwriting Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/stub-italic-pen.webp"
+        },
+        {
+          "slug": "comic-sticker-3d",
+          "url": "https://payhip.com/b/RgHy5",
+          "original": "ComicSticker3D — Hand-Drawn Comic Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/comic-sticker-3d.webp"
+        },
+        {
+          "slug": "togeedge",
+          "url": "https://payhip.com/b/9YBC7",
+          "original": "TogeEdge — Thorned Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/togeedge.webp"
+        },
+        {
+          "slug": "boldbrush-running",
+          "url": "https://payhip.com/b/5vbg9",
+          "original": "BoldBrushRunning — Heavy Brush Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/boldbrush-running.webp"
+        },
+        {
+          "slug": "bountyslab",
+          "url": "https://payhip.com/b/gQAZ5",
+          "original": "BountySlab — Western Slab Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/bountyslab.webp"
+        },
+        {
+          "slug": "barrel-puffy",
+          "url": "https://payhip.com/b/TuySC",
+          "original": "BarrelPuffy — Rounded Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/barrel-puffy.webp"
+        },
+        {
+          "slug": "wide-clerical-stele",
+          "url": "https://payhip.com/b/8TsHd",
+          "original": "WideClericalStele — Stonecut Clerical Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/wide-clerical-stele.webp"
+        },
+        {
+          "slug": "narrowsignhei",
+          "url": "https://payhip.com/b/zk6gS",
+          "original": "NarrowSignHei — Condensed Font Family, 3 Weights (TC + JP)",
+          "count": 6,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "retro-taiwan-showa",
+          "url": "https://payhip.com/b/SPHjN",
+          "original": "RetroTaiwanShowa — Vintage Street Sign Font (TC + JP + Latin)",
+          "count": 5,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39.00",
+          "shortSample": "assets/short/retro-taiwan-showa.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://payhip.com/b/9b7SE",
+          "original": "ZanBlade — Racing Italic Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/zanblade.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://payhip.com/b/xTM35",
+          "original": "CyberStencil — Sci-Fi Stencil Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://payhip.com/b/kr901",
+          "original": "ArcadeBit28 — Pixel Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39.00",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "vellum-vow-duo",
+          "url": "https://payhip.com/b/oGu75",
+          "original": "Vellum Vow Font Duo｜婚禮雙字組",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29.00",
+          "shortSample": "assets/short/vellum-vow-duo.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://payhip.com/b/b3htM",
+          "original": "QuirkHan Family — Four Styles｜拙趣體完整四款家族",
+          "count": 4,
+          "kind": "繁中",
+          "price": "US$49.00",
+          "shortSample": "assets/short/quirkhan-family.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://payhip.com/b/Swav3",
+          "original": "ZhuoXie Family — Four Styles｜拙寫體完整四款家族",
+          "count": 4,
+          "kind": "繁中",
+          "price": "US$59.00",
+          "shortSample": "assets/short/zhuoxie-family.webp"
+        }
+      ]
+    },
+    {
+      "key": "myfonts",
+      "name": "MyFonts",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "narrowsignhei",
+          "url": "https://www.myfonts.com/collections/narrowsignhei-font-fanzao-pangzi",
+          "original": "NarrowSignHei",
+          "kind": "字型",
+          "price": "US$29.99",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "dualoutline",
+          "url": "https://www.myfonts.com/collections/dualoutline-font-fanzao-pangzi",
+          "original": "DualOutline",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/dualoutline.webp"
+        },
+        {
+          "slug": "fzpz-irontuscan-oval",
+          "url": "https://www.myfonts.com/collections/fzpz-irontuscan-oval-font-fanzao-pangzi",
+          "original": "FZPZ IronTuscan Oval",
+          "kind": "純拉丁字型",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-irontuscan-oval.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://www.myfonts.com/collections/zhuoxie-font-fanzao-pangzi",
+          "original": "ZhuoXie",
+          "title": "拙寫體 Regular",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "US$49.99",
+          "shortSample": "assets/short/zhuoxie-family-regular.webp"
+        },
+        {
+          "slug": "taiwan-textbook-kai",
+          "url": "https://www.myfonts.com/collections/taiwan-textbook-kai-font-fanzao-pangzi",
+          "original": "Taiwan Textbook Kai",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/taiwan-textbook-kai.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://www.myfonts.com/collections/arcadebit28-font-fanzao-pangzi",
+          "original": "ArcadeBit28",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://www.myfonts.com/collections/xiliuming-font-fanzao-pangzi",
+          "original": "XiLiuMing",
+          "title": "細柳明體 標準版",
+          "kind": "字型",
+          "price": "US$34.99",
+          "edition": "standard",
+          "shortSample": "assets/short/xiliuming-standard.webp"
+        },
+        {
+          "slug": "iron-tuscan-3layer",
+          "url": "https://www.myfonts.com/collections/irontuscan-font-fanzao-pangzi",
+          "original": "IronTuscan",
+          "kind": "純拉丁字型",
+          "price": "US$19",
+          "shortSample": "assets/short/iron-tuscan-3layer.webp"
+        },
+        {
+          "slug": "golden-reading-hei",
+          "url": "https://www.myfonts.com/collections/golden-reading-hei-font-fanzao-pangzi",
+          "original": "Golden Reading Hei",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/golden-reading-hei.webp"
+        },
+        {
+          "slug": "maison-vogue-ligature",
+          "url": "https://www.myfonts.com/collections/fzpz-ligarelle-font-fanzao-pangzi",
+          "original": "FZPZ Ligarelle",
+          "kind": "純拉丁字型",
+          "price": "US$19",
+          "shortSample": "assets/short/maison-vogue-ligature.webp"
+        },
+        {
+          "slug": "fzpz-tilt-oval",
+          "url": "https://www.myfonts.com/collections/fzpz-kilterune-font-fanzao-pangzi",
+          "original": "FZPZ Kilterune",
+          "kind": "純拉丁字型",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-tilt-oval.webp"
+        },
+        {
+          "slug": "wide-clerical-stele",
+          "url": "https://www.myfonts.com/collections/wide-clerical-stele-font-fanzao-pangzi",
+          "original": "Wide Clerical Stele",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/wide-clerical-stele.webp"
+        },
+        {
+          "slug": "fzpz-widebase-oval",
+          "url": "https://www.myfonts.com/collections/fzpz-widebase-oval-font-fanzao-pangzi",
+          "original": "FZPZ Widebase Oval",
+          "kind": "純拉丁字型",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-widebase-oval.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://www.myfonts.com/collections/dewdidone-font-fanzao-pangzi",
+          "original": "DewDidone",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://www.myfonts.com/collections/zanblade-font-fanzao-pangzi",
+          "original": "ZanBlade",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/zanblade.webp"
+        },
+        {
+          "slug": "fzpz-zanblade-oval-030",
+          "url": "https://www.myfonts.com/collections/fzpz-zanblade-oval-030-font-fanzao-pangzi",
+          "original": "FZPZ ZanBlade Oval 030",
+          "kind": "字型",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-zanblade-oval-030.webp"
+        },
+        {
+          "slug": "eaveretro",
+          "url": "https://www.myfonts.com/collections/eaveretro-font-fanzao-pangzi",
+          "original": "EaveRetro",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/eaveretro.webp"
+        },
+        {
+          "slug": "popextrude3d",
+          "url": "https://www.myfonts.com/collections/popextrude3d-font-fanzao-pangzi",
+          "original": "PopExtrude3D",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/popextrude3d.webp"
+        },
+        {
+          "slug": "inkwedge",
+          "url": "https://www.myfonts.com/collections/inkwedge-font-fanzao-pangzi",
+          "original": "InkWedge",
+          "kind": "字型",
+          "price": "US$34.99",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://www.myfonts.com/collections/quirkhan-rc2-font-fanzao-pangzi",
+          "original": "QuirkHan RC3",
+          "title": "拙趣體 RC3",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "US$34.99",
+          "shortSample": "assets/short/quirkhan-family-rc3.webp"
+        },
+        {
+          "slug": "fzpz-bricksilk-oval",
+          "url": "https://www.myfonts.com/collections/fzpz-bricksilk-oval-font-fanzao-pangzi",
+          "original": "FZPZ BrickSilk Oval",
+          "kind": "純拉丁字型",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-bricksilk-oval.webp"
+        },
+        {
+          "slug": "fzpz-showa-oval-003",
+          "url": "https://www.myfonts.com/collections/fzpz-showa-oval-003-font-fanzao-pangzi",
+          "original": "FZPZ Showa Oval 003",
+          "kind": "字型",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-showa-oval-003.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://www.myfonts.com/collections/houyuanhei-font-fanzao-pangzi",
+          "original": "HouYuanHei",
+          "title": "厚圓黑體 標準版",
+          "kind": "字型",
+          "price": "US$34.99",
+          "edition": "standard",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "fzpz-pastry-oval-015",
+          "url": "https://www.myfonts.com/collections/fzpz-pastry-oval-015-font-fanzao-pangzi",
+          "original": "FZPZ Pastry Oval 015",
+          "kind": "字型",
+          "price": "US$19",
+          "shortSample": "assets/short/fzpz-pastry-oval-015.webp"
+        }
+      ]
+    },
+    {
+      "key": "ywft",
+      "name": "YouWorkForThem",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "houyuanhei",
+          "url": "https://www.youworkforthem.com/font/T37225/houyuanhei",
+          "original": "HouYuanHei",
+          "title": "厚圓黑體 標準版",
+          "kind": "字型",
+          "price": "US$29.00",
+          "edition": "standard",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37225_2x/c/T37225_00.jpg?20261203092414",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "coopersoft-cjk",
+          "url": "https://www.youworkforthem.com/font/T37214/coopersoft-cjk",
+          "original": "CooperSoft CJK",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37214_2x/c/T37214_00.jpg?20261203034629",
+          "shortSample": "assets/short/coopersoft-cjk.webp"
+        },
+        {
+          "slug": "narrowsignhei",
+          "url": "https://www.youworkforthem.com/font/T37217/narrowsignhei",
+          "original": "NarrowSignHei",
+          "kind": "字型",
+          "price": "US$59.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37217_2x/c/T37217_00.jpg?20261203050237",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "meltdrip",
+          "url": "https://www.youworkforthem.com/font/T37218/meltdrip",
+          "original": "MeltDrip",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37218_2x/c/T37218_00.jpg?20261203050820",
+          "shortSample": "assets/short/meltdrip.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://www.youworkforthem.com/font/T37219/cyberstencil",
+          "original": "CyberStencil",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37219_2x/c/T37219_00.jpg?20261203051212",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "blackboard-chalk",
+          "url": "https://www.youworkforthem.com/font/T37326/black-board-chalk",
+          "original": "/font/T37326/black-board-chalk",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37326_2x/c/T37326_00.jpg?20261209025641",
+          "shortSample": "assets/short/blackboard-chalk.webp"
+        },
+        {
+          "slug": "comic-sticker-3d",
+          "url": "https://www.youworkforthem.com/font/T37325/comic-sticker-3d",
+          "original": "/font/T37325/comic-sticker-3d",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37325_2x/c/T37325_00.jpg?20261209025124",
+          "shortSample": "assets/short/comic-sticker-3d.webp"
+        },
+        {
+          "slug": "pinch-star",
+          "url": "https://www.youworkforthem.com/font/T37338/pinch-star",
+          "original": "/font/T37338/pinch-star",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37338_2x/c/T37338_00.jpg?20261209221943",
+          "shortSample": "assets/short/pinch-star.webp"
+        },
+        {
+          "slug": "barrel-puffy",
+          "url": "https://www.youworkforthem.com/font/T37327/barrel-puffy",
+          "original": "/font/T37327/barrel-puffy",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37327_2x/c/T37327_00.jpg?20261209184540",
+          "shortSample": "assets/short/barrel-puffy.webp"
+        },
+        {
+          "slug": "doodle-hollow",
+          "url": "https://www.youworkforthem.com/font/T37323/doodle-hollow",
+          "original": "/font/T37323/doodle-hollow",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37323_2x/c/T37323_00.jpg?20261209022656",
+          "shortSample": "assets/short/doodle-hollow.webp"
+        },
+        {
+          "slug": "wild-diary-note",
+          "url": "https://www.youworkforthem.com/font/T37265/wild-diary-note",
+          "original": "/font/T37265/wild-diary-note",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37265_2x/c/T37265_00.jpg?20261206034508",
+          "shortSample": "assets/short/wild-diary-note.webp"
+        },
+        {
+          "slug": "chisel-marker-pop",
+          "url": "https://www.youworkforthem.com/font/T37264/chisel-marker-pop",
+          "original": "/font/T37264/chisel-marker-pop",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37264_2x/c/T37264_00.jpg?20261206033654",
+          "shortSample": "assets/short/chisel-marker-pop.webp"
+        },
+        {
+          "slug": "fude-brush-pen",
+          "url": "https://www.youworkforthem.com/font/T37263/fude-brush-pen",
+          "original": "/font/T37263/fude-brush-pen",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37263_2x/c/T37263_00.jpg?20261206033235",
+          "shortSample": "assets/short/fude-brush-pen.webp"
+        },
+        {
+          "slug": "parallel-blade-pen",
+          "url": "https://www.youworkforthem.com/font/T37262/parallel-blade-pen",
+          "original": "/font/T37262/parallel-blade-pen",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37262_2x/c/T37262_00.jpg?20261206032838",
+          "shortSample": "assets/short/parallel-blade-pen.webp"
+        },
+        {
+          "slug": "stub-italic-pen",
+          "url": "https://www.youworkforthem.com/font/T37261/stub-italic-pen",
+          "original": "/font/T37261/stub-italic-pen",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37261_2x/c/T37261_00.jpg?20261206032542",
+          "shortSample": "assets/short/stub-italic-pen.webp"
+        },
+        {
+          "slug": "mochiround-v2",
+          "url": "https://www.youworkforthem.com/font/T37260/mochi-round-v2",
+          "original": "/font/T37260/mochi-round-v2",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37260_2x/c/T37260_00.jpg?20261206032056",
+          "shortSample": "assets/short/mochiround-v2.webp"
+        },
+        {
+          "slug": "boldbrush-running",
+          "url": "https://www.youworkforthem.com/font/T37228/bold-brush-running",
+          "original": "/font/T37228/bold-brush-running",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37228_2x/c/T37228_00.jpg?20261203093439",
+          "shortSample": "assets/short/boldbrush-running.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://www.youworkforthem.com/font/T37226/xiliu-ming",
+          "original": "/font/T37226/xiliu-ming",
+          "title": "細柳明體 標準版",
+          "kind": "字型",
+          "price": "US$29.00",
+          "edition": "standard",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37226_2x/c/T37226_00.jpg?20261203092715",
+          "shortSample": "assets/short/xiliuming-standard.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://www.youworkforthem.com/font/T37225/hou-yuan-hei",
+          "original": "/font/T37225/hou-yuan-hei",
+          "title": "厚圓黑體 標準版",
+          "kind": "字型",
+          "price": "US$29.00",
+          "edition": "standard",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37225_2x/c/T37225_00.jpg?20261203092414",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "goldenhand-v1",
+          "url": "https://www.youworkforthem.com/font/T37220/golden-hand-v1",
+          "original": "/font/T37220/golden-hand-v1",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37220_2x/c/T37220_00.jpg?20261203051629",
+          "shortSample": "assets/short/goldenhand-v1.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://www.youworkforthem.com/font/T37219/cyber-stencil",
+          "original": "/font/T37219/cyber-stencil",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37219_2x/c/T37219_00.jpg?20261203051212",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "meltdrip",
+          "url": "https://www.youworkforthem.com/font/T37218/melt-drip",
+          "original": "/font/T37218/melt-drip",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37218_2x/c/T37218_00.jpg?20261203050820",
+          "shortSample": "assets/short/meltdrip.webp"
+        },
+        {
+          "slug": "narrowsignhei",
+          "url": "https://www.youworkforthem.com/font/T37217/narrow-sign-hei",
+          "original": "/font/T37217/narrow-sign-hei",
+          "kind": "字型",
+          "price": "US$59.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37217_2x/c/T37217_00.jpg?20261203050237",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "coopersoft-cjk",
+          "url": "https://www.youworkforthem.com/font/T37214/cooper-soft-cjk",
+          "original": "/font/T37214/cooper-soft-cjk",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37214_2x/c/T37214_00.jpg?20261203034629",
+          "shortSample": "assets/short/coopersoft-cjk.webp"
+        },
+        {
+          "slug": "fzpz-reading-widebase",
+          "url": "https://www.youworkforthem.com/font/T37268/fzpz-reading-widebase",
+          "original": "/font/T37268/fzpz-reading-widebase",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37268_2x/c/T37268_00.jpg?20261206201837",
+          "shortSample": "assets/short/fzpz-reading-widebase.webp"
+        },
+        {
+          "slug": "hyperwide-cjk",
+          "url": "https://www.youworkforthem.com/font/T37189/hyper-wide-cjk",
+          "original": "/font/T37189/hyper-wide-cjk",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37189_2x/c/T37189_00.jpg?20261202194410",
+          "shortSample": "assets/short/hyperwide-cjk.webp"
+        },
+        {
+          "slug": "eaveretro",
+          "url": "https://www.youworkforthem.com/font/T37155/eave-retro",
+          "original": "/font/T37155/eave-retro",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37155_2x/c/T37155_00.jpg?20261201183634",
+          "shortSample": "assets/short/eaveretro.webp"
+        },
+        {
+          "slug": "popextrude3d",
+          "url": "https://www.youworkforthem.com/font/T37108/pop-extrude-3d",
+          "original": "/font/T37108/pop-extrude-3d",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37108_2x/c/T37108_00.jpg?20261130172331",
+          "shortSample": "assets/short/popextrude3d.webp"
+        },
+        {
+          "slug": "dualoutline",
+          "url": "https://www.youworkforthem.com/font/T37107/dual-outline",
+          "original": "/font/T37107/dual-outline",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37107_2x/c/T37107_00.jpg?20261130172032",
+          "shortSample": "assets/short/dualoutline.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://www.youworkforthem.com/font/T37106/dew-didone",
+          "original": "/font/T37106/dew-didone",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37106_2x/c/T37106_00.jpg?20261130171631",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "cursewood",
+          "url": "https://www.youworkforthem.com/font/T37105/curse-wood",
+          "original": "/font/T37105/curse-wood",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37105_2x/c/T37105_00.jpg?20261130171241",
+          "shortSample": "assets/short/cursewood.webp"
+        },
+        {
+          "slug": "bountyslab",
+          "url": "https://www.youworkforthem.com/font/T37104/bounty-slab",
+          "original": "/font/T37104/bounty-slab",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37104_2x/c/T37104_00.jpg?20261130170925",
+          "shortSample": "assets/short/bountyslab.webp"
+        },
+        {
+          "slug": "togeedge",
+          "url": "https://www.youworkforthem.com/font/T37103/toge-edge",
+          "original": "/font/T37103/toge-edge",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37103_2x/c/T37103_00.jpg?20261130170627",
+          "shortSample": "assets/short/togeedge.webp"
+        },
+        {
+          "slug": "inkwedge",
+          "url": "https://www.youworkforthem.com/font/T37070/ink-wedge",
+          "original": "/font/T37070/ink-wedge",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37070_2x/c/T37070_00.jpg?20261126172227",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://www.youworkforthem.com/font/T37069/arcade-bit-28",
+          "original": "/font/T37069/arcade-bit-28",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37069_2x/c/T37069_00.jpg?20261126171731",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://www.youworkforthem.com/font/T37038/zan-blade",
+          "original": "/font/T37038/zan-blade",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37038_2x/c/T37038_00.jpg?20261124203826",
+          "shortSample": "assets/short/zanblade.webp"
+        },
+        {
+          "slug": "yokobrick",
+          "url": "https://www.youworkforthem.com/font/T37037/yoko-brick",
+          "original": "/font/T37037/yoko-brick",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T37037_2x/c/T37037_00.jpg?20261124181425",
+          "shortSample": "assets/short/yokobrick.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://www.youworkforthem.com/font/T36916/zhuo-xie-regular",
+          "original": "/font/T36916/zhuo-xie-regular",
+          "title": "拙寫體 Regular",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "US$49.99",
+          "image": "https://d39l2hkdp2esp1.cloudfront.net/img/type/T36916_2x/c/T36916_00.jpg?20261118154517",
+          "shortSample": "assets/short/zhuoxie-family-regular.webp"
+        }
+      ]
+    },
+    {
+      "key": "cf",
+      "name": "Creative Fabrica",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "golden-reading-hei",
+          "url": "https://www.creativefabrica.com/product/golden-reading-hei",
+          "original": "Golden Reading Hei",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/03/Golden-Reading-Hei-Fonts-164460237-1.png",
+          "shortSample": "assets/short/golden-reading-hei.webp"
+        },
+        {
+          "slug": "fzpz-upright-polyline-hei",
+          "url": "https://www.creativefabrica.com/product/upright-polyline-hei",
+          "original": "Upright Polyline Hei",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Upright-Polyline-Hei-Fonts-164372197-1.jpg",
+          "shortSample": "assets/short/fzpz-upright-polyline-hei.webp"
+        },
+        {
+          "slug": "modern-crisp-round",
+          "url": "https://www.creativefabrica.com/product/modern-crisp-round",
+          "original": "Modern Crisp Round",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Modern-Crisp-Round-Fonts-164372168-1.jpg",
+          "shortSample": "assets/short/modern-crisp-round.webp"
+        },
+        {
+          "slug": "fzpz-seal-component-title",
+          "url": "https://www.creativefabrica.com/product/seal-component",
+          "original": "Seal Component",
+          "kind": "字型",
+          "price": "US$39.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Seal-Component-Fonts-164372117-1.jpg",
+          "shortSample": "assets/short/fzpz-seal-component-title.webp"
+        },
+        {
+          "slug": "fzpz-puffy-twist",
+          "url": "https://www.creativefabrica.com/product/puffy-twist",
+          "original": "Puffy Twist",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Puffy-Twist-Fonts-164371905-1.jpg",
+          "shortSample": "assets/short/fzpz-puffy-twist.webp"
+        },
+        {
+          "slug": "fzpz-cooper-twist",
+          "url": "https://www.creativefabrica.com/product/cooper-twist",
+          "original": "Cooper Twist",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Cooper-Twist-Fonts-164371169-1.jpg",
+          "shortSample": "assets/short/fzpz-cooper-twist.webp"
+        },
+        {
+          "slug": "fzpz-mochi-twist",
+          "url": "https://www.creativefabrica.com/product/mochi-twist",
+          "original": "Mochi Twist",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Mochi-Twist-Fonts-164369356-1.jpg",
+          "shortSample": "assets/short/fzpz-mochi-twist.webp"
+        },
+        {
+          "slug": "fzpz-melt-twist",
+          "url": "https://www.creativefabrica.com/product/melt-twist",
+          "original": "Melt Twist",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Melt-Twist-Fonts-164369320-1.jpg",
+          "shortSample": "assets/short/fzpz-melt-twist.webp"
+        },
+        {
+          "slug": "fzpz-hyper-twist",
+          "url": "https://www.creativefabrica.com/product/hyper-twist",
+          "original": "Hyper Twist",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/12/02/Hyper-Twist-Fonts-164369204-1.jpg",
+          "shortSample": "assets/short/fzpz-hyper-twist.webp"
+        },
+        {
+          "slug": "fzpz-reading-widebase",
+          "url": "https://www.creativefabrica.com/product/fzpz-reading-widebase",
+          "original": "Fzpz Reading Widebase",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/30/FZPZ-Reading-Widebase-Fonts-164150331-1.png",
+          "shortSample": "assets/short/fzpz-reading-widebase.webp"
+        },
+        {
+          "slug": "fzpz-wedge-crosswide",
+          "url": "https://www.creativefabrica.com/product/fzpz-wedge-crosswide",
+          "original": "Fzpz Wedge Crosswide",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/30/FZPZ-Wedge-Crosswide-Fonts-164150302-1.png",
+          "shortSample": "assets/short/fzpz-wedge-crosswide.webp"
+        },
+        {
+          "slug": "fzpz-wedge-shift",
+          "url": "https://www.creativefabrica.com/product/fzpz-wedge-shift",
+          "original": "Fzpz Wedge Shift",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/30/FZPZ-Wedge-Shift-Fonts-164150283-1.png",
+          "shortSample": "assets/short/fzpz-wedge-shift.webp"
+        },
+        {
+          "slug": "fzpz-wedge-gridstep",
+          "url": "https://www.creativefabrica.com/product/fzpz-wedge-gridstep",
+          "original": "Fzpz Wedge Gridstep",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/30/FZPZ-Wedge-Gridstep-Fonts-164150272-1.png",
+          "shortSample": "assets/short/fzpz-wedge-gridstep.webp"
+        },
+        {
+          "slug": "fzpz-reading-tiltform",
+          "url": "https://www.creativefabrica.com/product/fzpz-reading-tiltform",
+          "original": "Fzpz Reading Tiltform",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/30/FZPZ-Reading-Tiltform-Fonts-164150239-1.png",
+          "shortSample": "assets/short/fzpz-reading-tiltform.webp"
+        },
+        {
+          "slug": "maison-vogue-ligature",
+          "url": "https://www.creativefabrica.com/product/maison-vogue",
+          "original": "Maison Vogue",
+          "kind": "純拉丁字型",
+          "price": "US$19.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/29/Maison-Vogue-Fonts-164077415-1.png",
+          "shortSample": "assets/short/maison-vogue-ligature.webp"
+        },
+        {
+          "slug": "iron-tuscan-3layer",
+          "url": "https://www.creativefabrica.com/product/iron-tuscan",
+          "original": "Iron Tuscan",
+          "kind": "純拉丁字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/29/Iron-Tuscan-Fonts-164077157-1.png",
+          "shortSample": "assets/short/iron-tuscan-3layer.webp"
+        },
+        {
+          "slug": "vellum-vow-duo",
+          "url": "https://www.creativefabrica.com/product/vellum-vow-wedding-duo",
+          "original": "Vellum Vow Wedding Duo",
+          "kind": "純拉丁字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/29/Vellum-Vow-Wedding-Font-Duo-Fonts-164077017-1.png",
+          "shortSample": "assets/short/vellum-vow-duo.webp"
+        },
+        {
+          "slug": "mochiround-v2",
+          "url": "https://www.creativefabrica.com/product/mochi-round-v2",
+          "original": "Mochi Round V2",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/28/Mochi-Round-V2-Fonts-163980090-1.png",
+          "shortSample": "assets/short/mochiround-v2.webp"
+        },
+        {
+          "slug": "stub-italic-pen",
+          "url": "https://www.creativefabrica.com/product/stub-italic-pen",
+          "original": "Stub Italic Pen",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/28/Stub-Italic-Pen-Fonts-163980047-1.png",
+          "shortSample": "assets/short/stub-italic-pen.webp"
+        },
+        {
+          "slug": "parallel-blade-pen",
+          "url": "https://www.creativefabrica.com/product/parallel-blade-pen",
+          "original": "Parallel Blade Pen",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/28/Parallel-Blade-Pen-Fonts-163980004-1.png",
+          "shortSample": "assets/short/parallel-blade-pen.webp"
+        },
+        {
+          "slug": "fude-brush-pen",
+          "url": "https://www.creativefabrica.com/product/fude-brush-pen",
+          "original": "Fude Brush Pen",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/28/Fude-Brush-Pen-Fonts-163979829-1.png",
+          "shortSample": "assets/short/fude-brush-pen.webp"
+        },
+        {
+          "slug": "chisel-marker-pop",
+          "url": "https://www.creativefabrica.com/product/chisel-marker-pop",
+          "original": "Chisel Marker Pop",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/28/Chisel-Marker-Pop-Fonts-163979796-1.png",
+          "shortSample": "assets/short/chisel-marker-pop.webp"
+        },
+        {
+          "slug": "wild-diary-note",
+          "url": "https://www.creativefabrica.com/product/wild-diary-note",
+          "original": "Wild Diary Note",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/28/Wild-Diary-Note-Fonts-163979723-1.png",
+          "shortSample": "assets/short/wild-diary-note.webp"
+        },
+        {
+          "slug": "comic-sticker-3d",
+          "url": "https://www.creativefabrica.com/product/comic-sticker-3d",
+          "original": "Comic Sticker 3d",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Comic-Sticker-3D-Fonts-163731690-1.png",
+          "shortSample": "assets/short/comic-sticker-3d.webp"
+        },
+        {
+          "slug": "doodle-hollow",
+          "url": "https://www.creativefabrica.com/product/doodle-hollow",
+          "original": "Doodle Hollow",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Doodle-Hollow-Fonts-163731681-1.png",
+          "shortSample": "assets/short/doodle-hollow.webp"
+        },
+        {
+          "slug": "blackboard-chalk",
+          "url": "https://www.creativefabrica.com/product/blackboard-chalk",
+          "original": "Blackboard Chalk",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Blackboard-Chalk-Fonts-163731462-1.png",
+          "shortSample": "assets/short/blackboard-chalk.webp"
+        },
+        {
+          "slug": "goldenhand-v1",
+          "url": "https://www.creativefabrica.com/product/golden-hand-v1",
+          "original": "Golden Hand V1",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Golden-Hand-V1-Fonts-163727110-1.png",
+          "shortSample": "assets/short/goldenhand-v1.webp"
+        },
+        {
+          "slug": "yokobrick",
+          "url": "https://www.creativefabrica.com/product/yoko-brick",
+          "original": "Yoko Brick",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Yoko-Brick-Fonts-163726838-1.png",
+          "shortSample": "assets/short/yokobrick.webp"
+        },
+        {
+          "slug": "togeedge",
+          "url": "https://www.creativefabrica.com/product/toge-edge",
+          "original": "Toge Edge",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Toge-Edge-Fonts-163726831-1.png",
+          "shortSample": "assets/short/togeedge.webp"
+        },
+        {
+          "slug": "bountyslab",
+          "url": "https://www.creativefabrica.com/product/bounty-slab",
+          "original": "Bounty Slab",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Bounty-Slab-Fonts-163726672-1.png",
+          "shortSample": "assets/short/bountyslab.webp"
+        },
+        {
+          "slug": "cursewood",
+          "url": "https://www.creativefabrica.com/product/curse-wood",
+          "original": "Curse Wood",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Curse-Wood-Fonts-163726237-1.png",
+          "shortSample": "assets/short/cursewood.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://www.creativefabrica.com/product/zan-blade",
+          "original": "Zan Blade",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Zan-Blade-Fonts-163726029-1.png",
+          "shortSample": "assets/short/zanblade.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://www.creativefabrica.com/product/arcade-bit28",
+          "original": "Arcade Bit28",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Arcade-Bit28-Fonts-163725953-1.png",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "inkwedge",
+          "url": "https://www.creativefabrica.com/product/ink-wedge",
+          "original": "Ink Wedge",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Ink-Wedge-Fonts-163725703-1.png",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://www.creativefabrica.com/product/dew-didone",
+          "original": "Dew Didone",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Dew-Didone-Fonts-163711337-1.png",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "dualoutline",
+          "url": "https://www.creativefabrica.com/product/dual-outline",
+          "original": "Dual Outline",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Dual-Outline-Fonts-163711308-1.png",
+          "shortSample": "assets/short/dualoutline.webp"
+        },
+        {
+          "slug": "popextrude3d",
+          "url": "https://www.creativefabrica.com/product/pop-extrude-3d",
+          "original": "Pop Extrude 3d",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Pop-Extrude-3D-Fonts-163711285-1.png",
+          "shortSample": "assets/short/popextrude3d.webp"
+        },
+        {
+          "slug": "eaveretro",
+          "url": "https://www.creativefabrica.com/product/eave-retro",
+          "original": "Eave Retro",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Eave-Retro-Fonts-163711249-1.png",
+          "shortSample": "assets/short/eaveretro.webp"
+        },
+        {
+          "slug": "meltdrip",
+          "url": "https://www.creativefabrica.com/product/melt-drip",
+          "original": "Melt Drip",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Melt-Drip-Fonts-163708705-1.png",
+          "shortSample": "assets/short/meltdrip.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://www.creativefabrica.com/product/cyber-stencil",
+          "original": "Cyber Stencil",
+          "kind": "字型",
+          "price": "US$29.00",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/Cyber-Stencil-Fonts-163708586-1.png",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://www.creativefabrica.com/product/houyuanhei-regular",
+          "original": "Houyuanhei Regular",
+          "title": "厚圓黑體 標準版",
+          "kind": "字型",
+          "price": "US$24.00",
+          "edition": "standard",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/HouYuanHei-Regular-Fonts-163700385-1.png",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://www.creativefabrica.com/product/xiliuming-regular",
+          "original": "Xiliuming Regular",
+          "title": "細柳明體 標準版",
+          "kind": "字型",
+          "price": "US$24.00",
+          "edition": "standard",
+          "image": "https://cdn.creativefabrica.com/2026/11/25/XiLiuMing-Regular-Fonts-163700338-1.png",
+          "shortSample": "assets/short/xiliuming-standard.webp"
+        },
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://www.creativefabrica.com/product/zhuoxie",
+          "original": "Zhuoxie",
+          "title": "拙寫體 Regular",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "US$49.99",
+          "image": "https://cdn.creativefabrica.com/2026/11/06/Zhuoxie-Fonts-162102273-1.png",
+          "shortSample": "assets/short/zhuoxie-family-regular.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://www.creativefabrica.com/product/quirkhan",
+          "original": "Quirkhan",
+          "title": "拙趣體 RC3",
+          "count": 1,
+          "kind": "繁中／日文",
+          "price": "US$39.99",
+          "image": "https://cdn.creativefabrica.com/2026/11/06/QuirkHan-Fonts-162100107-1.png",
+          "shortSample": "assets/short/quirkhan-family-rc3.webp"
+        }
+      ]
+    },
+    {
+      "key": "itch",
+      "name": "itch.io",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "inkwedge",
+          "url": "https://fanzaopangzi.itch.io/inkwedge",
+          "original": "InkWedge — Wedge Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "chisel-marker-pop",
+          "url": "https://fanzaopangzi.itch.io/chiselmarkerpop",
+          "original": "ChiselMarkerPop — Chisel Marker Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/chisel-marker-pop.webp"
+        },
+        {
+          "slug": "parallel-blade-pen",
+          "url": "https://fanzaopangzi.itch.io/parallelbladepen",
+          "original": "ParallelBladePen — Broad-Nib Lettering Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/parallel-blade-pen.webp"
+        },
+        {
+          "slug": "coopersoft-cjk",
+          "url": "https://fanzaopangzi.itch.io/coopersoftcjk",
+          "original": "CooperSoftCJK — Soft Retro Display Serif (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/coopersoft-cjk.webp"
+        },
+        {
+          "slug": "hyperwide-cjk",
+          "url": "https://fanzaopangzi.itch.io/hyperwidecjk",
+          "original": "HyperWideCJK — Ultra-Wide Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/hyperwide-cjk.webp"
+        },
+        {
+          "slug": "taiwan-textbook-kai",
+          "url": "https://fanzaopangzi.itch.io/taiwantextbookkai",
+          "original": "TaiwanTextbookKai — Textbook Kai Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/taiwan-textbook-kai.webp"
+        },
+        {
+          "slug": "golden-reading-hei",
+          "url": "https://fanzaopangzi.itch.io/goldenreadinghei",
+          "original": "GoldenReadingHei — Reading Sans (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/golden-reading-hei.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://fanzaopangzi.itch.io/dewdidone",
+          "original": "DewDidone — High-Contrast Display Serif (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "stub-italic-pen",
+          "url": "https://fanzaopangzi.itch.io/stubitalicpen",
+          "original": "StubItalicPen — Angled Handwriting Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/stub-italic-pen.webp"
+        },
+        {
+          "slug": "comic-sticker-3d",
+          "url": "https://fanzaopangzi.itch.io/comicsticker3d",
+          "original": "ComicSticker3D — Hand-Drawn Comic Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/comic-sticker-3d.webp"
+        },
+        {
+          "slug": "togeedge",
+          "url": "https://fanzaopangzi.itch.io/togeedge",
+          "original": "TogeEdge — Thorned Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/togeedge.webp"
+        },
+        {
+          "slug": "boldbrush-running",
+          "url": "https://fanzaopangzi.itch.io/boldbrushrunning",
+          "original": "BoldBrushRunning — Heavy Brush Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/boldbrush-running.webp"
+        },
+        {
+          "slug": "bountyslab",
+          "url": "https://fanzaopangzi.itch.io/bountyslab",
+          "original": "BountySlab — Western Slab Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/bountyslab.webp"
+        },
+        {
+          "slug": "barrel-puffy",
+          "url": "https://fanzaopangzi.itch.io/barrelpuffy",
+          "original": "BarrelPuffy — Rounded Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/barrel-puffy.webp"
+        },
+        {
+          "slug": "retro-taiwan-showa",
+          "url": "https://fanzaopangzi.itch.io/retrotaiwanshowa",
+          "original": "RetroTaiwanShowa — Vintage Street Sign Font (TC + JP + Latin)",
+          "count": 5,
+          "kind": "繁中／日文／拉丁",
+          "price": "US$39",
+          "shortSample": "assets/short/retro-taiwan-showa.webp"
+        },
+        {
+          "slug": "narrowsignhei",
+          "url": "https://fanzaopangzi.itch.io/narrowsignhei",
+          "original": "NarrowSignHei — Condensed Font Family, 3 Weights (TC + JP)",
+          "count": 6,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "wide-clerical-stele",
+          "url": "https://fanzaopangzi.itch.io/wideclericalstele",
+          "original": "WideClericalStele — Stonecut Clerical Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/wide-clerical-stele.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://fanzaopangzi.itch.io/arcadebit28",
+          "original": "ArcadeBit28 — Pixel Display Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://fanzaopangzi.itch.io/cyberstencil",
+          "original": "CyberStencil — Sci-Fi Stencil Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://fanzaopangzi.itch.io/zanblade",
+          "original": "ZanBlade — Racing Italic Font (TC + JP)",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "US$39",
+          "shortSample": "assets/short/zanblade.webp"
+        }
+      ]
+    },
+    {
+      "key": "dlsite",
+      "name": "DLsite",
+      "checked": "2026-12-11",
+      "complete": true,
+      "offers": [
+        {
+          "slug": "zhuoxie-family",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784545.html",
+          "original": "拙写体 4書体セット(ZhuoXie)|繁体字 商業フォント",
+          "count": 4,
+          "kind": "繁中",
+          "price": "¥5,720",
+          "shortSample": "assets/short/zhuoxie-family.webp"
+        },
+        {
+          "slug": "zanblade",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784542.html",
+          "original": "斬鉄スピード(ZanBlade)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/zanblade.webp"
+        },
+        {
+          "slug": "yokobrick",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784541.html",
+          "original": "重煉瓦ゴシック(YokoBrick)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/yokobrick.webp"
+        },
+        {
+          "slug": "xiliuming",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784537.html",
+          "original": "細柳明體 XiLiuMing Regular|繁体字・日本語かな・英数字収録(7,389文字)",
+          "title": "細柳明體 標準版",
+          "count": 1,
+          "kind": "繁中／日文假名",
+          "price": "¥3,850",
+          "edition": "standard",
+          "shortSample": "assets/short/xiliuming-standard.webp"
+        },
+        {
+          "slug": "wild-diary-note",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784534.html",
+          "original": "きまぐれ日記ペン(WildDiaryNote)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/wild-diary-note.webp"
+        },
+        {
+          "slug": "wide-clerical-stele",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784532.html",
+          "original": "幅広碑刻隷書(WideClericalStele)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/wide-clerical-stele.webp"
+        },
+        {
+          "slug": "togeedge",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784527.html",
+          "original": "棘影ゴシック(TogeEdge)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/togeedge.webp"
+        },
+        {
+          "slug": "taiwan-textbook-kai",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784524.html",
+          "original": "台湾教科書楷書(TaiwanTextbookKai)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/taiwan-textbook-kai.webp"
+        },
+        {
+          "slug": "stub-italic-pen",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784521.html",
+          "original": "斜めペン手紙(StubItalicPen)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/stub-italic-pen.webp"
+        },
+        {
+          "slug": "retro-taiwan-showa",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784518.html",
+          "original": "台湾老街・昭和レトロ(RetroTaiwanShowa)|繁体字・日本語・欧文 商業フォント",
+          "count": 5,
+          "kind": "繁中／日文／拉丁",
+          "price": "¥5,830",
+          "shortSample": "assets/short/retro-taiwan-showa.webp"
+        },
+        {
+          "slug": "quirkhan-family",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784517.html",
+          "original": "拙趣体 4書体セット(QuirkHan)|繁体字 商業フォント",
+          "count": 4,
+          "kind": "繁中",
+          "price": "¥4,730",
+          "shortSample": "assets/short/quirkhan-family.webp"
+        },
+        {
+          "slug": "popextrude3d",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784514.html",
+          "original": "立体影3Dゴシック(PopExtrude3D)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/popextrude3d.webp"
+        },
+        {
+          "slug": "pinch-star",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784513.html",
+          "original": "ピンチスター(PinchStar)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/pinch-star.webp"
+        },
+        {
+          "slug": "parallel-blade-pen",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784510.html",
+          "original": "パラレル万年筆(ParallelBladePen)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/parallel-blade-pen.webp"
+        },
+        {
+          "slug": "narrowsignhei",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784509.html",
+          "original": "細幅看板ゴシック(NarrowSignHei)|繁体字・日本語 商業フォント",
+          "count": 6,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/narrowsignhei.webp"
+        },
+        {
+          "slug": "mochiround-v2",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784508.html",
+          "original": "もち丸手書き(MochiRoundV2)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/mochiround-v2.webp"
+        },
+        {
+          "slug": "meltdrip",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784506.html",
+          "original": "溶墨ドリップ(MeltDrip)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/meltdrip.webp"
+        },
+        {
+          "slug": "inkwedge",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784501.html",
+          "original": "墨罠ゴシック(InkWedge)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/inkwedge.webp"
+        },
+        {
+          "slug": "hyperwide-cjk",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784495.html",
+          "original": "超ワイドゴシック(HyperWideCJK)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/hyperwide-cjk.webp"
+        },
+        {
+          "slug": "houyuanhei",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784494.html",
+          "original": "厚圓黑體 HouYuanHei Regular|繁体字・日本語かな・英数字収録(7,389文字)",
+          "title": "厚圓黑體 標準版",
+          "count": 1,
+          "kind": "繁中／日文假名",
+          "price": "¥3,850",
+          "edition": "standard",
+          "shortSample": "assets/short/houyuanhei-standard.webp"
+        },
+        {
+          "slug": "golden-reading-hei",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784493.html",
+          "original": "読書ゴシック(GoldenReadingHei)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/golden-reading-hei.webp"
+        },
+        {
+          "slug": "goldenhand-v1",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784490.html",
+          "original": "ペン字手帳(GoldenHandV1)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/goldenhand-v1.webp"
+        },
+        {
+          "slug": "pastry-ligatures",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784475.html",
+          "original": "ペストリー合字フォント(FZPZPastryLigatures)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/pastry-ligatures.webp"
+        },
+        {
+          "slug": "fude-brush-pen",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784473.html",
+          "original": "美工ふでペン楷(FudeBrushPen)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/fude-brush-pen.webp"
+        },
+        {
+          "slug": "eaveretro",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784471.html",
+          "original": "飛檐レトロ(EaveRetro)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/eaveretro.webp"
+        },
+        {
+          "slug": "dualoutline",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784470.html",
+          "original": "二重枠ゴシック(DualOutline)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/dualoutline.webp"
+        },
+        {
+          "slug": "doodle-hollow",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784467.html",
+          "original": "手描き中抜きPOP(DoodleHollow)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/doodle-hollow.webp"
+        },
+        {
+          "slug": "dewdidone",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784464.html",
+          "original": "珠滴明朝(DewDidone)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/dewdidone.webp"
+        },
+        {
+          "slug": "cyberstencil",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784462.html",
+          "original": "断機ステンシル(CyberStencil)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/cyberstencil.webp"
+        },
+        {
+          "slug": "cursewood",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784459.html",
+          "original": "刻怨木版(CurseWood)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/cursewood.webp"
+        },
+        {
+          "slug": "coopersoft-cjk",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784451.html",
+          "original": "クーパーソフト CJK(CooperSoftCJK)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/coopersoft-cjk.webp"
+        },
+        {
+          "slug": "comic-sticker-3d",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784450.html",
+          "original": "手描き立体3Dステッカー(ComicSticker3D)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/comic-sticker-3d.webp"
+        },
+        {
+          "slug": "chisel-marker-pop",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784448.html",
+          "original": "角芯マーカーPOP(ChiselMarkerPop)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/chisel-marker-pop.webp"
+        },
+        {
+          "slug": "bountyslab",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784444.html",
+          "original": "賞金稼ぎスラブ(BountySlab)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/bountyslab.webp"
+        },
+        {
+          "slug": "boldbrush-running",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784442.html",
+          "original": "濃墨太行書(BoldBrushRunning)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/boldbrush-running.webp"
+        },
+        {
+          "slug": "blackboard-chalk",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784429.html",
+          "original": "黒板チョーク手書き(BlackboardChalk)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/blackboard-chalk.webp"
+        },
+        {
+          "slug": "barrel-puffy",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784373.html",
+          "original": "バレルパフィー(BarrelPuffy)|繁体字・日本語 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/barrel-puffy.webp"
+        },
+        {
+          "slug": "arcadebit28",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784306.html",
+          "original": "アーケード28(ArcadeBit28)|JIS第1・第2水準&繁体字14,090字 商業フォント",
+          "count": 2,
+          "kind": "繁中／日文",
+          "price": "¥5,830",
+          "shortSample": "assets/short/arcadebit28.webp"
+        },
+        {
+          "slug": "velvet-plume-script",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784530.html",
+          "original": "ベルベット・プルーム・スクリプト(VelvetPlumeScript)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/velvet-plume-script.webp"
+        },
+        {
+          "slug": "route66-signwriter",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784519.html",
+          "original": "ルート66 サインライター(Route66Signwriter)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/route66-signwriter.webp"
+        },
+        {
+          "slug": "maison-vogue-ligature",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784505.html",
+          "original": "メゾンヴォーグ・リガチャー(MaisonVogueLigature)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/maison-vogue-ligature.webp"
+        },
+        {
+          "slug": "iron-tuscan-3layer",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784503.html",
+          "original": "アイアン・タスカン 3層書体セット(IronTuscan)|欧文 商業フォント",
+          "count": 3,
+          "kind": "純拉丁",
+          "price": "¥2,750",
+          "shortSample": "assets/short/iron-tuscan-3layer.webp"
+        },
+        {
+          "slug": "hyperwide-display-latin",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784500.html",
+          "original": "ハイパーワイド・ディスプレイ(HyperWideDisplay)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/hyperwide-display-latin.webp"
+        },
+        {
+          "slug": "fzpz-wedge-shift",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784488.html",
+          "original": "ウェッジ・シフト(FZPZWedgeShift)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/fzpz-wedge-shift.webp"
+        },
+        {
+          "slug": "fzpz-wedge-gridstep",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784486.html",
+          "original": "ウェッジ・グリッドステップ(FZPZWedgeGridstep)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/fzpz-wedge-gridstep.webp"
+        },
+        {
+          "slug": "fzpz-wedge-crosswide",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784483.html",
+          "original": "ウェッジ・クロスワイド(FZPZWedgeCrosswide)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/fzpz-wedge-crosswide.webp"
+        },
+        {
+          "slug": "fzpz-reading-widebase",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784481.html",
+          "original": "リーディング・ワイドベース(FZPZReadingWidebase)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/fzpz-reading-widebase.webp"
+        },
+        {
+          "slug": "fzpz-reading-tiltform",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784479.html",
+          "original": "リーディング・チルトフォーム(FZPZReadingTiltform)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/fzpz-reading-tiltform.webp"
+        },
+        {
+          "slug": "coopersoft-retro-latin",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784453.html",
+          "original": "クーパーソフト・レトロ(CooperSoftRetro)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/coopersoft-retro-latin.webp"
+        },
+        {
+          "slug": "ceo-autograph",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784446.html",
+          "original": "CEOオートグラフ(CEOAutograph)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/ceo-autograph.webp"
+        },
+        {
+          "slug": "bricksilk-reverse",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ01784445.html",
+          "original": "ブリックシルク・リバース(BrickSilkReverse)|欧文 商業フォント",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,760",
+          "shortSample": "assets/short/bricksilk-reverse.webp"
+        }
+      ]
+    }
+  ]
+}

@@ -612,6 +612,10 @@
     .edition-controls { margin:12px 0 0; }
     .edition-controls[hidden], .view-tab[hidden] { display:none; }
     .edition-btn[aria-pressed="true"] { background:var(--text, #141414); color:white; border-color:var(--text, #141414); }
+    .catalogue-pages {display:flex; gap:18px; border-bottom:1px solid var(--line); margin:0 0 18px; font-size:14px; font-weight:650;}
+    .catalogue-pages a {padding:7px 0; color:var(--muted);}
+    .catalogue-pages [aria-current] {color:var(--accent); border-bottom:2px solid currentColor;}
+    .catalogue-pages a:focus-visible {outline:2px solid var(--accent); outline-offset:3px;}
   </style>
 </head>
 <body>
@@ -627,6 +631,7 @@
       <div class="nav-right">
         <nav class="nav-links">
           <a href="#catalogue" data-i18n="nav_cat">Catalogue</a>
+          <a href="platforms.html" data-platform-sales>各平台上架作品</a>
           <a href="#licensing" data-i18n="nav_dist">Distribution &amp; Licensing</a>
         </nav>
         <div class="lang-switch" role="group" aria-label="Language switcher">
@@ -678,6 +683,11 @@
         </div>
         <div id="result-count" style="font-size:13px; color:var(--muted); font-weight:600;">80 / 80</div>
       </div>
+
+      <nav class="catalogue-pages" aria-label="字型分頁">
+        <a href="#catalogue" aria-current="page" data-i18n="nav_cat">字型總覽</a>
+        <a href="platforms.html" data-platform-sales>各平台上架作品</a>
+      </nav>
 
       <div class="controls">
         <div class="filters" id="filter-bar">
@@ -746,7 +756,11 @@
       <div data-i18n="foot_left">© 2026 Fanzao Pangzi Type Foundry (FZPZ) · Designed by Wenhao Chang, Taiwan.</div>
       <div data-i18n="foot_right">All typeface specimens rendered from production TrueType builds.</div>
     </div>
+    <div class="wrap" id="visit-total" hidden>
+      <span data-i18n="visit_label">Page views</span> <span id="visit-number"></span>
+    </div>
   </footer>
+  <script src="assets/visit-counter.js" defer></script>
 
   <!-- Lightbox Modal -->
   <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="m-title">
@@ -819,6 +833,7 @@
         btn_email: "Request Review Files / Licensing",
         btn_booth_all: "Visit Official BOOTH Storefront",
         foot_left: "© 2026 Fanzao Pangzi Type Foundry (FZPZ) · Designed by Wenhao Chang, Taiwan.",
+        visit_label: "Page views",
         foot_right: "All typeface specimens rendered from production TrueType builds.",
         tab_hero: "Studio Mockup", tab_spec: "Type Specimen",
         sp_styles: "Styles:", sp_glyphs: "Coverage:", sp_tech: "Technical:",
@@ -864,6 +879,7 @@
         btn_email: "來信洽詢企業授權／審核檔",
         btn_booth_all: "前往 BOOTH 官方總店",
         foot_left: "© 2026 煩躁胖子字型廠（FZPZ）· 台灣設計師 張文豪",
+        visit_label: "瀏覽次數",
         foot_right: "全站所有字樣皆由正式商用 TTF 實機算圖呈現。",
         tab_hero: "商業實景主圖", tab_spec: "實機字樣表",
         sp_styles: "收錄字樣：", sp_glyphs: "字數涵蓋：", sp_tech: "技術規格：",
@@ -909,6 +925,7 @@
         btn_email: "法人ライセンス・評価版のお問い合わせ",
         btn_booth_all: "BOOTH公式ショップを見る",
         foot_left: "© 2026 煩躁胖子フォント（FZPZ）· デザイナー 張文豪（台湾）",
+        visit_label: "閲覧回数",
         foot_right: "掲載見本はすべて製品版TrueTypeフォントから実機レンダリングしています。",
         tab_hero: "使用イメージ", tab_spec: "書体見本",
         sp_styles: "収録スタイル：", sp_glyphs: "収録文字数：", sp_tech: "技術仕様：",
@@ -1010,6 +1027,8 @@
 
     function applyI18n() {
       const dict = I18N[currentLang];
+      const platformTitle = { en: "Platform listings", zh: "各平台上架作品", ja: "販売サイト別一覧" }[currentLang];
+      document.querySelectorAll("[data-platform-sales]").forEach(link => { link.textContent = platformTitle; });
       const counts = getCounts();
       document.title = fmtTpl(dict.page_title, counts);
       document.documentElement.lang = currentLang === "zh" ? "zh-Hant-TW" : currentLang;
