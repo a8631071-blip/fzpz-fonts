@@ -10,24 +10,28 @@ const read = async (path) => {
   if (!result.ok) throw new Error(path + ": " + result.status);
   return result.json();
 };
-function buildRow(offer, entries) {
-  const font = entries.get(offer.slug);
-  const label = offer.title || font?.zh || offer.original;
+function cardText(item, role) {
+  const img = make("img", "card-text " + role);
+  img.src = item.src;
+  img.alt = item.text;
+  img.decoding = "async";
+  return img;
+}
+function buildRow(offer) {
+  const card = offer.card;
   const row = make("li");
   const link = make("a", "product");
   link.href = offer.url;
-  link.title = label;
+  link.title = [card.name.text, card.spec.text, card.files.text, card.price.text].join(" · ");
   link.target = "_blank";
   link.rel = "noopener";
   const cover = make("img", "thumb");
-  cover.src = offer.shortSample;
+  cover.src = card.cover;
   cover.alt = "";
-  cover.loading = "eager";
   cover.decoding = "async";
-  const info = [offer.count ? offer.count + " 個字型檔" : "檔數見商品頁", offer.kind].filter(Boolean).join("／");
-  const details = make("span", "meta", info);
-  details.title = info;
-  link.append(cover, make("span", "name", label), details, make("span", "price", offer.price || "價格見商品頁"));
+  const footer = make("span", "product-footer");
+  footer.append(cardText(card.files, "files"), cardText(card.price, "price"));
+  link.append(cover, cardText(card.name, "name"), cardText(card.spec, "spec"), footer);
   row.append(link);
   return row;
 }
@@ -53,7 +57,7 @@ function buildPlatform(platform, entries) {
     let visible = 0;
     let filtered = platform.offers;
     function appendRows() {
-      for (const offer of filtered.slice(visible, visible + 24)) list.append(buildRow(offer, entries));
+      for (const offer of filtered.slice(visible, visible + 24)) list.append(buildRow(offer));
       visible += 24;
       more.hidden = visible >= filtered.length;
       empty.hidden = filtered.length !== 0;
