@@ -2638,9 +2638,333 @@
     {
       "key": "gumroad",
       "name": "Gumroad",
-      "checked": "2026-12-11",
+      "checked": "2026-12-16",
       "complete": true,
       "offers": [
+        {
+          "slug": "fzpz-cooper-oval",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-cooper-oval",
+          "original": "FZPZ Cooper Oval — Two-Width Latin Display Serif",
+          "count": 2,
+          "kind": "純拉丁",
+          "price": "US$29",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-cooper-oval-hero.webp",
+            "name": {
+              "text": "FZPZ Cooper Oval",
+              "src": "assets/product-text/name-0fa7e76cc617ec7fdfed.webp"
+            },
+            "spec": {
+              "text": "每檔 464 碼位・純拉丁",
+              "src": "assets/product-text/spec-bffc006a75b450530883.webp"
+            },
+            "files": {
+              "text": "2 個字型檔",
+              "src": "assets/product-text/files-6b52992999960e873965.webp"
+            },
+            "price": {
+              "text": "US$29",
+              "src": "assets/product-text/price-810c78524f108c66114c.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-cooper-round",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-cooper-round",
+          "original": "FZPZ Cooper Round — 464 Latin Display Font",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-cooper-round-hero.webp",
+            "name": {
+              "text": "FZPZ Cooper Round",
+              "src": "assets/product-text/name-34f9145c9ea378b32d9c.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19",
+              "src": "assets/product-text/price-35a5f68c949325b7d16b.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-curve-tc",
+          "url": "https://wenhaoelep.gumroad.com/l/fqfqv",
+          "original": "FZPZ Curve TC — 曲線體",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-curve-tc-hero.webp",
+            "name": {
+              "text": "曲線體",
+              "src": "assets/product-text/name-c89aeb9293902db164f7.webp"
+            },
+            "spec": {
+              "text": "18,746 碼位・繁中、英數",
+              "src": "assets/product-text/spec-61eeba3204470fa453c6.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$39",
+              "src": "assets/product-text/price-e2ad916ae4caccb926ee.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-zhuoxie-bopomofo",
+          "url": "https://wenhaoelep.gumroad.com/l/tsrmkv",
+          "original": "FZPZ ZhuoXie Bopomofo — 拙寫注音版",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-zhuoxie-bopomofo-hero.webp",
+            "name": {
+              "text": "拙寫注音版",
+              "src": "assets/product-text/name-04e8ed484e560555ee7f.webp"
+            },
+            "spec": {
+              "text": "352 碼位・注音、假名及英數",
+              "src": "assets/product-text/spec-818a72db5d83bf75dd65.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19",
+              "src": "assets/product-text/price-35a5f68c949325b7d16b.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-brush-sign-tc",
+          "url": "https://wenhaoelep.gumroad.com/l/biezd",
+          "original": "FZPZ Brush Sign TC — 粗筆招牌體",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-brush-sign-tc-hero.webp",
+            "name": {
+              "text": "粗筆招牌體",
+              "src": "assets/product-text/name-aa539105200b75052b70.webp"
+            },
+            "spec": {
+              "text": "18,104 碼位・繁中、英數",
+              "src": "assets/product-text/spec-9030d83085b6574d6e74.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$39",
+              "src": "assets/product-text/price-e2ad916ae4caccb926ee.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-quirkhan-puffy",
+          "url": "https://wenhaoelep.gumroad.com/l/gzzwmi",
+          "original": "FZPZ QuirkHan Puffy — 拙趣體 泡芙粗筆 07a",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-quirkhan-puffy-hero.webp",
+            "name": {
+              "text": "拙趣體 泡芙粗筆 07a",
+              "src": "assets/product-text/name-6ae7d870055376fe6653.webp"
+            },
+            "spec": {
+              "text": "18,564 碼位・繁中、英數",
+              "src": "assets/product-text/spec-b462404fa409c62beca4.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$39",
+              "src": "assets/product-text/price-e2ad916ae4caccb926ee.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-pinch-star-063-zhuyin",
+          "url": "https://wenhaoelep.gumroad.com/l/jmawbz",
+          "original": "FZPZ Pinch Star Oval 063 Zhuyin — 063 束腰星芒橢球注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-pinch-star-063-zhuyin-hero.webp",
+            "name": {
+              "text": "063 束腰星芒橢球注音體",
+              "src": "assets/product-text/name-49267e84aa72ca98f598.webp"
+            },
+            "spec": {
+              "text": "43 碼位・注音、聲調",
+              "src": "assets/product-text/spec-91d0f59da72b02a581e5.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19",
+              "src": "assets/product-text/price-35a5f68c949325b7d16b.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-hyperwide-zhuyin",
+          "url": "https://wenhaoelep.gumroad.com/l/dbhkrk",
+          "original": "FZPZ HyperWide Zhuyin — 超寬幅橫展注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-hyperwide-zhuyin-hero.webp",
+            "name": {
+              "text": "超寬幅橫展注音體",
+              "src": "assets/product-text/name-b9c4893cdfbd82fcddd5.webp"
+            },
+            "spec": {
+              "text": "43 碼位・注音、聲調",
+              "src": "assets/product-text/spec-91d0f59da72b02a581e5.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19",
+              "src": "assets/product-text/price-35a5f68c949325b7d16b.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-xiliu-ming-zhuyin",
+          "url": "https://wenhaoelep.gumroad.com/l/hlyjf",
+          "original": "FZPZ XiLiu Ming Zhuyin — 細柳明注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-xiliu-ming-zhuyin-hero.webp",
+            "name": {
+              "text": "細柳明注音體",
+              "src": "assets/product-text/name-bfd738f427f75b31e324.webp"
+            },
+            "spec": {
+              "text": "43 碼位・注音、聲調",
+              "src": "assets/product-text/spec-91d0f59da72b02a581e5.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19",
+              "src": "assets/product-text/price-35a5f68c949325b7d16b.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-ink-wedge-zhuyin",
+          "url": "https://wenhaoelep.gumroad.com/l/flledj",
+          "original": "FZPZ Ink Wedge Zhuyin — 黑楔注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-ink-wedge-zhuyin-hero.webp",
+            "name": {
+              "text": "黑楔注音體",
+              "src": "assets/product-text/name-55c45133c767ccfdab1e.webp"
+            },
+            "spec": {
+              "text": "43 碼位・注音、聲調",
+              "src": "assets/product-text/spec-91d0f59da72b02a581e5.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19",
+              "src": "assets/product-text/price-35a5f68c949325b7d16b.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-barrel-puffy-zhuyin",
+          "url": "https://wenhaoelep.gumroad.com/l/hyisbc",
+          "original": "FZPZ Barrel Puffy Zhuyin — 泡芙氣球注音體",
+          "count": 1,
+          "kind": "注音",
+          "price": "US$19",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-barrel-puffy-zhuyin-hero.webp",
+            "name": {
+              "text": "泡芙氣球注音體",
+              "src": "assets/product-text/name-d9a0685ece2435032898.webp"
+            },
+            "spec": {
+              "text": "43 碼位・注音、聲調",
+              "src": "assets/product-text/spec-91d0f59da72b02a581e5.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19",
+              "src": "assets/product-text/price-35a5f68c949325b7d16b.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-quirkhan-puffy-tilt",
+          "url": "https://wenhaoelep.gumroad.com/l/phbpqf",
+          "original": "FZPZ QuirkHan Puffy Tilt — 拙趣體 泡芙斜角 C",
+          "count": 1,
+          "kind": "繁中",
+          "price": "US$39",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-quirkhan-puffy-tilt-hero.webp",
+            "name": {
+              "text": "拙趣體 泡芙斜角 C",
+              "src": "assets/product-text/name-f7bf855c5df62c4be84e.webp"
+            },
+            "spec": {
+              "text": "18,564 碼位・繁中、英數",
+              "src": "assets/product-text/spec-b462404fa409c62beca4.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$39",
+              "src": "assets/product-text/price-e2ad916ae4caccb926ee.webp"
+            }
+          }
+        },
         {
           "slug": "houyuanhei",
           "url": "https://wenhaoelep.gumroad.com/l/rzggbt",
@@ -3588,17 +3912,17 @@
           }
         },
         {
-          "slug": "fzpz-wedge-crosswide",
-          "url": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-crosswide",
-          "original": "FZPZ Wedge Crosswide",
+          "slug": "fzpz-reading-tiltform",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-reading-tiltform",
+          "original": "FZPZ Reading Tiltform",
           "count": 1,
           "kind": "純拉丁",
           "price": "US$19",
           "card": {
-            "cover": "assets/specimen-1200/fzpz-wedge-crosswide-hero.webp",
+            "cover": "assets/specimen-1200/fzpz-reading-tiltform-hero.webp",
             "name": {
-              "text": "Wedge Crosswide",
-              "src": "assets/product-text/name-e7578de2fc59a111dc2d.webp"
+              "text": "Reading Tiltform",
+              "src": "assets/product-text/name-e5d6d4348c21e2208e90.webp"
             },
             "spec": {
               "text": "464 碼位・純拉丁",
@@ -3615,17 +3939,17 @@
           }
         },
         {
-          "slug": "fzpz-reading-tiltform",
-          "url": "https://wenhaoelep.gumroad.com/l/fzpz-reading-tiltform",
-          "original": "FZPZ Reading Tiltform",
+          "slug": "fzpz-wedge-crosswide",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-wedge-crosswide",
+          "original": "FZPZ Wedge Crosswide",
           "count": 1,
           "kind": "純拉丁",
           "price": "US$19",
           "card": {
-            "cover": "assets/specimen-1200/fzpz-reading-tiltform-hero.webp",
+            "cover": "assets/specimen-1200/fzpz-wedge-crosswide-hero.webp",
             "name": {
-              "text": "Reading Tiltform",
-              "src": "assets/product-text/name-e5d6d4348c21e2208e90.webp"
+              "text": "Wedge Crosswide",
+              "src": "assets/product-text/name-e7578de2fc59a111dc2d.webp"
             },
             "spec": {
               "text": "464 碼位・純拉丁",
@@ -4892,7 +5216,7 @@
           "title": "厚圓黑體 標準版",
           "count": 1,
           "kind": "繁中",
-          "price": "NT$794.39",
+          "price": "US$24",
           "edition": "standard",
           "card": {
             "cover": "assets/specimen-1200/houyuanhei-hero.webp",
@@ -4909,8 +5233,8 @@
               "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
             },
             "price": {
-              "text": "NT$794.39",
-              "src": "assets/product-text/price-14aaebc345fed8711bd7.webp"
+              "text": "US$24",
+              "src": "assets/product-text/price-57a3283e78303e26c068.webp"
             }
           }
         },
@@ -4949,7 +5273,7 @@
           "title": "拙趣體 RC3",
           "count": 1,
           "kind": "繁中／日文",
-          "price": "NT$1,323.65",
+          "price": "US$39.99",
           "card": {
             "cover": "assets/platform-quirkhan-family-rc3-cover.webp",
             "name": {
@@ -4965,8 +5289,8 @@
               "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
             },
             "price": {
-              "text": "NT$1,323.65",
-              "src": "assets/product-text/price-8493b58d415c8b05f14e.webp"
+              "text": "US$39.99",
+              "src": "assets/product-text/price-4a1aeca3e2bc34672009.webp"
             }
           }
         }
