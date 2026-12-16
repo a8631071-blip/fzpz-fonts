@@ -3,7 +3,7 @@
     {
       "key": "booth",
       "name": "BOOTH",
-      "checked": "2026-12-11",
+      "checked": "2026-12-16",
       "complete": true,
       "offers": [
         {
@@ -2630,6 +2630,249 @@
             "price": {
               "text": "¥3,000",
               "src": "assets/product-text/price-b6351ba05e10c297138e.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-lueur",
+          "url": "https://fanzaopangzi.booth.pm/items/9411054",
+          "original": "FZPZ Lueur + Title Studio — 精品弧光襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-lueur-hero.webp",
+            "name": {
+              "text": "FZPZ Lueur",
+              "src": "assets/product-text/name-14ef8b95ef37a2134760.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-cafe-arc",
+          "url": "https://fanzaopangzi.booth.pm/items/9411109",
+          "original": "FZPZ Cafe Arc + Title Studio — 歐美復古弧面襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-cafe-arc-hero.webp",
+            "name": {
+              "text": "FZPZ Cafe Arc",
+              "src": "assets/product-text/name-6e40e241f12000eeb4be.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-gale-marker",
+          "url": "https://fanzaopangzi.booth.pm/items/9411920",
+          "original": "FZPZ Gale Marker + Title Studio — 疾風手寫麥克筆體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-gale-marker-hero.webp",
+            "name": {
+              "text": "FZPZ Gale Marker",
+              "src": "assets/product-text/name-e9c25f73eccd88905ea8.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-vectorrush",
+          "url": "https://fanzaopangzi.booth.pm/items/9411928",
+          "original": "FZPZ VectorRush + Title Studio — 未來流線競速體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-vectorrush-hero.webp",
+            "name": {
+              "text": "FZPZ VectorRush",
+              "src": "assets/product-text/name-211c7ce39066a2f63402.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-night-spire",
+          "url": "https://fanzaopangzi.booth.pm/items/9411931",
+          "original": "FZPZ Night Spire + Title Studio — 極窄哥德招牌體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-night-spire-hero.webp",
+            "name": {
+              "text": "FZPZ Night Spire",
+              "src": "assets/product-text/name-04678c7eee3c49ec2c23.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-mesa-west",
+          "url": "https://fanzaopangzi.booth.pm/items/9411936",
+          "original": "FZPZ Mesa West + Title Studio — 西部超寬板襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-mesa-west-hero.webp",
+            "name": {
+              "text": "FZPZ Mesa West",
+              "src": "assets/product-text/name-0efe8d6f0806433fcec3.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-gummy-bounce",
+          "url": "https://fanzaopangzi.booth.pm/items/9411937",
+          "original": "FZPZ Gummy Bounce + Title Studio — 軟糖彈力體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-gummy-bounce-hero.webp",
+            "name": {
+              "text": "FZPZ Gummy Bounce",
+              "src": "assets/product-text/name-65bba1743b6385cf1887.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-obsidian-riff",
+          "url": "https://fanzaopangzi.booth.pm/items/9411944",
+          "original": "FZPZ Obsidian Riff + Title Studio — 黑曜重金屬體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-obsidian-riff-hero.webp",
+            "name": {
+              "text": "FZPZ Obsidian Riff",
+              "src": "assets/product-text/name-545a700eb42152c9a322.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-apex-curve",
+          "url": "https://fanzaopangzi.booth.pm/items/9411948",
+          "original": "FZPZ Apex Curve — 極速束腰競技體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "¥1,800",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-apex-curve-hero.webp",
+            "name": {
+              "text": "FZPZ Apex Curve",
+              "src": "assets/product-text/name-acc76cb740a17d6549e8.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "¥1,800",
+              "src": "assets/product-text/price-40b13633a4810c42ff7a.webp"
             }
           }
         }
@@ -5293,13 +5536,229 @@
               "src": "assets/product-text/price-4a1aeca3e2bc34672009.webp"
             }
           }
+        },
+        {
+          "slug": "fzpz-lueur",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-lueur",
+          "original": "FZPZ Lueur + Title Studio — 精品弧光襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-lueur-hero.webp",
+            "name": {
+              "text": "FZPZ Lueur",
+              "src": "assets/product-text/name-14ef8b95ef37a2134760.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-cafe-arc",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-cafe-arc",
+          "original": "FZPZ Cafe Arc + Title Studio — 歐美復古弧面襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-cafe-arc-hero.webp",
+            "name": {
+              "text": "FZPZ Cafe Arc",
+              "src": "assets/product-text/name-6e40e241f12000eeb4be.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-gale-marker",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-gale-marker",
+          "original": "FZPZ Gale Marker + Title Studio — 疾風手寫麥克筆體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-gale-marker-hero.webp",
+            "name": {
+              "text": "FZPZ Gale Marker",
+              "src": "assets/product-text/name-e9c25f73eccd88905ea8.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-vectorrush",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-vectorrush",
+          "original": "FZPZ VectorRush + Title Studio — 未來流線競速體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-vectorrush-hero.webp",
+            "name": {
+              "text": "FZPZ VectorRush",
+              "src": "assets/product-text/name-211c7ce39066a2f63402.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-night-spire",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-night-spire",
+          "original": "FZPZ Night Spire + Title Studio — 極窄哥德招牌體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-night-spire-hero.webp",
+            "name": {
+              "text": "FZPZ Night Spire",
+              "src": "assets/product-text/name-04678c7eee3c49ec2c23.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-mesa-west",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-mesa-west",
+          "original": "FZPZ Mesa West + Title Studio — 西部超寬板襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-mesa-west-hero.webp",
+            "name": {
+              "text": "FZPZ Mesa West",
+              "src": "assets/product-text/name-0efe8d6f0806433fcec3.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-gummy-bounce",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-gummy-bounce",
+          "original": "FZPZ Gummy Bounce + Title Studio — 軟糖彈力體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-gummy-bounce-hero.webp",
+            "name": {
+              "text": "FZPZ Gummy Bounce",
+              "src": "assets/product-text/name-65bba1743b6385cf1887.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-obsidian-riff",
+          "url": "https://wenhaoelep.gumroad.com/l/fzpz-obsidian-riff",
+          "original": "FZPZ Obsidian Riff + Title Studio — 黑曜重金屬體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-obsidian-riff-hero.webp",
+            "name": {
+              "text": "FZPZ Obsidian Riff",
+              "src": "assets/product-text/name-545a700eb42152c9a322.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
         }
       ]
     },
     {
       "key": "payhip",
       "name": "Payhip",
-      "checked": "2026-12-11",
+      "checked": "2026-12-16",
       "complete": true,
       "offers": [
         {
@@ -7842,6 +8301,249 @@
             "price": {
               "text": "US$59.00",
               "src": "assets/product-text/price-7bdaed5c73ecd4854463.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-lueur",
+          "url": "https://payhip.com/b/TI8hb",
+          "original": "FZPZ Lueur + Title Studio — 精品弧光襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-lueur-hero.webp",
+            "name": {
+              "text": "FZPZ Lueur",
+              "src": "assets/product-text/name-14ef8b95ef37a2134760.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-cafe-arc",
+          "url": "https://payhip.com/b/8Sdj6",
+          "original": "FZPZ Cafe Arc + Title Studio — 歐美復古弧面襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-cafe-arc-hero.webp",
+            "name": {
+              "text": "FZPZ Cafe Arc",
+              "src": "assets/product-text/name-6e40e241f12000eeb4be.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-gale-marker",
+          "url": "https://payhip.com/b/wYPof",
+          "original": "FZPZ Gale Marker + Title Studio — 疾風手寫麥克筆體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-gale-marker-hero.webp",
+            "name": {
+              "text": "FZPZ Gale Marker",
+              "src": "assets/product-text/name-e9c25f73eccd88905ea8.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-vectorrush",
+          "url": "https://payhip.com/b/9lwTO",
+          "original": "FZPZ VectorRush + Title Studio — 未來流線競速體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-vectorrush-hero.webp",
+            "name": {
+              "text": "FZPZ VectorRush",
+              "src": "assets/product-text/name-211c7ce39066a2f63402.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-night-spire",
+          "url": "https://payhip.com/b/LMYzo",
+          "original": "FZPZ Night Spire + Title Studio — 極窄哥德招牌體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-night-spire-hero.webp",
+            "name": {
+              "text": "FZPZ Night Spire",
+              "src": "assets/product-text/name-04678c7eee3c49ec2c23.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-mesa-west",
+          "url": "https://payhip.com/b/ogXv8",
+          "original": "FZPZ Mesa West + Title Studio — 西部超寬板襯線體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-mesa-west-hero.webp",
+            "name": {
+              "text": "FZPZ Mesa West",
+              "src": "assets/product-text/name-0efe8d6f0806433fcec3.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-gummy-bounce",
+          "url": "https://payhip.com/b/7aWtC",
+          "original": "FZPZ Gummy Bounce + Title Studio — 軟糖彈力體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-gummy-bounce-hero.webp",
+            "name": {
+              "text": "FZPZ Gummy Bounce",
+              "src": "assets/product-text/name-65bba1743b6385cf1887.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-obsidian-riff",
+          "url": "https://payhip.com/b/39Wvp",
+          "original": "FZPZ Obsidian Riff + Title Studio — 黑曜重金屬體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-obsidian-riff-hero.webp",
+            "name": {
+              "text": "FZPZ Obsidian Riff",
+              "src": "assets/product-text/name-545a700eb42152c9a322.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
+            }
+          }
+        },
+        {
+          "slug": "fzpz-apex-curve",
+          "url": "https://payhip.com/b/0i9Ec",
+          "original": "FZPZ Apex Curve — 極速束腰競技體",
+          "count": 1,
+          "kind": "純拉丁",
+          "price": "US$19.00",
+          "card": {
+            "cover": "assets/specimen-1200/fzpz-apex-curve-hero.webp",
+            "name": {
+              "text": "FZPZ Apex Curve",
+              "src": "assets/product-text/name-acc76cb740a17d6549e8.webp"
+            },
+            "spec": {
+              "text": "464 碼位・純拉丁",
+              "src": "assets/product-text/spec-7242f33262ddfee57794.webp"
+            },
+            "files": {
+              "text": "1 個字型檔",
+              "src": "assets/product-text/files-07138c5eb2d8de906737.webp"
+            },
+            "price": {
+              "text": "US$19.00",
+              "src": "assets/product-text/price-a37fa86ac799ce622443.webp"
             }
           }
         }

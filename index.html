@@ -5,7 +5,7 @@
   <meta name="google" content="notranslate" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fanzao Pangzi Type Foundry — Commercial Typeface Catalogue</title>
-  <meta name="description" content="Independent type foundry based in Taiwan. 80 typeface entries for Traditional Chinese, Japanese and extended Latin. Browse language coverage, specimens and purchase links." />
+  <meta name="description" content="Independent type foundry based in Taiwan. 102 typeface entries for Traditional Chinese, Japanese and extended Latin. Browse language coverage, specimens and purchase links." />
   <link rel="icon" href="https://a8631071-blip.github.io/fzpz-fonts/assets/site-icon.png" type="image/png" sizes="192x192">
   <link rel="shortcut icon" href="https://a8631071-blip.github.io/fzpz-fonts/favicon.ico" type="image/x-icon">
   <meta property="og:type" content="website">
@@ -1071,9 +1071,9 @@
       ja: { hero: "表紙", spec: "書体見本", application: "使用例", latin: "欧文専用・中国語の文字は含まれません", zhuyin: "声調記号付き注音符号", buy: "購入する" }
     };
     const SALES_LABELS = {
-      zh: { stores: "販售通路", jpy: "以日圓購買", usd: "以美元購買", complete: "完整版 · 18,000 漢字", standard: "標準版", bundle: "厚圓＋細柳完整版套組", latin: "拉丁樣張" },
-      en: { stores: "Where to buy FZPZ fonts", jpy: "Buy in JPY", usd: "Buy in USD", complete: "Complete · 18,000 Han characters", standard: "Standard", bundle: "HouYuanHei + XiLiuMing complete bundle", latin: "Latin specimen" },
-      ja: { stores: "FZPZの販売サイト", jpy: "日本円で購入", usd: "米ドルで購入", complete: "完全版・漢字18,000字", standard: "標準版", bundle: "厚圓黒体＋細柳明朝 完全版セット", latin: "欧文見本" }
+      zh: { stores: "販售通路", jpy: "以日圓購買", usd: "以美元購買", payhip: "Payhip（美元）", complete: "完整版 · 18,000 漢字", standard: "標準版", bundle: "厚圓＋細柳完整版套組", latin: "拉丁樣張" },
+      en: { stores: "Where to buy FZPZ fonts", jpy: "Buy in JPY", usd: "Buy in USD", payhip: "Payhip (USD)", complete: "Complete · 18,000 Han characters", standard: "Standard", bundle: "HouYuanHei + XiLiuMing complete bundle", latin: "Latin specimen" },
+      ja: { stores: "FZPZの販売サイト", jpy: "日本円で購入", usd: "米ドルで購入", payhip: "Payhip（米ドル）", complete: "完全版・漢字18,000字", standard: "標準版", bundle: "厚圓黒体＋細柳明朝 完全版セット", latin: "欧文見本" }
     };
     let activeArtwork = "hero";
     let activeEdition = "complete";
@@ -1093,7 +1093,8 @@
       const links = [];
       if (it.booth?.includes("/items/")) links.push(["jpy", it.booth]);
       const usd = it.gumroad || it.payhip;
-      if (usd) links.push(["usd", usd]);
+      if (usd && (!it.showPayhip || it.gumroad)) links.push(["usd", usd]);
+      if (it.showPayhip && it.payhip) links.push(["payhip", it.payhip]);
       return links;
     }
 
